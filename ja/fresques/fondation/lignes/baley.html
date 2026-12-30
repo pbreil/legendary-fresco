@@ -1,891 +1,117 @@
 <!doctype html>
 <html data-statique="/legendary-fresco" lang="ja">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'self'; object-src 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ファウンデーション（最初のロボットからギャラクシアまで）の絵巻</title>
-  <meta name="description" content="アイザック・アシモフの大河シリーズを物語の順にたどります。スーザン・キャルヴィンのロボット、イライジャ・ベイリの捜査、帝国、ハリ・セルダン、そして『ファウンデーションと地球』まで。">
-  <link rel="icon" href="/legendary-fresco/static/icone.svg?v=ca3d634b8e693f8a" type="image/svg+xml">
-  <link rel="stylesheet" href="/legendary-fresco/static/site.css?v=ca3d634b8e693f8a">
-  <link rel="stylesheet" href="/legendary-fresco/static/ja.css?v=ca3d634b8e693f8a">
-  <script src="/legendary-fresco/static/site.js?v=ca3d634b8e693f8a" type="module"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ファウンデーション（最初のロボットからギャラクシアまで）の絵巻</title>
+<meta name="description" content="アイザック・アシモフの大河シリーズを物語の順にたどります。スーザン・キャルヴィンのロボット、イライジャ・ベイリの捜査、帝国、ハリ・セルダン、そして『ファウンデーションと地球』まで。">
+<link rel="icon" href="/legendary-fresco/static/icone.svg?v=fdf683573f64d3f0" type="image/svg+xml">
+<link rel="stylesheet" href="/legendary-fresco/static/site.css?v=fdf683573f64d3f0">
+<link rel="stylesheet" href="/legendary-fresco/static/ja.css?v=fdf683573f64d3f0">
+<script src="/legendary-fresco/static/site.js?v=fdf683573f64d3f0" type="module"></script>
 </head>
 <body class="page-fresque style-cosmos">
-  <a class="evitement" href="#contenu">本文へ移動</a>
-  
+<a class="evitement" href="#contenu">本文へ移動</a>
 <header class="barre">
-  <a class="barre__marque" href="/legendary-fresco/ja">legendaryFresco</a>
-  <span class="barre__oeuvre">ファウンデーション</span>
-    <nav class="modes" aria-label="表示">
-    <a class="modes__choix" data-mode="dessin" href="/legendary-fresco/ja/fresques/fondation">絵巻</a>
-    <a class="modes__choix" data-mode="lignes" href="/legendary-fresco/ja/fresques/fondation/lignes" aria-current="true">年表<span class="modes__suite"></span></a>
-    <a class="modes__choix" data-ordre="" href="/legendary-fresco/ja/fresques/fondation/ordre">本</a>
-  </nav>
-  <details class="langues">
-  <summary class="langues__choix" aria-label="言語：日本語">JA</summary>
-  <ul class="langues__liste">
-    <li><a href="/legendary-fresco/fresques/fondation/lignes/baley" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/fondation/lignes/baley" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/fondation/lignes/baley" lang="es" hreflang="es">Español</a></li><li><a href="/legendary-fresco/ja/fresques/fondation/lignes/baley" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
-  </ul>
+<a class="barre__marque" href="/legendary-fresco/ja">legendaryFresco</a>
+<span class="barre__oeuvre">ファウンデーション</span>
+<nav class="modes" aria-label="表示">
+<a class="modes__choix" data-mode="dessin" href="/legendary-fresco/ja/fresques/fondation">絵巻</a>
+<a class="modes__choix" data-mode="lignes" href="/legendary-fresco/ja/fresques/fondation/lignes" aria-current="true">年表<span class="modes__suite"></span></a>
+<a class="modes__choix" data-ordre="" href="/legendary-fresco/ja/fresques/fondation/ordre">本</a>
+</nav>
+<details class="langues">
+<summary class="langues__choix" aria-label="言語：日本語">JA</summary>
+<ul class="langues__liste">
+<li><a href="/legendary-fresco/fresques/fondation/lignes/baley" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/fondation/lignes/baley" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/fondation/lignes/baley" lang="es" hreflang="es">Español</a></li><li><a href="/legendary-fresco/ja/fresques/fondation/lignes/baley" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+</ul>
 </details>
 </header>
-
-  <main id="contenu">
+<main id="contenu">
 <form class="repere" method="get" action="/legendary-fresco/ja/fresques/fondation">
-  <input type="hidden" name="mode" value="lignes">
-  <input type="hidden" name="personnage" value="baley">
-  
-  <label class="repere__choix"><span>年の数え方</span>
-    <select name="repere">
-      <optgroup label="暦">
-        <option value="jc" selected>西暦</option><option value="eg">銀河紀元</option><option value="ef">ファウンデーション紀元</option>
-      </optgroup>
-      <optgroup label="物語の出来事">
-        <option value="depuis-us-robots">USロボット社の誕生</option><option value="depuis-robbie">金属の子守り、ロビイ</option><option value="depuis-cercle-vicieux">水星の堂々めぐり</option><option value="depuis-menteur">心を読むロボット</option><option value="depuis-conflit-evitable">機械が治める世界</option><option value="depuis-homme-bicentenaire">二百歳の人間</option><option value="depuis-cavernes-acier">鋼鉄都市</option><option value="depuis-feux-du-soleil">はだかの太陽</option><option value="depuis-robots-aube">夜明けのロボット</option><option value="depuis-robots-et-empire">第零法則</option><option value="depuis-naissance-empire">トランター、星々の都</option><option value="depuis-cailloux-ciel">宇宙の小石</option><option value="depuis-prelude">ファウンデーションへの序曲</option><option value="depuis-aube-fondation">ファウンデーションの誕生</option><option value="depuis-proces-seldon">セルダン裁判</option><option value="depuis-mort-seldon">セルダンの死</option><option value="depuis-encyclopedistes">最初の危機</option><option value="depuis-maires">科学という宗教</option><option value="depuis-princes-marchands">豪商たち</option><option value="depuis-general">最後の将軍</option><option value="depuis-mulet">ファウンデーションの陥落</option><option value="depuis-quete-mulet">ミュールの探索</option><option value="depuis-arkady">円には端がない</option><option value="depuis-fondation-foudroyee">ファウンデーションの彼方へ</option><option value="depuis-terre-et-fondation">ファウンデーションと地球</option>
-      </optgroup>
-    </select>
-  </label>
-  <button class="repere__valider" type="submit">変更</button>
-  <p class="repere__zero">1年：イエス・キリストの誕生。私たちが使っているこの暦に0年はありません。</p>
-  
+<input type="hidden" name="mode" value="lignes">
+<input type="hidden" name="personnage" value="baley">
+<p class="repere__zero">1年：イエス・キリストの誕生。私たちが使っているこの暦に0年はありません。</p>
 </form>
 <h1 class="lecteur-seul">ファウンデーション：最初のロボットからギャラクシアまで</h1>
-<section class="dessin" data-vue="dessin" data-slug="fondation" aria-label="絵で見る絵巻" hidden>
-  <div class="defileur" tabindex="0" role="region" aria-label="左から右へ進む絵巻">
-    <div class="toile">
-      <img class="toile__fond" src="/legendary-fresco/static/fresques/fondation/fond.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      
-      <div class="panneau panneau--titre">
-        <p class="panneau__grand">ファウンデーション</p>
-        <p class="panneau__sous">最初のロボットからギャラクシアまで</p>
-        <p class="panneau__texte">アイザック・アシモフの大河シリーズを物語の順にたどります。スーザン・キャルヴィンのロボット、イライジャ・ベイリの捜査、帝国、ハリ・セルダン、そして『ファウンデーションと地球』まで。</p>
-        <p class="panneau__alerte">この絵巻はシリーズの最後のページまで描いています。ミュールの正体、第二ファウンデーションの場所、結末がわかってしまいます。</p>
-      </div>
-      
-      <div class="panneau" id="epoque-calvin">
-        <h2 class="panneau__titre">ロボットの時代</h2>
-        <p class="panneau__sous">スーザン・キャルヴィンのころ</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-us-robots" data-evenement="us-robots" href="/legendary-fresco/ja/fresques/fondation/evenements/us-robots" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/us-robots.svg?v=ca3d634b8e693f8a" alt="アール・デコ調の工場から、輝く金属の頭脳が現れている" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">USロボット社の誕生</span>
-          <span class="cartouche__date"><b>西暦1982年</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-robbie" data-evenement="robbie" href="/legendary-fresco/ja/fresques/fondation/evenements/robbie" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/robbie.svg?v=ca3d634b8e693f8a" alt="丸くて大きなロボットが、小さな女の子と手をつないでいる" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">金属の子守り、ロビイ</span>
-          <span class="cartouche__date"><b>西暦1996〜1998年</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-cercle-vicieux" data-evenement="cercle-vicieux" href="/legendary-fresco/ja/fresques/fondation/evenements/cercle-vicieux" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/cercle-vicieux.svg?v=ca3d634b8e693f8a" alt="巨大な太陽の下、ロボットが光る池のまわりを回っている" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">水星の堂々めぐり</span>
-          <span class="cartouche__date"><b>西暦2015年</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-menteur" data-evenement="menteur" href="/legendary-fresco/ja/fresques/fondation/evenements/menteur" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/menteur.svg?v=ca3d634b8e693f8a" alt="ロボットの顔から、思考の波が広がっている" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">心を読むロボット</span>
-          <span class="cartouche__date"><b>西暦2021年</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-conflit-evitable" data-evenement="conflit-evitable" href="/legendary-fresco/ja/fresques/fondation/evenements/conflit-evitable" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/conflit-evitable.svg?v=ca3d634b8e693f8a" alt="地球儀を囲む四台の巨大な機械" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">機械が治める世界</span>
-          <span class="cartouche__date"><b>西暦2032〜2052年</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-homme-bicentenaire" data-evenement="homme-bicentenaire" href="/legendary-fresco/ja/fresques/fondation/evenements/homme-bicentenaire" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/homme-bicentenaire.svg?v=ca3d634b8e693f8a" alt="半分がロボット、半分が人間の横顔と、木彫りの蝶" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">二百歳の人間</span>
-          <span class="cartouche__date"><b>西暦2160〜2360年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-spaciens">
-        <h2 class="panneau__titre">鋼鉄都市</h2>
-        <p class="panneau__sous">地球人と宇宙人（スペーサー）</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-cavernes-acier" data-evenement="cavernes-acier" href="/legendary-fresco/ja/fresques/fondation/evenements/cavernes-acier" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/cavernes-acier.svg?v=ca3d634b8e693f8a" alt="鋼鉄のドームの下に積み重なる都市と、そこを走る動く歩道" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">鋼鉄都市</span>
-          <span class="cartouche__date"><b>西暦4721年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-feux-du-soleil" data-evenement="feux-du-soleil" href="/legendary-fresco/ja/fresques/fondation/evenements/feux-du-soleil" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/feux-du-soleil.svg?v=ca3d634b8e693f8a" alt="むき出しの太陽が照りつける、ぽつんと建つ屋敷" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">はだかの太陽</span>
-          <span class="cartouche__date"><b>西暦4722年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-robots-aube" data-evenement="robots-aube" href="/legendary-fresco/ja/fresques/fondation/evenements/robots-aube" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/robots-aube.svg?v=ca3d634b8e693f8a" alt="惑星の夜明けを背にした、二体のロボットの影" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">夜明けのロボット</span>
-          <span class="cartouche__date"><b>西暦4724年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-robots-et-empire" data-evenement="robots-et-empire" href="/legendary-fresco/ja/fresques/fondation/evenements/robots-et-empire" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/robots-et-empire.svg?v=ca3d634b8e693f8a" alt="緑の光にむしばまれる地球と、差しのべられたロボットの手" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">第零法則</span>
-          <span class="cartouche__date"><b>西暦4922年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-empire">
-        <h2 class="panneau__titre">銀河帝国</h2>
-        <p class="panneau__sous">二千五百万の世界</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-naissance-empire" data-evenement="naissance-empire" href="/legendary-fresco/ja/fresques/fondation/evenements/naissance-empire" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/naissance-empire.svg?v=ca3d634b8e693f8a" alt="星の渦の中心にある、金色の塔に覆われた惑星" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">トランター、星々の都</span>
-          <span class="cartouche__date"><b>西暦11586年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-cailloux-ciel" data-evenement="cailloux-ciel" href="/legendary-fresco/ja/fresques/fondation/evenements/cailloux-ciel" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/cailloux-ciel.svg?v=ca3d634b8e693f8a" alt="ひび割れて光る地球の前に立つ、帽子の男" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">宇宙の小石</span>
-          <span class="cartouche__date"><b>西暦12412年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-seldon">
-        <h2 class="panneau__titre">ハリ・セルダン</h2>
-        <p class="panneau__sous">群衆の科学</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-prelude" data-evenement="prelude" href="/legendary-fresco/ja/fresques/fondation/evenements/prelude" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/prelude.svg?v=ca3d634b8e693f8a" alt="千のドームをもつ惑星のまわりを、金色の方程式がめぐる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ファウンデーションへの序曲</span>
-          <span class="cartouche__date"><b>西暦23605年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-aube-fondation" data-evenement="aube-fondation" href="/legendary-fresco/ja/fresques/fondation/evenements/aube-fondation" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/aube-fondation.svg?v=ca3d634b8e693f8a" alt="皇帝の庭園で、王冠が砕けていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ファウンデーションの誕生</span>
-          <span class="cartouche__date"><b>西暦23613〜23637年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-proces-seldon" data-evenement="proces-seldon" href="/legendary-fresco/ja/fresques/fondation/evenements/proces-seldon" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/proces-seldon.svg?v=ca3d634b8e693f8a" alt="銀河の下、法廷と向き合う車椅子の老人" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">セルダン裁判</span>
-          <span class="cartouche__date"><b>西暦23652年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-mort-seldon" data-evenement="mort-seldon" href="/legendary-fresco/ja/fresques/fondation/evenements/mort-seldon" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/mort-seldon.svg?v=ca3d634b8e693f8a" alt="光る方程式に囲まれた、誰もいない机" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">セルダンの死</span>
-          <span class="cartouche__date"><b>西暦23654年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-fondation">
-        <h2 class="panneau__titre">ファウンデーション</h2>
-        <p class="panneau__sous">セルダン危機</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-encyclopedistes" data-evenement="encyclopedistes" href="/legendary-fresco/ja/fresques/fondation/evenements/encyclopedistes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/encyclopedistes.svg?v=ca3d634b8e693f8a" alt="開いた霊廟に、座った男のホログラムが浮かぶ" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">最初の危機</span>
-          <span class="cartouche__date"><b>西暦23703年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-maires" data-evenement="maires" href="/legendary-fresco/ja/fresques/fondation/evenements/maires" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/maires.svg?v=ca3d634b8e693f8a" alt="動かない艦隊の前で輝く、原子力の神殿" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">科学という宗教</span>
-          <span class="cartouche__date"><b>西暦23733年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-princes-marchands" data-evenement="princes-marchands" href="/legendary-fresco/ja/fresques/fondation/evenements/princes-marchands" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/princes-marchands.svg?v=ca3d634b8e693f8a" alt="商船が光る荷箱を降ろしている" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">豪商たち</span>
-          <span class="cartouche__date"><b>西暦23808年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-general" data-evenement="general" href="/legendary-fresco/ja/fresques/fondation/evenements/general" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/general.svg?v=ca3d634b8e693f8a" alt="沈む太陽の前で隊形を組む帝国艦隊" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">最後の将軍</span>
-          <span class="cartouche__date"><b>西暦23853年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-mulet">
-        <h2 class="panneau__titre">ミュール</h2>
-        <p class="panneau__sous">予想外の存在</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-mulet" data-evenement="mulet" href="/legendary-fresco/ja/fresques/fondation/evenements/mulet" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/mulet.svg?v=ca3d634b8e693f8a" alt="道化が光の楽器を奏で、その影は征服者の姿をしている" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ファウンデーションの陥落</span>
-          <span class="cartouche__date"><b>西暦23948年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-quete-mulet" data-evenement="quete-mulet" href="/legendary-fresco/ja/fresques/fondation/evenements/quete-mulet" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/quete-mulet.svg?v=ca3d634b8e693f8a" alt="雪の世界の上で、二つの心が波となってぶつかる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ミュールの探索</span>
-          <span class="cartouche__date"><b>西暦23953年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-arkady" data-evenement="arkady" href="/legendary-fresco/ja/fresques/fondation/evenements/arkady" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/arkady.svg?v=ca3d634b8e693f8a" alt="円を描いて閉じた銀河の渦を見つめる少女" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">円には端がない</span>
-          <span class="cartouche__date"><b>西暦24029〜24031年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-terre">
-        <h2 class="panneau__titre">地球を探して</h2>
-        <p class="panneau__sous">トレヴィズの選択</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-fondation-foudroyee" data-evenement="fondation-foudroyee" href="/legendary-fresco/ja/fresques/fondation/evenements/fondation-foudroyee" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/fondation-foudroyee.svg?v=ca3d634b8e693f8a" alt="光の糸で結ばれた、緑と青の惑星" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ファウンデーションの彼方へ</span>
-          <span class="cartouche__date"><b>西暦24151年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-terre-et-fondation" data-evenement="terre-et-fondation" href="/legendary-fresco/ja/fresques/fondation/evenements/terre-et-fondation" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/fondation/scenes/terre-et-fondation.svg?v=ca3d634b8e693f8a" alt="月に腰を下ろした金色のロボットが、地球を見ている" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ファウンデーションと地球</span>
-          <span class="cartouche__date"><b>西暦24152年（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <img class="toile__avant" src="/legendary-fresco/static/fresques/fondation/avant.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      
-    </div>
-  </div>
-  <img class="navire" src="/legendary-fresco/static/fresques/fondation/navire.svg?v=ca3d634b8e693f8a" alt="" width="150" height="150">
-  <nav class="reperes" aria-label="時代">
-    <a class="reperes__lien" href="#epoque-calvin">ロボットの時代</a><a class="reperes__lien" href="#epoque-spaciens">鋼鉄都市</a><a class="reperes__lien" href="#epoque-empire">銀河帝国</a><a class="reperes__lien" href="#epoque-seldon">ハリ・セルダン</a><a class="reperes__lien" href="#epoque-fondation">ファウンデーション</a><a class="reperes__lien" href="#epoque-mulet">ミュール</a><a class="reperes__lien" href="#epoque-terre">地球を探して</a>
-  </nav>
+<section class="dessin" data-vue="dessin" data-slug="fondation" aria-label="絵で見る絵巻" data-source="/legendary-fresco/ja/fresques/fondation" hidden>
 </section>
 <section class="lignes" data-vue="lignes" aria-label="出来事の年表">
-  <div class="lignes__tete">
-  <h2><span class="lignes__sujet" data-tous="ファウンデーション">イライジャ・ベイリ</span>：出来事を順に読む</h2>
-  <p>色ごとに一人の登場人物を追っています。人物を選ぶと、その人から見た物語が読めます。</p>
-  <p class="lignes__note">小説は途中で暦が変わります。暦どうしの換算と「推定」のついた年代は、読者による見積もりです。</p>
+<div class="lignes__tete">
+<h2><span class="lignes__sujet" data-tous="ファウンデーション">イライジャ・ベイリ</span>：出来事を順に読む</h2>
+<p>色ごとに一人の登場人物を追っています。人物を選ぶと、その人から見た物語が読めます。</p>
+<p class="lignes__note">小説は途中で暦が変わります。暦どうしの換算と「推定」のついた年代は、読者による見積もりです。</p>
 </div>
 <nav class="filtres" aria-label="登場人物で絞り込む">
-  <a class="filtre" data-personnage="" href="/legendary-fresco/ja/fresques/fondation/lignes">全員</a>
-  
-  <a class="filtre" data-personnage="calvin" href="/legendary-fresco/ja/fresques/fondation/lignes/calvin" style="--couleur:#7fc4d8">スーザン・キャルヴィン</a>
-  
-  <a class="filtre" data-personnage="powell-donovan" href="/legendary-fresco/ja/fresques/fondation/lignes/powell-donovan" style="--couleur:#e58e5a">パウエルとドノヴァン</a>
-  
-  <a class="filtre" data-personnage="byerley" href="/legendary-fresco/ja/fresques/fondation/lignes/byerley" style="--couleur:#b6a6e0">スティーヴン・バイアリイ</a>
-  
-  <a class="filtre" data-personnage="andrew" href="/legendary-fresco/ja/fresques/fondation/lignes/andrew" style="--couleur:#d9c27a">アンドリュウ・マーティン</a>
-  
-  <a class="filtre" data-personnage="baley" href="/legendary-fresco/ja/fresques/fondation/lignes/baley" style="--couleur:#c98a4b" aria-current="true">イライジャ・ベイリ</a>
-  
-  <a class="filtre" data-personnage="daneel" href="/legendary-fresco/ja/fresques/fondation/lignes/daneel" style="--couleur:#f2d06b">R・ダニール・オリヴォー</a>
-  
-  <a class="filtre" data-personnage="giskard" href="/legendary-fresco/ja/fresques/fondation/lignes/giskard" style="--couleur:#9fb3c8">R・ジスカルド・レヴェントロフ</a>
-  
-  <a class="filtre" data-personnage="gladia" href="/legendary-fresco/ja/fresques/fondation/lignes/gladia" style="--couleur:#e79ab5">グレディア</a>
-  
-  <a class="filtre" data-personnage="schwartz" href="/legendary-fresco/ja/fresques/fondation/lignes/schwartz" style="--couleur:#a8b86a">ジョゼフ・シュヴァルツ</a>
-  
-  <a class="filtre" data-personnage="seldon" href="/legendary-fresco/ja/fresques/fondation/lignes/seldon" style="--couleur:#5fb8a5">ハリ・セルダン</a>
-  
-  <a class="filtre" data-personnage="dors" href="/legendary-fresco/ja/fresques/fondation/lignes/dors" style="--couleur:#d67d7d">ドース・ヴェナビリ</a>
-  
-  <a class="filtre" data-personnage="hardin" href="/legendary-fresco/ja/fresques/fondation/lignes/hardin" style="--couleur:#6f9fe0">サルヴァー・ハーディン</a>
-  
-  <a class="filtre" data-personnage="mallow" href="/legendary-fresco/ja/fresques/fondation/lignes/mallow" style="--couleur:#e0a63f">ホバー・マロウ</a>
-  
-  <a class="filtre" data-personnage="riose" href="/legendary-fresco/ja/fresques/fondation/lignes/riose" style="--couleur:#c75b4a">ベル・リオーズ</a>
-  
-  <a class="filtre" data-personnage="mulet" href="/legendary-fresco/ja/fresques/fondation/lignes/mulet" style="--couleur:#c06bd0">ミュール</a>
-  
-  <a class="filtre" data-personnage="bayta" href="/legendary-fresco/ja/fresques/fondation/lignes/bayta" style="--couleur:#f0a08a">ベイタ・ダレル</a>
-  
-  <a class="filtre" data-personnage="arkady" href="/legendary-fresco/ja/fresques/fondation/lignes/arkady" style="--couleur:#8fd07f">アーカディ・ダレル</a>
-  
-  <a class="filtre" data-personnage="trevize" href="/legendary-fresco/ja/fresques/fondation/lignes/trevize" style="--couleur:#5cc7f0">ゴラン・トレヴィズ</a>
-  
-  <a class="filtre" data-personnage="pelorat" href="/legendary-fresco/ja/fresques/fondation/lignes/pelorat" style="--couleur:#d8d3b8">ジャノヴ・ペロラット</a>
-  
-  <a class="filtre" data-personnage="joie" href="/legendary-fresco/ja/fresques/fondation/lignes/joie" style="--couleur:#4fbf8b">ブリス</a>
-  
+<a class="filtre" data-personnage="" href="/legendary-fresco/ja/fresques/fondation/lignes">全員</a>
+<a class="filtre" data-personnage="calvin" href="/legendary-fresco/ja/fresques/fondation/lignes/calvin" style="--couleur:#7fc4d8">スーザン・キャルヴィン</a>
+<a class="filtre" data-personnage="powell-donovan" href="/legendary-fresco/ja/fresques/fondation/lignes/powell-donovan" style="--couleur:#e58e5a">パウエルとドノヴァン</a>
+<a class="filtre" data-personnage="byerley" href="/legendary-fresco/ja/fresques/fondation/lignes/byerley" style="--couleur:#b6a6e0">スティーヴン・バイアリイ</a>
+<a class="filtre" data-personnage="andrew" href="/legendary-fresco/ja/fresques/fondation/lignes/andrew" style="--couleur:#d9c27a">アンドリュウ・マーティン</a>
+<a class="filtre" data-personnage="baley" href="/legendary-fresco/ja/fresques/fondation/lignes/baley" style="--couleur:#c98a4b" aria-current="true">イライジャ・ベイリ</a>
+<a class="filtre" data-personnage="daneel" href="/legendary-fresco/ja/fresques/fondation/lignes/daneel" style="--couleur:#f2d06b">R・ダニール・オリヴォー</a>
+<a class="filtre" data-personnage="giskard" href="/legendary-fresco/ja/fresques/fondation/lignes/giskard" style="--couleur:#9fb3c8">R・ジスカルド・レヴェントロフ</a>
+<a class="filtre" data-personnage="gladia" href="/legendary-fresco/ja/fresques/fondation/lignes/gladia" style="--couleur:#e79ab5">グレディア</a>
+<a class="filtre" data-personnage="schwartz" href="/legendary-fresco/ja/fresques/fondation/lignes/schwartz" style="--couleur:#a8b86a">ジョゼフ・シュヴァルツ</a>
+<a class="filtre" data-personnage="seldon" href="/legendary-fresco/ja/fresques/fondation/lignes/seldon" style="--couleur:#5fb8a5">ハリ・セルダン</a>
+<a class="filtre" data-personnage="dors" href="/legendary-fresco/ja/fresques/fondation/lignes/dors" style="--couleur:#d67d7d">ドース・ヴェナビリ</a>
+<a class="filtre" data-personnage="hardin" href="/legendary-fresco/ja/fresques/fondation/lignes/hardin" style="--couleur:#6f9fe0">サルヴァー・ハーディン</a>
+<a class="filtre" data-personnage="mallow" href="/legendary-fresco/ja/fresques/fondation/lignes/mallow" style="--couleur:#e0a63f">ホバー・マロウ</a>
+<a class="filtre" data-personnage="riose" href="/legendary-fresco/ja/fresques/fondation/lignes/riose" style="--couleur:#c75b4a">ベル・リオーズ</a>
+<a class="filtre" data-personnage="mulet" href="/legendary-fresco/ja/fresques/fondation/lignes/mulet" style="--couleur:#c06bd0">ミュール</a>
+<a class="filtre" data-personnage="bayta" href="/legendary-fresco/ja/fresques/fondation/lignes/bayta" style="--couleur:#f0a08a">ベイタ・ダレル</a>
+<a class="filtre" data-personnage="arkady" href="/legendary-fresco/ja/fresques/fondation/lignes/arkady" style="--couleur:#8fd07f">アーカディ・ダレル</a>
+<a class="filtre" data-personnage="trevize" href="/legendary-fresco/ja/fresques/fondation/lignes/trevize" style="--couleur:#5cc7f0">ゴラン・トレヴィズ</a>
+<a class="filtre" data-personnage="pelorat" href="/legendary-fresco/ja/fresques/fondation/lignes/pelorat" style="--couleur:#d8d3b8">ジャノヴ・ペロラット</a>
+<a class="filtre" data-personnage="joie" href="/legendary-fresco/ja/fresques/fondation/lignes/joie" style="--couleur:#4fbf8b">ブリス</a>
 </nav>
 <p class="lignes__compte" role="status" data-un="{n}件の出来事" data-plusieurs="{n}件の出来事" data-suivi="{personnage}：{compte}"></p>
 <style>
-.r1{--couleur:#7fc4d8;grid-column:1}.reseau[data-filtre="calvin"] .rails .r1{display:block;grid-column:1}
-.r2{--couleur:#e58e5a;grid-column:2}.reseau[data-filtre="powell-donovan"] .rails .r2{display:block;grid-column:1}
-.r3{--couleur:#b6a6e0;grid-column:3}.reseau[data-filtre="byerley"] .rails .r3{display:block;grid-column:1}
-.r4{--couleur:#d9c27a;grid-column:4}.reseau[data-filtre="andrew"] .rails .r4{display:block;grid-column:1}
 .r5{--couleur:#c98a4b;grid-column:5}.reseau[data-filtre="baley"] .rails .r5{display:block;grid-column:1}
-.r6{--couleur:#f2d06b;grid-column:6}.reseau[data-filtre="daneel"] .rails .r6{display:block;grid-column:1}
-.r7{--couleur:#9fb3c8;grid-column:7}.reseau[data-filtre="giskard"] .rails .r7{display:block;grid-column:1}
-.r8{--couleur:#e79ab5;grid-column:8}.reseau[data-filtre="gladia"] .rails .r8{display:block;grid-column:1}
-.r9{--couleur:#a8b86a;grid-column:9}.reseau[data-filtre="schwartz"] .rails .r9{display:block;grid-column:1}
-.r10{--couleur:#5fb8a5;grid-column:10}.reseau[data-filtre="seldon"] .rails .r10{display:block;grid-column:1}
-.r11{--couleur:#d67d7d;grid-column:11}.reseau[data-filtre="dors"] .rails .r11{display:block;grid-column:1}
-.r12{--couleur:#6f9fe0;grid-column:12}.reseau[data-filtre="hardin"] .rails .r12{display:block;grid-column:1}
-.r13{--couleur:#e0a63f;grid-column:13}.reseau[data-filtre="mallow"] .rails .r13{display:block;grid-column:1}
-.r14{--couleur:#c75b4a;grid-column:14}.reseau[data-filtre="riose"] .rails .r14{display:block;grid-column:1}
-.r15{--couleur:#c06bd0;grid-column:15}.reseau[data-filtre="mulet"] .rails .r15{display:block;grid-column:1}
-.r16{--couleur:#f0a08a;grid-column:16}.reseau[data-filtre="bayta"] .rails .r16{display:block;grid-column:1}
-.r17{--couleur:#8fd07f;grid-column:17}.reseau[data-filtre="arkady"] .rails .r17{display:block;grid-column:1}
-.r18{--couleur:#5cc7f0;grid-column:18}.reseau[data-filtre="trevize"] .rails .r18{display:block;grid-column:1}
-.r19{--couleur:#d8d3b8;grid-column:19}.reseau[data-filtre="pelorat"] .rails .r19{display:block;grid-column:1}
-.r20{--couleur:#4fbf8b;grid-column:20}.reseau[data-filtre="joie"] .rails .r20{display:block;grid-column:1}
 </style>
 <div class="reseau" data-filtre="baley" style="--colonnes:20">
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">ロボットの時代 <span>スーザン・キャルヴィンのころ</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="calvin">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 debut"></i>
-        </div>
-        <a class="fait" data-evenement="us-robots" href="/legendary-fresco/ja/fresques/fondation/evenements/us-robots">
-          <span class="fait__date"><b>西暦1982年</b></span>
-          <span class="fait__titre">USロボット社の誕生</span>
-          <span class="fait__resume" data-vecu="" hidden>同じ年に、USロボット社という会社と、スーザン・キャルヴィンという子どもが生まれる。のちに誰よりもロボットを理解する人だ。</span>
-          <span class="fait__resume" data-vecu="calvin" hidden><b>ロボットとともに生まれて</b> 会社ができたまさにその年に生まれる。人といるより機械といるほうが落ち着き、一生をこの会社で過ごすことになる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7fc4d8">スーザン・キャルヴィン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i>
-        </div>
-        <a class="fait" data-evenement="robbie" href="/legendary-fresco/ja/fresques/fondation/evenements/robbie">
-          <span class="fait__date"><b>西暦1996〜1998年</b></span>
-          <span class="fait__titre">金属の子守り、ロビイ</span>
-          <span class="fait__resume" data-vecu="" hidden>八歳のグローリアは、口のきけないロボットが何より大好き。ところが母親がロビイをどこかへやってしまう。</span>
-                    
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="powell-donovan">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 seul"></i>
-        </div>
-        <a class="fait" data-evenement="cercle-vicieux" href="/legendary-fresco/ja/fresques/fondation/evenements/cercle-vicieux">
-          <span class="fait__date"><b>西暦2015年</b></span>
-          <span class="fait__titre">水星の堂々めぐり</span>
-          <span class="fait__resume" data-vecu="" hidden>一体のロボットが、同じ強さの二つの法則にはさまれ、セレンの池のまわりをぐるぐる回っている。</span>
-          <span class="fait__resume" data-vecu="powell-donovan" hidden><b>水星で立ち往生</b> セレンがなければ焼け死ぬ。ドノヴァンは文句を言い、パウエルは声に出して考え、第一条に命をかける。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e58e5a">パウエルとドノヴァン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="calvin">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="menteur" href="/legendary-fresco/ja/fresques/fondation/evenements/menteur">
-          <span class="fait__date"><b>西暦2021年</b></span>
-          <span class="fait__titre">心を読むロボット</span>
-          <span class="fait__resume" data-vecu="" hidden>ハービイは人の心が読める。誰も傷つけないように、相手が聞きたいことばかりを言う。</span>
-          <span class="fait__resume" data-vecu="calvin" hidden><b>許せない嘘</b> 心を読むロボットに、あなたは愛されていると言われる。口紅をつけはじめるが、やがて真実を知り、答えのない問いでロボットの心を壊す。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7fc4d8">スーザン・キャルヴィン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="calvin byerley">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 fin"></i><i class="r3 seul"></i>
-        </div>
-        <a class="fait" data-evenement="conflit-evitable" href="/legendary-fresco/ja/fresques/fondation/evenements/conflit-evitable">
-          <span class="fait__date"><b>西暦2032〜2052年</b></span>
-          <span class="fait__titre">機械が治める世界</span>
-          <span class="fait__resume" data-vecu="" hidden>スティーヴン・バイアリイが世界の統監になる。彼は人間なのか。キャルヴィンには考えがあり、それを困ったこととは思っていない。</span>
-          <span class="fait__resume" data-vecu="calvin" hidden><b>うれしい疑い</b> バイアリイはロボットだと考えるが、告発はしない。いまや世界を治めているのはマシンだと、最初に気づいた人でもある。</span>
-          <span class="fait__resume" data-vecu="byerley" hidden><b>人間、あるいはそれに近いもの</b> 選挙のさなか、ロボットではないかと疑われる。違うと示すため、人前で男を殴る。もっとも、その男もロボットだったのかもしれない。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7fc4d8">スーザン・キャルヴィン</span><span class="pastille" style="--couleur:#b6a6e0">スティーヴン・バイアリイ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="andrew">
-        <div class="rails" aria-hidden="true">
-          <i class="r4 seul"></i>
-        </div>
-        <a class="fait" data-evenement="homme-bicentenaire" href="/legendary-fresco/ja/fresques/fondation/evenements/homme-bicentenaire">
-          <span class="fait__date"><b>西暦2160〜2360年（推定）</b></span>
-          <span class="fait__titre">二百歳の人間</span>
-          <span class="fait__resume" data-vecu="" hidden>家庭用のロボットが木を彫り、自由を手に入れ、それから二世紀をかけて「人間と呼んでほしい」と求めつづける。</span>
-          <span class="fait__resume" data-vecu="andrew" hidden><b>ひとつの言葉のために二世紀</b> 木を彫り、自由を得て、体を少しずつ変えていく。「人間」という言葉を自分のものにするため、死ぬことを選ぶ。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d9c27a">アンドリュウ・マーティン</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">鋼鉄都市 <span>地球人と宇宙人（スペーサー）</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-personnages="baley daneel">
-        <div class="rails" aria-hidden="true">
-          <i class="r5 debut"></i><i class="r6 debut"></i>
-        </div>
-        <a class="fait" data-evenement="cavernes-acier" href="/legendary-fresco/ja/fresques/fondation/evenements/cavernes-acier/baley">
-          <span class="fait__date"><b>西暦4721年（推定）</b></span>
-          <span class="fait__titre">鋼鉄都市</span>
-          <span class="fait__resume" data-vecu="" hidden>宇宙人（スペーサー）が殺される。ロボット嫌いのベイリ刑事にあてがわれた相棒は、R・ダニール・オリヴォーだった。</span>
-          <span class="fait__resume" data-vecu="baley"><b>金属の相棒</b> ニューヨークの警官。空を怖がり、ロボットを見下している。そのロボットと組む捜査に、自分の将来がかかっている。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>最初の任務</b> 殺された男の姿に似せて作られ、地球と、その人混みと、ロボットへの憎しみを知る。ベイリからは、慈悲とは何かを学ぶ。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="baley daneel gladia">
-        <div class="rails" aria-hidden="true">
-          <i class="r5 milieu"></i><i class="r6 milieu"></i><i class="r8 debut"></i>
-        </div>
-        <a class="fait" data-evenement="feux-du-soleil" href="/legendary-fresco/ja/fresques/fondation/evenements/feux-du-soleil/baley">
-          <span class="fait__date"><b>西暦4722年（推定）</b></span>
-          <span class="fait__titre">はだかの太陽</span>
-          <span class="fait__resume" data-vecu="" hidden>ソラリアに住む二万人は、決してじかに会わない。それなのに、一人がすぐ近くから殺された。</span>
-          <span class="fait__resume" data-vecu="baley"><b>むき出しの空の下で</b> 人混みのない世界へ送られ、広い空間と向き合うことになる。最後には、自分の手でカーテンを引きはがす。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>護衛</b> 宇宙人のふりをしてベイリを見守る。ときには本人の意思に反して、外へ出ることを許さない。</span>
-          <span class="fait__resume" data-vecu="gladia" hidden><b>疑われた女</b> 夫が死に、近づけたのは彼女だけだった。誰も触れ合わない世界で、彼女はベイリの頬をなでる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#e79ab5">グレディア</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="baley daneel giskard gladia">
-        <div class="rails" aria-hidden="true">
-          <i class="r5 fin"></i><i class="r6 milieu"></i><i class="r7 debut"></i><i class="r8 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="robots-aube" href="/legendary-fresco/ja/fresques/fondation/evenements/robots-aube/baley">
-          <span class="fait__date"><b>西暦4724年（推定）</b></span>
-          <span class="fait__titre">夜明けのロボット</span>
-          <span class="fait__resume" data-vecu="" hidden>人間そっくりのロボットが「殺された」。疑われたのは作り手、地球に味方するただ一人の宇宙人だった。</span>
-          <span class="fait__resume" data-vecu="baley"><b>地球の未来をかけて</b> 失敗すれば、地球は星々を失う。事件を解決し、決して話せない秘密を抱えて帰っていく。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>ただ一人の存在</b> 人間そっくりのもう一体のロボット、ジャンダーが壊されたばかり。ダニールは唯一の存在となり、友人ベイリと再会する。</span>
-          <span class="fait__resume" data-vecu="giskard" hidden><b>誰も目を向けない者</b> ただの召使いだと思われている。人の心を読み、ほんの少しだけ押す。地球を守るためにジャンダーを止めたのは、彼だった。</span>
-          <span class="fait__resume" data-vecu="gladia" hidden><b>ロボットの未亡人</b> 彼女にとって、ジャンダーは夫だった。周囲の目に責められるなか、ベイリと再会し、短い恋をする。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#9fb3c8">R・ジスカルド・レヴェントロフ</span><span class="pastille" style="--couleur:#e79ab5">グレディア</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="daneel giskard gladia">
-        <div class="rails" aria-hidden="true">
-          <i class="r6 milieu"></i><i class="r7 fin"></i><i class="r8 fin"></i>
-        </div>
-        <a class="fait" data-evenement="robots-et-empire" href="/legendary-fresco/ja/fresques/fondation/evenements/robots-et-empire">
-          <span class="fait__date"><b>西暦4922年（推定）</b></span>
-          <span class="fait__titre">第零法則</span>
-          <span class="fait__resume" data-vecu="" hidden>地球を放射能で汚す陰謀が進む。ダニールは、人類全体を守るという、より上位の法則を言葉にする。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>第零法則</b> 死を前にしたベイリの最後の言葉を思い出す。一本の糸ではなく、織物全体を見ろ。そこから、三つの法則より上の法則を導きだす。</span>
-          <span class="fait__resume" data-vecu="giskard" hidden><b>迷いに殺される</b> 人類のために、地球が放射能に汚れるのを見逃す。正しいという確信が持てず、心が壊れる。力はダニールに託す。</span>
-          <span class="fait__resume" data-vecu="gladia" hidden><b>平和を語る声</b> ベイリから二世紀後、その子孫とともに快適な暮らしを離れる。自分に群衆へ語りかける力があると知る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#9fb3c8">R・ジスカルド・レヴェントロフ</span><span class="pastille" style="--couleur:#e79ab5">グレディア</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">銀河帝国 <span>二千五百万の世界</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i>
-        </div>
-        <a class="fait" data-evenement="naissance-empire" href="/legendary-fresco/ja/fresques/fondation/evenements/naissance-empire">
-          <span class="fait__date"><b>西暦11586年（推定）</b></span>
-          <span class="fait__titre">トランター、星々の都</span>
-          <span class="fait__resume" data-vecu="" hidden>王国から連合へ、トランターはついに人の住むすべての世界を一つの玉座のもとにまとめる。</span>
-                    
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="schwartz">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r9 seul"></i>
-        </div>
-        <a class="fait" data-evenement="cailloux-ciel" href="/legendary-fresco/ja/fresques/fondation/evenements/cailloux-ciel">
-          <span class="fait__date"><b>西暦12412年（推定）</b></span>
-          <span class="fait__titre">宇宙の小石</span>
-          <span class="fait__resume" data-vecu="" hidden>シカゴの引退した仕立屋が一歩踏みだすと、そこは何千年もあとの、放射能に汚れ、さげすまれた地球だった。</span>
-          <span class="fait__resume" data-vecu="schwartz" hidden><b>一歩が行きすぎて</b> 引退した仕立屋。シカゴで上げた足を、何千年もあとに下ろす。誰にも必要とされなかった男が、銀河を救う。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#a8b86a">ジョゼフ・シュヴァルツ</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">ハリ・セルダン <span>群衆の科学</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="seldon dors daneel">
-        <div class="rails" aria-hidden="true">
-          <i class="r6 milieu"></i><i class="r10 debut"></i><i class="r11 debut"></i>
-        </div>
-        <a class="fait" data-evenement="prelude" href="/legendary-fresco/ja/fresques/fondation/evenements/prelude">
-          <span class="fait__date"><b>西暦23605年（推定）</b></span>
-          <span class="fait__titre">ファウンデーションへの序曲</span>
-          <span class="fait__resume" data-vecu="" hidden>若い数学者が、理論上は未来を予言できると語る。すると誰もが彼を手に入れようとする。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>二つの顔</b> セルダンを助ける記者ヒューミンであり、彼を不安にさせる大臣デマーゼルでもある。第零法則を実行するには、心理歴史学が必要なのだ。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>トランターの逃亡者</b> 理論上は可能だと言っただけだった。それなのに三十二歳で、惑星じゅうを追われる身になる。</span>
-          <span class="fait__resume" data-vecu="dors" hidden><b>何があっても守る</b> 歴史学者で、セルダンのそばを一歩も離れない。しかも、歴史学者とは思えないほど強く、速い。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span><span class="pastille" style="--couleur:#d67d7d">ドース・ヴェナビリ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="seldon dors daneel">
-        <div class="rails" aria-hidden="true">
-          <i class="r6 milieu"></i><i class="r10 milieu"></i><i class="r11 fin"></i>
-        </div>
-        <a class="fait" data-evenement="aube-fondation" href="/legendary-fresco/ja/fresques/fondation/evenements/aube-fondation">
-          <span class="fait__date"><b>西暦23613〜23637年（推定）</b></span>
-          <span class="fait__titre">ファウンデーションの誕生</span>
-          <span class="fait__resume" data-vecu="" hidden>セルダンは首相になり、皇帝の死を見届け、愛する人々を一人また一人と失っていく。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>身を引く</b> ロボットだと見破られそうになり、宮廷を去ってセルダンに席をゆずる。これからも遠くから見守りつづける。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>プラン以外のすべてを失う</b> 首相から、財産を失った老人へ。ドースも息子も友人も去っていく。残ったのは孫娘のウォンダだけ。</span>
-          <span class="fait__resume" data-vecu="dors" hidden><b>最後まで</b> セルダンに向けられた陰謀を防ぎ、命を落とす。彼はそのとき彼女の正体を知り、それでも何も変わらないと悟る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span><span class="pastille" style="--couleur:#d67d7d">ドース・ヴェナビリ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="seldon">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="proces-seldon" href="/legendary-fresco/ja/fresques/fondation/evenements/proces-seldon">
-          <span class="fait__date"><b>西暦23652年（推定）</b></span>
-          <span class="fait__titre">セルダン裁判</span>
-          <span class="fait__resume" data-vecu="" hidden>セルダンは、帝国の滅亡と三万年の暗黒時代を予告する。それを千年に縮めようと申し出る。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>すべてを見越した被告</b> 反逆の罪で裁かれる。追放は自分たちの思いつきだと、裁く側に信じさせておく。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="seldon">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="mort-seldon" href="/legendary-fresco/ja/fresques/fondation/evenements/mort-seldon">
-          <span class="fait__date"><b>西暦23654年（推定）</b></span>
-          <span class="fait__titre">セルダンの死</span>
-          <span class="fait__resume" data-vecu="" hidden>机に伏した姿で見つかる。まわりには、人類の未来が方程式となって浮かんでいた。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>最後の方程式</b> 自分の仕事に囲まれ、ドースを思いながら、机でひとり息を引きとる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">ファウンデーション <span>セルダン危機</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="hardin seldon">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10 milieu"></i><i class="r12 debut"></i>
-        </div>
-        <a class="fait" data-evenement="encyclopedistes" href="/legendary-fresco/ja/fresques/fondation/evenements/encyclopedistes">
-          <span class="fait__date"><b>西暦23703年（推定）</b></span>
-          <span class="fait__titre">最初の危機</span>
-          <span class="fait__resume" data-vecu="" hidden>軍隊も金属もないターミナスを、四つの王国がおびやかす。そのとき、セルダンの霊廟が開く。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>死後の声</b> 死から五十年、映像となって霊廟の椅子に座り、百科辞典は口実だったと告げる。</span>
-          <span class="fait__resume" data-vecu="hardin" hidden><b>権限のない市長</b> 学者たちは百科辞典のことしか頭にない。彼は戦争が近いと見て、血を流さずに街を握る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span><span class="pastille" style="--couleur:#6f9fe0">サルヴァー・ハーディン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="hardin seldon">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10 milieu"></i><i class="r12 fin"></i>
-        </div>
-        <a class="fait" data-evenement="maires" href="/legendary-fresco/ja/fresques/fondation/evenements/maires">
-          <span class="fait__date"><b>西暦23733年（推定）</b></span>
-          <span class="fait__titre">科学という宗教</span>
-          <span class="fait__resume" data-vecu="" hidden>ハーディンは技術を信仰に変えた。アナクレオンが攻めてくると、その国の司祭たち自身が艦隊を止める。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>二度目の約束</b> 危機が過ぎたことを告げに現れ、宗教がいつまでも通用するわけではないと警告する。</span>
-          <span class="fait__resume" data-vecu="hardin" hidden><b>撃たずに戦争を止める</b> 六十二歳、攻撃の夜に敵のもとへ出向く。真夜中、司祭たちがすべてを止める。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span><span class="pastille" style="--couleur:#6f9fe0">サルヴァー・ハーディン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="mallow">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10"></i><i class="r13 seul"></i>
-        </div>
-        <a class="fait" data-evenement="princes-marchands" href="/legendary-fresco/ja/fresques/fondation/evenements/princes-marchands">
-          <span class="fait__date"><b>西暦23808年（推定）</b></span>
-          <span class="fait__titre">豪商たち</span>
-          <span class="fait__resume" data-vecu="" hidden>宗教だけではもう足りないと、ホバー・マロウは見抜く。そして洗濯機を売ることで戦争に勝つ。</span>
-          <span class="fait__resume" data-vecu="mallow" hidden><b>何よりも商人</b> 失敗させるつもりで送りだされ、金持ちになって戻り、市長になる。司祭を引き渡した罪で裁かれるが、裁判を逆手にとって相手を追いつめる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e0a63f">ホバー・マロウ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="riose">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10"></i><i class="r14 seul"></i>
-        </div>
-        <a class="fait" data-evenement="general" href="/legendary-fresco/ja/fresques/fondation/evenements/general">
-          <span class="fait__date"><b>西暦23853年（推定）</b></span>
-          <span class="fait__titre">最後の将軍</span>
-          <span class="fait__resume" data-vecu="" hidden>死にゆく帝国で最も優れた軍人、ベル・リオーズがファウンデーションを攻める。戦いにはすべて勝ち、戦争には負ける。</span>
-          <span class="fait__resume" data-vecu="riose" hidden><b>皇帝にはもったいない将軍</b> もはや値しない帝国のために、すべての戦いに勝つ。その報いは逮捕だった。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c75b4a">ベル・リオーズ</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">ミュール <span>予想外の存在</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="mulet bayta seldon">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r10 fin"></i><i class="r15 debut"></i><i class="r16 seul"></i>
-        </div>
-        <a class="fait" data-evenement="mulet" href="/legendary-fresco/ja/fresques/fondation/evenements/mulet">
-          <span class="fait__date"><b>西暦23948年（推定）</b></span>
-          <span class="fait__titre">ファウンデーションの陥落</span>
-          <span class="fait__resume" data-vecu="" hidden>霊廟が開き、セルダンは起きてもいない内戦について語る。外では、ミュールが迫っていた。</span>
-          <span class="fait__resume" data-vecu="seldon" hidden><b>最初の誤り</b> 映像は、起きなかった内戦について語る。プランが初めて外れた。</span>
-          <span class="fait__resume" data-vecu="mulet" hidden><b>道化のマグニフィコ</b> 醜い姿を子どものころから笑われてきた。人の感情を変えて世界を次々と征服する。道化に化け、自分を探す人々と旅をする。</span>
-          <span class="fait__resume" data-vecu="bayta" hidden><b>見抜いた人</b> 誰に強いられたのでもなく、道化にやさしくした。だから彼は、彼女の心にだけは触れたくなかった。そのおかげで、ベイタは正体を見破る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5fb8a5">ハリ・セルダン</span><span class="pastille" style="--couleur:#c06bd0">ミュール</span><span class="pastille" style="--couleur:#f0a08a">ベイタ・ダレル</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="mulet">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r15 fin"></i>
-        </div>
-        <a class="fait" data-evenement="quete-mulet" href="/legendary-fresco/ja/fresques/fondation/evenements/quete-mulet">
-          <span class="fait__date"><b>西暦23953年（推定）</b></span>
-          <span class="fait__titre">ミュールの探索</span>
-          <span class="fait__resume" data-vecu="" hidden>ミュールは、自分を止められるただひとつの力を探す。だが、見つけたのは相手のほうだった。</span>
-          <span class="fait__resume" data-vecu="mulet" hidden><b>征服された征服者</b> 帝国の主となっても眠れない。誰かが手をすり抜けている。第二ファウンデーションを見つけ、そして心を変えられる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c06bd0">ミュール</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="arkady">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r17 seul"></i>
-        </div>
-        <a class="fait" data-evenement="arkady" href="/legendary-fresco/ja/fresques/fondation/evenements/arkady">
-          <span class="fait__date"><b>西暦24029〜24031年（推定）</b></span>
-          <span class="fait__titre">円には端がない</span>
-          <span class="fait__resume" data-vecu="" hidden>十四歳のアーカディ・ダレルは、誰よりも先に第二ファウンデーションを見つけようと、こっそり船に乗りこむ。</span>
-          <span class="fait__resume" data-vecu="arkady" hidden><b>密航者</b> ベイタの孫娘。ドアの陰で盗み聞きをし、こっそり船に乗る。持ち帰った答えは、誰かが頭に入れておいたものかもしれない。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#8fd07f">アーカディ・ダレル</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">地球を探して <span>トレヴィズの選択</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="trevize pelorat joie">
-        <div class="rails" aria-hidden="true">
-          <i class="r6"></i><i class="r18 debut"></i><i class="r19 debut"></i><i class="r20 debut"></i>
-        </div>
-        <a class="fait" data-evenement="fondation-foudroyee" href="/legendary-fresco/ja/fresques/fondation/evenements/fondation-foudroyee">
-          <span class="fait__date"><b>西暦24151年（推定）</b></span>
-          <span class="fait__titre">ファウンデーションの彼方へ</span>
-          <span class="fait__resume" data-vecu="" hidden>セルダン・プランを疑って追放されたトレヴィズは、惑星全体でひとつの心をもつガイアにたどり着く。</span>
-          <span class="fait__resume" data-vecu="trevize" hidden><b>選ばなければならない人</b> 正しかったために追放され、地球を探す旅に出る。直感が決して外れないという理由で、銀河の運命を託される。</span>
-          <span class="fait__resume" data-vecu="pelorat" hidden><b>学者の夢</b> ターミナスから出たことがなく、人類の生まれた世界という伝説をずっと追ってきた。ガイアでは、恋も見つける。</span>
-          <span class="fait__resume" data-vecu="joie" hidden><b>ひとつの惑星そのもの</b> 彼女は若い女性であり、同時にガイアでもある。彼女を通して、世界全体がトレヴィズを迎え、決断を求める。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#5cc7f0">ゴラン・トレヴィズ</span><span class="pastille" style="--couleur:#d8d3b8">ジャノヴ・ペロラット</span><span class="pastille" style="--couleur:#4fbf8b">ブリス</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="trevize pelorat joie daneel">
-        <div class="rails" aria-hidden="true">
-          <i class="r6 fin"></i><i class="r18 fin"></i><i class="r19 fin"></i><i class="r20 fin"></i>
-        </div>
-        <a class="fait" data-evenement="terre-et-fondation" href="/legendary-fresco/ja/fresques/fondation/evenements/terre-et-fondation">
-          <span class="fait__date"><b>西暦24152年（推定）</b></span>
-          <span class="fait__titre">ファウンデーションと地球</span>
-          <span class="fait__resume" data-vecu="" hidden>オーロラ、ソラリア、メルポメニア。廃墟から廃墟へ、トレヴィズは死んだ地球までさかのぼる。月では、誰かが彼を待っていた。</span>
-          <span class="fait__resume" data-vecu="daneel" hidden><b>二万年の見守り</b> 月で待っていた。帝国を、セルダンを、ガイアを導いてきた。頭脳は衰え、ファロムの中で生きつづけることを望む。</span>
-          <span class="fait__resume" data-vecu="trevize" hidden><b>自分の選択を理解する</b> ギャラクシアを選んだが、理由がわからない。それを知るには、月まで行かなければならなかった。</span>
-          <span class="fait__resume" data-vecu="pelorat" hidden><b>ついに地球へ</b> 生涯の目標にたどり着くが、それは死んだ世界だった。それでもブリスがいて、答えも手に入れた。</span>
-          <span class="fait__resume" data-vecu="joie" hidden><b>ガイアから遠く離れて</b> 故郷の世界から離れるほど弱っていく。トレヴィズが恐れるソラリアの子ども、ファロムを引きとって守る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#5cc7f0">ゴラン・トレヴィズ</span><span class="pastille" style="--couleur:#d8d3b8">ジャノヴ・ペロラット</span><span class="pastille" style="--couleur:#4fbf8b">ブリス</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
+<section class="tranche">
+<h3 class="tranche__titre">鋼鉄都市 <span>地球人と宇宙人（スペーサー）</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="baley daneel">
+<div class="rails" aria-hidden="true">
+<i class="r5 debut"></i><i class="r6 debut"></i>
+</div>
+<a class="fait" data-evenement="cavernes-acier" href="/legendary-fresco/ja/fresques/fondation/evenements/cavernes-acier/baley">
+<span class="fait__date"><b>西暦4721年（推定）</b></span>
+<span class="fait__titre">鋼鉄都市</span>
+<span class="fait__resume" data-vecu="baley"><b>金属の相棒</b> ニューヨークの警官。空を怖がり、ロボットを見下している。そのロボットと組む捜査に、自分の将来がかかっている。</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span></span>
+</a>
+</li>
+<li class="rangee" data-personnages="baley daneel gladia">
+<div class="rails" aria-hidden="true">
+<i class="r5 milieu"></i><i class="r6 milieu"></i><i class="r8 debut"></i>
+</div>
+<a class="fait" data-evenement="feux-du-soleil" href="/legendary-fresco/ja/fresques/fondation/evenements/feux-du-soleil/baley">
+<span class="fait__date"><b>西暦4722年（推定）</b></span>
+<span class="fait__titre">はだかの太陽</span>
+<span class="fait__resume" data-vecu="baley"><b>むき出しの空の下で</b> 人混みのない世界へ送られ、広い空間と向き合うことになる。最後には、自分の手でカーテンを引きはがす。</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#e79ab5">グレディア</span></span>
+</a>
+</li>
+<li class="rangee" data-personnages="baley daneel giskard gladia">
+<div class="rails" aria-hidden="true">
+<i class="r5 fin"></i><i class="r6 milieu"></i><i class="r7 debut"></i><i class="r8 milieu"></i>
+</div>
+<a class="fait" data-evenement="robots-aube" href="/legendary-fresco/ja/fresques/fondation/evenements/robots-aube/baley">
+<span class="fait__date"><b>西暦4724年（推定）</b></span>
+<span class="fait__titre">夜明けのロボット</span>
+<span class="fait__resume" data-vecu="baley"><b>地球の未来をかけて</b> 失敗すれば、地球は星々を失う。事件を解決し、決して話せない秘密を抱えて帰っていく。</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c98a4b">イライジャ・ベイリ</span><span class="pastille" style="--couleur:#f2d06b">R・ダニール・オリヴォー</span><span class="pastille" style="--couleur:#9fb3c8">R・ジスカルド・レヴェントロフ</span><span class="pastille" style="--couleur:#e79ab5">グレディア</span></span>
+</a>
+</li>
+</ol>
+</section>
 </div>
 <p class="lignes__sources">出典：<a href="https:&#x2f;&#x2f;asimov.fandom.com&#x2f;wiki&#x2f;Asimov_Timeline" rel="noopener">Asimov Wiki「Asimov Timeline」</a>、<a href="https:&#x2f;&#x2f;en.wikipedia.org&#x2f;wiki&#x2f;Foundation_universe" rel="noopener">ウィキペディア英語版「Foundation universe」</a>。絵はすべてオリジナルで、権利者とは関係ありません。</p>
 </section>
-<dialog class="detail" aria-labelledby="detail-titre" data-fermer="閉じる" data-lieu="場所" data-reference="原作の箇所" data-avant="前：{titre}" data-apres="次：{titre}" data-vecu-titre="{personnage}：{titre}" data-annee="この年のまとめ：{titre}"></dialog>
 </main>
 </body>
 </html>

@@ -1,1395 +1,217 @@
 <!doctype html>
 <html data-statique="/legendary-fresco" lang="es">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'self'; object-src 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hyperion, De la muerte de la Tierra a los huérfanos de la hélice: el mural</title>
-  <meta name="description" content="«Los cantos de Hyperion», cuatro novelas y un relato, puestos en el orden del tiempo: la Tierra perdida, los relatos de los siete peregrinos, la caída de la Hegemonía y, después, Raul y Aenea frente a la Iglesia de los resucitados.">
-  <link rel="icon" href="/legendary-fresco/static/icone.svg?v=ca3d634b8e693f8a" type="image/svg+xml">
-  <link rel="stylesheet" href="/legendary-fresco/static/site.css?v=ca3d634b8e693f8a">
-  
-  <script src="/legendary-fresco/static/site.js?v=ca3d634b8e693f8a" type="module"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyperion, De la muerte de la Tierra a los huérfanos de la hélice: el mural</title>
+<meta name="description" content="«Los cantos de Hyperion», cuatro novelas y un relato, puestos en el orden del tiempo: la Tierra perdida, los relatos de los siete peregrinos, la caída de la Hegemonía y, después, Raul y Aenea frente a la Iglesia de los resucitados.">
+<link rel="icon" href="/legendary-fresco/static/icone.svg?v=fdf683573f64d3f0" type="image/svg+xml">
+<link rel="stylesheet" href="/legendary-fresco/static/site.css?v=fdf683573f64d3f0">
+<script src="/legendary-fresco/static/site.js?v=fdf683573f64d3f0" type="module"></script>
 </head>
 <body class="page-fresque style-vitrail">
-  <a class="evitement" href="#contenu">Ir al contenido</a>
-  
+<a class="evitement" href="#contenu">Ir al contenido</a>
 <header class="barre">
-  <a class="barre__marque" href="/legendary-fresco/es">legendaryFresco</a>
-  <span class="barre__oeuvre">Hyperion</span>
-    <nav class="modes" aria-label="Vista">
-    <a class="modes__choix" data-mode="dessin" href="/legendary-fresco/es/fresques/hyperion">Mural</a>
-    <a class="modes__choix" data-mode="lignes" href="/legendary-fresco/es/fresques/hyperion/lignes" aria-current="true">Líneas<span class="modes__suite"> de tiempo</span></a>
-    <a class="modes__choix" data-ordre="" href="/legendary-fresco/es/fresques/hyperion/ordre">Libros</a>
-  </nav>
-  <details class="langues">
-  <summary class="langues__choix" aria-label="Idioma: español">ES</summary>
-  <ul class="langues__liste">
-    <li><a href="/legendary-fresco/fresques/hyperion/lignes/gritche" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/hyperion/lignes/gritche" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="/legendary-fresco/ja/fresques/hyperion/lignes/gritche" lang="ja" hreflang="ja">日本語</a></li>
-  </ul>
+<a class="barre__marque" href="/legendary-fresco/es">legendaryFresco</a>
+<span class="barre__oeuvre">Hyperion</span>
+<nav class="modes" aria-label="Vista">
+<a class="modes__choix" data-mode="dessin" href="/legendary-fresco/es/fresques/hyperion">Mural</a>
+<a class="modes__choix" data-mode="lignes" href="/legendary-fresco/es/fresques/hyperion/lignes" aria-current="true">Líneas<span class="modes__suite"> de tiempo</span></a>
+<a class="modes__choix" data-ordre="" href="/legendary-fresco/es/fresques/hyperion/ordre">Libros</a>
+</nav>
+<details class="langues">
+<summary class="langues__choix" aria-label="Idioma: español">ES</summary>
+<ul class="langues__liste">
+<li><a href="/legendary-fresco/fresques/hyperion/lignes/gritche" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/hyperion/lignes/gritche" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="/legendary-fresco/ja/fresques/hyperion/lignes/gritche" lang="ja" hreflang="ja">日本語</a></li>
+</ul>
 </details>
 </header>
-
-  <main id="contenu">
+<main id="contenu">
 <form class="repere" method="get" action="/legendary-fresco/es/fresques/hyperion">
-  <input type="hidden" name="mode" value="lignes">
-  <input type="hidden" name="personnage" value="gritche">
-  
-  <label class="repere__choix"><span>Contar desde</span>
-    <select name="repere">
-      <optgroup label="Un calendario">
-        <option value="chute" selected>Antes y después de la Caída</option><option value="mission">Desde la misión de Raul</option><option value="terre">Desde la muerte de la Tierra</option>
-      </optgroup>
-      <optgroup label="Un suceso de la historia">
-        <option value="depuis-grande-erreur">El Gran Error</option><option value="depuis-depart-silenus">El último hijo de la Tierra</option><option value="depuis-terre-qui-meurt">El poeta sin palabras</option><option value="depuis-cite-des-poetes">La Ciudad de los Poetas</option><option value="depuis-muse">Una musa de cuchillas</option><option value="depuis-cruciforme">El pueblo de la cruz</option><option value="depuis-sphinx-rachel">La noche de la Esfinge</option><option value="depuis-arbre-tesla">Siete años en el árbol</option><option value="depuis-bataille-kassad">Los amantes de la guerra</option><option value="depuis-johnny">El cliente que ya está muerto</option><option value="depuis-yggdrasill">Siete peregrinos, una nave arbórea</option><option value="depuis-mer-des-herbes">El mar de Hierba</option><option value="depuis-vallee">El valle de las Tumbas</option><option value="depuis-mort-hoyt">Un sacerdote por otro</option><option value="depuis-arbre-aux-epines">El árbol de espinas</option><option value="depuis-dernier-combat">El último combate de Kassad</option><option value="depuis-rome">La segunda muerte de John Keats</option><option value="depuis-fin-des-portes">Gladstone apaga las estrellas</option><option value="depuis-gritche-de-verre">El Alcaudón de cristal</option><option value="depuis-rachel-revient">La niña y la mujer</option><option value="depuis-adieu-consul">La alfombra del Cónsul</option><option value="depuis-jules-vi">El papa envenenado</option><option value="depuis-enee-disparait">La niña entra en la Esfinge</option><option value="depuis-raul">Raul, condenado y salvado</option><option value="depuis-sortie-du-sphinx">La alfombra en la tormenta</option><option value="depuis-tethys">La balsa en el Tetis</option><option value="depuis-sol-draconi">El sacerdote bajo el hielo</option><option value="depuis-bosquet-de-dieu">Nemes contra el Alcaudón</option><option value="depuis-vieille-terre">La casa sobre la cascada</option><option value="depuis-planete-de-nuages">Un kayak en el cielo</option><option value="depuis-mutinerie">El motín del «Rafael»</option><option value="depuis-tien-shan">El templo suspendido</option><option value="depuis-arbre-etoile">El árbol alrededor del sol</option><option value="depuis-martyre">El Momento Compartido</option><option value="depuis-boite">La caja del gato</option><option value="depuis-retour-terre">Nuestro poeta</option><option value="depuis-orphelins">Huérfanos de la hélice</option>
-      </optgroup>
-    </select>
-  </label>
-  <button class="repere__valider" type="submit">Cambiar</button>
-  <p class="repere__zero">Año 0: la Caída, cuando saltan por los aires las puertas entre los mundos. Las novelas «Endymion» cuentan así.</p>
-  <nav class="modes regroupement" aria-label="Número de viñetas">
-    <a class="modes__choix" data-regroupement="" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" aria-current="true">Todo</a>
-    <a class="modes__choix" data-regroupement="annees" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche">Por año</a>
-  </nav>
+<input type="hidden" name="mode" value="lignes">
+<input type="hidden" name="personnage" value="gritche">
+<p class="repere__zero">Año 0: la Caída, cuando saltan por los aires las puertas entre los mundos. Las novelas «Endymion» cuentan así.</p>
+<nav class="modes regroupement" aria-label="Número de viñetas">
+<a class="modes__choix" data-regroupement="" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" aria-current="true">Todo</a>
+<a class="modes__choix" data-regroupement="annees" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche">Por año</a>
+</nav>
 </form>
 <h1 class="lecteur-seul">Hyperion: De la muerte de la Tierra a los huérfanos de la hélice</h1>
-<section class="dessin" data-vue="dessin" data-slug="hyperion" aria-label="El mural dibujado" hidden>
-  <div class="defileur" tabindex="0" role="region" aria-label="Mural que se desplaza de izquierda a derecha">
-    <div class="toile">
-      <img class="toile__fond" data-dans="" src="/legendary-fresco/static/fresques/hyperion/fond.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      <img class="toile__fond" data-vignette="" src="/legendary-fresco/static/fresques/hyperion/fond-annees.svg?v=ca3d634b8e693f8a" alt="" loading="lazy" draggable="false">
-      <div class="panneau panneau--titre">
-        <p class="panneau__grand">Hyperion</p>
-        <p class="panneau__sous">De la muerte de la Tierra a los huérfanos de la hélice</p>
-        <p class="panneau__texte">«Los cantos de Hyperion», cuatro novelas y un relato, puestos en el orden del tiempo: la Tierra perdida, los relatos de los siete peregrinos, la caída de la Hegemonía y, después, Raul y Aenea frente a la Iglesia de los resucitados.</p>
-        <p class="panneau__alerte">Este fresco llega hasta la última página: revela las muertes, las identidades ocultas y el final.</p>
-      </div>
-      
-      <div class="panneau" id="epoque-terre">
-        <h2 class="panneau__titre">La Tierra perdida</h2>
-        <p class="panneau__sous">Un agujero negro, un exilio y un poeta</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-grande-erreur" data-evenement="grande-erreur" href="/legendary-fresco/es/fresques/hyperion/evenements/grande-erreur" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/grande-erreur.svg?v=ca3d634b8e693f8a" alt="La Tierra agrietada, un agujero negro en el corazón, rodeada de naves que se alejan" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">El Gran Error</span>
-          <span class="cartouche__date"><b>−526</b> · Año 2238 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-depart-silenus" data-evenement="depart-silenus" href="/legendary-fresco/es/fresques/hyperion/evenements/depart-silenus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/depart-silenus.svg?v=ca3d634b8e693f8a" alt="Un joven dormido en un ataúd de cristal, la Tierra rompiéndose detrás de él" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">El último hijo de la Tierra</span>
-          <span class="cartouche__date"><b>−426</b> · Año 2338 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-terre-qui-meurt" data-evenement="terre-qui-meurt" href="/legendary-fresco/es/fresques/hyperion/evenements/terre-qui-meurt" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/terre-qui-meurt.svg?v=ca3d634b8e693f8a" alt="Un hombre en un canal de barro, palabras luminosas que se elevan de sus manos" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">El poeta sin palabras</span>
-          <span class="cartouche__date"><b>−259 a −255</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-cite-des-poetes" data-evenement="cite-des-poetes" href="/legendary-fresco/es/fresques/hyperion/evenements/cite-des-poetes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/cite-des-poetes.svg?v=ca3d634b8e693f8a" alt="Una ciudad de cúpulas y torres blancas al borde del desierto, un rey melancólico ante ella" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">La Ciudad de los Poetas</span>
-          <span class="cartouche__date"><b>−240</b> · Año 2524 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-muse" data-evenement="muse" href="/legendary-fresco/es/fresques/hyperion/evenements/muse" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/muse.svg?v=ca3d634b8e693f8a" alt="El Alcaudón sujeta a un rey con sus cuatro brazos, hojas en llamas vuelan a su alrededor" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Una musa de cuchillas</span>
-          <span class="cartouche__date"><b>−231 a −210</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-recits">
-        <h2 class="panneau__titre">Los relatos de los peregrinos</h2>
-        <p class="panneau__sous">Lo que vivió cada uno antes de partir</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-siri" data-evenement="siri" href="/legendary-fresco/es/fresques/hyperion/evenements/siri" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/siri.svg?v=ca3d634b8e693f8a" alt="Una pareja en una alfombra voladora sobre islas con velas y delfines" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Merin y Siri</span>
-          <span class="cartouche__date"><b>−100 a −45 (estimación)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-cruciforme" data-evenement="cruciforme" href="/legendary-fresco/es/fresques/hyperion/evenements/cruciforme" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/cruciforme.svg?v=ca3d634b8e693f8a" alt="Una caverna tapizada de cruces luminosas, un sacerdote en pie ante dos ojos rojos" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El pueblo de la cruz</span>
-          <span class="cartouche__date"><b>−31</b> · Año 2733 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-sphinx-rachel" data-evenement="sphinx-rachel" href="/legendary-fresco/es/fresques/hyperion/evenements/sphinx-rachel" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/sphinx-rachel.svg?v=ca3d634b8e693f8a" alt="Una joven en una tumba de piedra, rodeada de relojes que giran al revés" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La noche de la Esfinge</span>
-          <span class="cartouche__date"><b>−25</b> · Año 2739 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-arbre-tesla" data-evenement="arbre-tesla" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-tesla" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/arbre-tesla.svg?v=ca3d634b8e693f8a" alt="Un hombre clavado a un árbol herido por el rayo, un joven sacerdote de rodillas ante él" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Siete años en el árbol</span>
-          <span class="cartouche__date"><b>−24</b> · Año 2740 de los libros</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-bataille-kassad" data-evenement="bataille-kassad" href="/legendary-fresco/es/fresques/hyperion/evenements/bataille-kassad" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/bataille-kassad.svg?v=ca3d634b8e693f8a" alt="Un guerrero y una mujer con armadura de plata, espalda contra espalda, el Alcaudón detrás de ellos" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Los amantes de la guerra</span>
-          <span class="cartouche__date"><b>−16</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="pelerins" href="/legendary-fresco/es/fresques/hyperion/annees/lignes#annee-pelerins" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/yggdrasill.svg?v=ca3d634b8e693f8a" alt="Un árbol gigante flotando en el espacio, siete siluetas en una rama" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La peregrinación y la Caída</span>
-          <span class="cartouche__date"><b data-date="johnny">0 (aprox.)</b> · 12 sucesos</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="pelerins" id="scene-johnny" data-evenement="johnny" href="/legendary-fresco/es/fresques/hyperion/evenements/johnny" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/johnny.svg?v=ca3d634b8e693f8a" alt="Una detective y un joven con rasgos de poeta bajo una lluvia de neones" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El cliente que ya está muerto</span>
-          <span class="cartouche__date"><b>0 (aprox.)</b> · Unas semanas antes de la peregrinación</span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-pelerinage" data-dans="pelerins">
-        <h2 class="panneau__titre">La peregrinación</h2>
-        <p class="panneau__sous">Siete viajeros hacia las Tumbas de Tiempo</p>
-      </div>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-yggdrasill" data-evenement="yggdrasill" href="/legendary-fresco/es/fresques/hyperion/evenements/yggdrasill" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/yggdrasill.svg?v=ca3d634b8e693f8a" alt="Un árbol gigante flotando en el espacio, siete siluetas en una rama" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Siete peregrinos, una nave arbórea</span>
-          <span class="cartouche__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-mer-des-herbes" data-evenement="mer-des-herbes" href="/legendary-fresco/es/fresques/hyperion/evenements/mer-des-herbes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/mer-des-herbes.svg?v=ca3d634b8e693f8a" alt="Un carro de velas y gran rueda sobre un mar de hierba, una explosión en la noche" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El mar de Hierba</span>
-          <span class="cartouche__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-vallee" data-evenement="vallee" href="/legendary-fresco/es/fresques/hyperion/evenements/vallee" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/vallee.svg?v=ca3d634b8e693f8a" alt="Seis viajeros de espaldas ante un valle de tumbas luminosas bajo un cielo de guerra" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El valle de las Tumbas</span>
-          <span class="cartouche__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-chute" data-dans="pelerins">
-        <h2 class="panneau__titre">La caída de Hyperion</h2>
-        <p class="panneau__sous">El Alcaudón, la guerra y el fin de las puertas</p>
-      </div>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-mort-hoyt" data-evenement="mort-hoyt" href="/legendary-fresco/es/fresques/hyperion/evenements/mort-hoyt" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/mort-hoyt.svg?v=ca3d634b8e693f8a" alt="Dos sacerdotes en espejo, uno cae y el otro se levanta, unidos por una cruz roja" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Un sacerdote por otro</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-arbre-aux-epines" data-evenement="arbre-aux-epines" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-aux-epines" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/arbre-aux-epines.svg?v=ca3d634b8e693f8a" alt="Un árbol de acero de espinas inmensas, un poeta enganchado a una rama" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El árbol de espinas</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-dernier-combat" data-evenement="dernier-combat" href="/legendary-fresco/es/fresques/hyperion/evenements/dernier-combat" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/dernier-combat.svg?v=ca3d634b8e693f8a" alt="Un guerrero solo ante una fila de monstruos de ojos rojos, el estandarte en alto" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El último combate de Kassad</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-rome" data-evenement="rome" href="/legendary-fresco/es/fresques/hyperion/evenements/rome" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/rome.svg?v=ca3d634b8e693f8a" alt="Un joven moribundo en la ventana de una habitación de Roma, ante una escalinata y una fuente" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La segunda muerte de John Keats</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-fin-des-portes" data-evenement="fin-des-portes" href="/legendary-fresco/es/fresques/hyperion/evenements/fin-des-portes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/fin-des-portes.svg?v=ca3d634b8e693f8a" alt="Una mujer sola ante una rueda de puertas luminosas que estallan en pedazos" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Gladstone apaga las estrellas</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-gritche-de-verre" data-evenement="gritche-de-verre" href="/legendary-fresco/es/fresques/hyperion/evenements/gritche-de-verre" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/gritche-de-verre.svg?v=ca3d634b8e693f8a" alt="Una mujer toca con el dedo al Alcaudón, convertido en cristal transparente que se agrieta" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El Alcaudón de cristal</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-rachel-revient" data-evenement="rachel-revient" href="/legendary-fresco/es/fresques/hyperion/evenements/rachel-revient" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/rachel-revient.svg?v=ca3d634b8e693f8a" alt="Una mujer de luz sale de la Esfinge y tiende un recién nacido a un anciano" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La niña y la mujer</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="pelerins" id="scene-adieu-consul" data-evenement="adieu-consul" href="/legendary-fresco/es/fresques/hyperion/evenements/adieu-consul" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/adieu-consul.svg?v=ca3d634b8e693f8a" alt="Una nave se eleva sobre una ciudad iluminada, una mujer embarazada le dice adiós con la mano" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La alfombra del Cónsul</span>
-          <span class="cartouche__date"><b>0</b> · Cinco meses después de la Caída</span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-pax">
-        <h2 class="panneau__titre">Pax</h2>
-        <p class="panneau__sous">La Iglesia de la cruz y la niña escondida</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-jules-vi" data-evenement="jules-vi" href="/legendary-fresco/es/fresques/hyperion/evenements/jules-vi" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/jules-vi.svg?v=ca3d634b8e693f8a" alt="Un papa en su trono sostiene una copa, una gran cruz roja brilla detrás de él" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El papa envenenado</span>
-          <span class="cartouche__date"><b>+9</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-enee-disparait" data-evenement="enee-disparait" href="/legendary-fresco/es/fresques/hyperion/evenements/enee-disparait" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/enee-disparait.svg?v=ca3d634b8e693f8a" alt="Una niña diminuta ante la puerta luminosa de una esfinge con alas de piedra" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La niña entra en la Esfinge</span>
-          <span class="cartouche__date"><b>+12 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-endymion">
-        <h2 class="panneau__titre">Endymion</h2>
-        <p class="panneau__sous">Un guía, una niña y una balsa</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="fuite" href="/legendary-fresco/es/fresques/hyperion/annees/lignes#annee-fuite" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/tethys.svg?v=ca3d634b8e693f8a" alt="Una balsa con una tienda pasa bajo un arco, con el mar de otro mundo al otro lado" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La niña y la balsa</span>
-          <span class="cartouche__date"><b data-date="raul">+274</b> · 5 sucesos</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="fuite" id="scene-raul" data-evenement="raul" href="/legendary-fresco/es/fresques/hyperion/evenements/raul" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/raul.svg?v=ca3d634b8e693f8a" alt="Un joven despierta en una torre, un anciano conectado a máquinas lo señala con el dedo" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Raul, condenado y salvado</span>
-          <span class="cartouche__date"><b>+274</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fuite" id="scene-sortie-du-sphinx" data-evenement="sortie-du-sphinx" href="/legendary-fresco/es/fresques/hyperion/evenements/sortie-du-sphinx" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/sortie-du-sphinx.svg?v=ca3d634b8e693f8a" alt="Una alfombra voladora cruza una tormenta de arena, el Alcaudón y unos soldados debajo" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La alfombra en la tormenta</span>
-          <span class="cartouche__date"><b>+274</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fuite" id="scene-tethys" data-evenement="tethys" href="/legendary-fresco/es/fresques/hyperion/evenements/tethys" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/tethys.svg?v=ca3d634b8e693f8a" alt="Una balsa con una tienda pasa bajo un arco, con el mar de otro mundo al otro lado" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La balsa en el Tetis</span>
-          <span class="cartouche__date"><b>+274</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fuite" id="scene-sol-draconi" data-evenement="sol-draconi" href="/legendary-fresco/es/fresques/hyperion/evenements/sol-draconi" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/sol-draconi.svg?v=ca3d634b8e693f8a" alt="Una ciudad presa en el hielo azul, una ventana iluminada donde cuatro personas leen junto al fuego" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El sacerdote bajo el hielo</span>
-          <span class="cartouche__date"><b>+274</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fuite" id="scene-bosquet-de-dieu" data-evenement="bosquet-de-dieu" href="/legendary-fresco/es/fresques/hyperion/evenements/bosquet-de-dieu" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/bosquet-de-dieu.svg?v=ca3d634b8e693f8a" alt="El Alcaudón y una mujer de metal líquido se enfrentan en un bosque quemado, un rayo cae del cielo" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Nemes contra el Alcaudón</span>
-          <span class="cartouche__date"><b>+274</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-vieille-terre" data-evenement="vieille-terre" href="/legendary-fresco/es/fresques/hyperion/evenements/vieille-terre" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/vieille-terre.svg?v=ca3d634b8e693f8a" alt="Una casa con terrazas de piedra sobre una cascada, en un bosque de otoño" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La casa sobre la cascada</span>
-          <span class="cartouche__date"><b>+274 a +278</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-eveil">
-        <h2 class="panneau__titre">El ascenso de Endymion</h2>
-        <p class="panneau__sous">La que enseña</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="separes" href="/legendary-fresco/es/fresques/hyperion/annees/lignes#annee-separes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/planete-de-nuages.svg?v=ca3d634b8e693f8a" alt="Un kayak colgado de una vela entre nubes inmensas, una criatura gigante detrás" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Cada uno por su lado</span>
-          <span class="cartouche__date"><b data-date="planete-de-nuages">+278 (aprox.)</b> · 2 sucesos</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="separes" id="scene-planete-de-nuages" data-evenement="planete-de-nuages" href="/legendary-fresco/es/fresques/hyperion/evenements/planete-de-nuages" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/planete-de-nuages.svg?v=ca3d634b8e693f8a" alt="Un kayak colgado de una vela entre nubes inmensas, una criatura gigante detrás" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Un kayak en el cielo</span>
-          <span class="cartouche__date"><b>+278 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="separes" id="scene-mutinerie" data-evenement="mutinerie" href="/legendary-fresco/es/fresques/hyperion/evenements/mutinerie" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/mutinerie.svg?v=ca3d634b8e693f8a" alt="Una nave esbelta da media vuelta y se coloca entre una flota y un asteroide habitado" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El motín del «Rafael»</span>
-          <span class="cartouche__date"><b>+278 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="celle-qui-enseigne" href="/legendary-fresco/es/fresques/hyperion/annees/lignes#annee-celle-qui-enseigne" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/martyre.svg?v=ca3d634b8e693f8a" alt="Una joven de pie en un rosetón de fuego, rostros de todos los mundos a su alrededor" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La que enseña</span>
-          <span class="cartouche__date"><b data-date="tien-shan">+283 (aprox.)</b> · 4 sucesos</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="celle-qui-enseigne" id="scene-tien-shan" data-evenement="tien-shan" href="/legendary-fresco/es/fresques/hyperion/evenements/tien-shan" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/tien-shan.svg?v=ca3d634b8e693f8a" alt="Un templo rojo aferrado a un acantilado sobre un mar de nubes, dos siluetas en la pasarela" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El templo suspendido</span>
-          <span class="cartouche__date"><b>+283 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="celle-qui-enseigne" id="scene-arbre-etoile" data-evenement="arbre-etoile" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-etoile" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/arbre-etoile.svg?v=ca3d634b8e693f8a" alt="Una esfera de ramas y hojas alrededor de un sol, seres alados de luz en primer plano" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El árbol alrededor del sol</span>
-          <span class="cartouche__date"><b>+283 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="celle-qui-enseigne" id="scene-martyre" data-evenement="martyre" href="/legendary-fresco/es/fresques/hyperion/evenements/martyre" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/martyre.svg?v=ca3d634b8e693f8a" alt="Una joven de pie en un rosetón de fuego, rostros de todos los mundos a su alrededor" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">El Momento Compartido</span>
-          <span class="cartouche__date"><b>+283 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="celle-qui-enseigne" id="scene-boite" data-evenement="boite" href="/legendary-fresco/es/fresques/hyperion/evenements/boite" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/boite.svg?v=ca3d634b8e693f8a" alt="Un hombre escribe en una celda ovalada que flota en el espacio, notas de luz atraviesan las paredes" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">La caja del gato</span>
-          <span class="cartouche__date"><b>+283 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-retour-terre" data-evenement="retour-terre" href="/legendary-fresco/es/fresques/hyperion/evenements/retour-terre" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/retour-terre.svg?v=ca3d634b8e693f8a" alt="Una pareja se aleja volando en una alfombra sobre un río, una tumba y el Alcaudón inmóvil en la colina" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Nuestro poeta</span>
-          <span class="cartouche__date"><b>+284 (aprox.)</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-apres">
-        <h2 class="panneau__titre">Mucho más tarde</h2>
-        <p class="panneau__sous">Un pueblo que partió en busca de su mundo</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-orphelins" data-evenement="orphelins" href="/legendary-fresco/es/fresques/hyperion/evenements/orphelins" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/hyperion/scenes/orphelins.svg?v=ca3d634b8e693f8a" alt="Una nave en doble hélice pasa ante un anillo de bosque, una máquina monstruosa a lo lejos" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">Huérfanos de la hélice</span>
-          <span class="cartouche__date"><b>+783 (aprox.)</b> · Quinientos años después del Momento Compartido</span>
-        </span>
-      </a>
-      
-      
-      <img class="toile__avant" data-dans="" src="/legendary-fresco/static/fresques/hyperion/avant.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      <img class="toile__avant" data-vignette="" src="/legendary-fresco/static/fresques/hyperion/avant-annees.svg?v=ca3d634b8e693f8a" alt="" loading="lazy" draggable="false">
-    </div>
-  </div>
-  <img class="navire" src="/legendary-fresco/static/fresques/hyperion/navire.svg?v=ca3d634b8e693f8a" alt="" width="150" height="150">
-  <nav class="reperes" aria-label="Épocas">
-    <a class="reperes__lien" href="#epoque-terre">La Tierra perdida</a><a class="reperes__lien" href="#epoque-recits">Los relatos de los peregrinos</a><a class="reperes__lien" data-dans="pelerins" href="#epoque-pelerinage">La peregrinación</a><a class="reperes__lien" data-dans="pelerins" href="#epoque-chute">La caída de Hyperion</a><a class="reperes__lien" href="#epoque-pax">Pax</a><a class="reperes__lien" href="#epoque-endymion">Endymion</a><a class="reperes__lien" href="#epoque-eveil">El ascenso de Endymion</a><a class="reperes__lien" href="#epoque-apres">Mucho más tarde</a>
-  </nav>
+<section class="dessin" data-vue="dessin" data-slug="hyperion" aria-label="El mural dibujado" data-source="/legendary-fresco/es/fresques/hyperion" hidden>
 </section>
 <section class="lignes" data-vue="lignes" aria-label="Las líneas de tiempo">
-  <div class="lignes__tete">
-  <h2><span class="lignes__sujet" data-tous="Hyperion">El Alcaudón</span>, suceso a suceso</h2>
-  <p>Cada color sigue a un personaje. Elige uno para leer su historia, vivida desde su lado.</p>
-  <p class="lignes__note">Los libros se contradicen. «Hyperion» sitúa la peregrinación hacia 2764; los dos «Endymion» hacen caer la Hegemonía hacia 2852. Por eso contamos los años en torno a la Caída, y situamos la peregrinación en ese mismo año, como en el relato. «Estimación» señala un suceso que los libros no fechan.</p>
+<div class="lignes__tete">
+<h2><span class="lignes__sujet" data-tous="Hyperion">El Alcaudón</span>, suceso a suceso</h2>
+<p>Cada color sigue a un personaje. Elige uno para leer su historia, vivida desde su lado.</p>
+<p class="lignes__note">Los libros se contradicen. «Hyperion» sitúa la peregrinación hacia 2764; los dos «Endymion» hacen caer la Hegemonía hacia 2852. Por eso contamos los años en torno a la Caída, y situamos la peregrinación en ese mismo año, como en el relato. «Estimación» señala un suceso que los libros no fechan.</p>
 </div>
 <nav class="filtres" aria-label="Filtrar por personaje">
-  <a class="filtre" data-personnage="" href="/legendary-fresco/es/fresques/hyperion/lignes">Todos</a>
-  
-  <a class="filtre" data-personnage="silenus" href="/legendary-fresco/es/fresques/hyperion/lignes/silenus" style="--couleur:#f2a65a">Martin Silenus</a>
-  
-  <a class="filtre" data-personnage="gritche" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" style="--couleur:#c9d6e2" aria-current="true">El Alcaudón</a>
-  
-  <a class="filtre" data-personnage="consul" href="/legendary-fresco/es/fresques/hyperion/lignes/consul" style="--couleur:#6fb1e0">El Cónsul</a>
-  
-  <a class="filtre" data-personnage="hoyt" href="/legendary-fresco/es/fresques/hyperion/lignes/hoyt" style="--couleur:#d9c5f2">Lenar Hoyt</a>
-  
-  <a class="filtre" data-personnage="dure" href="/legendary-fresco/es/fresques/hyperion/lignes/dure" style="--couleur:#a98be0">Paul Duré</a>
-  
-  <a class="filtre" data-personnage="kassad" href="/legendary-fresco/es/fresques/hyperion/lignes/kassad" style="--couleur:#e4685d">Fedmahn Kassad</a>
-  
-  <a class="filtre" data-personnage="sol" href="/legendary-fresco/es/fresques/hyperion/lignes/sol" style="--couleur:#d8b25c">Sol Weintraub</a>
-  
-  <a class="filtre" data-personnage="rachel" href="/legendary-fresco/es/fresques/hyperion/lignes/rachel" style="--couleur:#8fe0c8">Rachel, llamada Moneta</a>
-  
-  <a class="filtre" data-personnage="brawne" href="/legendary-fresco/es/fresques/hyperion/lignes/brawne" style="--couleur:#e58bb0">Brawne Lamia</a>
-  
-  <a class="filtre" data-personnage="keats" href="/legendary-fresco/es/fresques/hyperion/lignes/keats" style="--couleur:#9ccf6a">Johnny, el segundo Keats</a>
-  
-  <a class="filtre" data-personnage="masteen" href="/legendary-fresco/es/fresques/hyperion/lignes/masteen" style="--couleur:#5fae7a">Het Masteen</a>
-  
-  <a class="filtre" data-personnage="gladstone" href="/legendary-fresco/es/fresques/hyperion/lignes/gladstone" style="--couleur:#f0d48a">Meina Gladstone</a>
-  
-  <a class="filtre" data-personnage="billy" href="/legendary-fresco/es/fresques/hyperion/lignes/billy" style="--couleur:#b0a0d0">El rey Billy el Triste</a>
-  
-  <a class="filtre" data-personnage="merin" href="/legendary-fresco/es/fresques/hyperion/lignes/merin" style="--couleur:#58c0c8">Merin Aspic</a>
-  
-  <a class="filtre" data-personnage="siri" href="/legendary-fresco/es/fresques/hyperion/lignes/siri" style="--couleur:#f58f7a">Siri</a>
-  
-  <a class="filtre" data-personnage="enee" href="/legendary-fresco/es/fresques/hyperion/lignes/enee" style="--couleur:#ffd166">Aenea</a>
-  
-  <a class="filtre" data-personnage="raul" href="/legendary-fresco/es/fresques/hyperion/lignes/raul" style="--couleur:#7ea6f5">Raul Endymion</a>
-  
-  <a class="filtre" data-personnage="bettik" href="/legendary-fresco/es/fresques/hyperion/lignes/bettik" style="--couleur:#4fa3d9">A. Bettik</a>
-  
-  <a class="filtre" data-personnage="soya" href="/legendary-fresco/es/fresques/hyperion/lignes/soya" style="--couleur:#e0785a">Federico de Soya</a>
-  
-  <a class="filtre" data-personnage="nemes" href="/legendary-fresco/es/fresques/hyperion/lignes/nemes" style="--couleur:#b8c4c0">Rhadamanth Nemes</a>
-  
+<a class="filtre" data-personnage="" href="/legendary-fresco/es/fresques/hyperion/lignes">Todos</a>
+<a class="filtre" data-personnage="silenus" href="/legendary-fresco/es/fresques/hyperion/lignes/silenus" style="--couleur:#f2a65a">Martin Silenus</a>
+<a class="filtre" data-personnage="gritche" href="/legendary-fresco/es/fresques/hyperion/lignes/gritche" style="--couleur:#c9d6e2" aria-current="true">El Alcaudón</a>
+<a class="filtre" data-personnage="consul" href="/legendary-fresco/es/fresques/hyperion/lignes/consul" style="--couleur:#6fb1e0">El Cónsul</a>
+<a class="filtre" data-personnage="hoyt" href="/legendary-fresco/es/fresques/hyperion/lignes/hoyt" style="--couleur:#d9c5f2">Lenar Hoyt</a>
+<a class="filtre" data-personnage="dure" href="/legendary-fresco/es/fresques/hyperion/lignes/dure" style="--couleur:#a98be0">Paul Duré</a>
+<a class="filtre" data-personnage="kassad" href="/legendary-fresco/es/fresques/hyperion/lignes/kassad" style="--couleur:#e4685d">Fedmahn Kassad</a>
+<a class="filtre" data-personnage="sol" href="/legendary-fresco/es/fresques/hyperion/lignes/sol" style="--couleur:#d8b25c">Sol Weintraub</a>
+<a class="filtre" data-personnage="rachel" href="/legendary-fresco/es/fresques/hyperion/lignes/rachel" style="--couleur:#8fe0c8">Rachel, llamada Moneta</a>
+<a class="filtre" data-personnage="brawne" href="/legendary-fresco/es/fresques/hyperion/lignes/brawne" style="--couleur:#e58bb0">Brawne Lamia</a>
+<a class="filtre" data-personnage="keats" href="/legendary-fresco/es/fresques/hyperion/lignes/keats" style="--couleur:#9ccf6a">Johnny, el segundo Keats</a>
+<a class="filtre" data-personnage="masteen" href="/legendary-fresco/es/fresques/hyperion/lignes/masteen" style="--couleur:#5fae7a">Het Masteen</a>
+<a class="filtre" data-personnage="gladstone" href="/legendary-fresco/es/fresques/hyperion/lignes/gladstone" style="--couleur:#f0d48a">Meina Gladstone</a>
+<a class="filtre" data-personnage="billy" href="/legendary-fresco/es/fresques/hyperion/lignes/billy" style="--couleur:#b0a0d0">El rey Billy el Triste</a>
+<a class="filtre" data-personnage="merin" href="/legendary-fresco/es/fresques/hyperion/lignes/merin" style="--couleur:#58c0c8">Merin Aspic</a>
+<a class="filtre" data-personnage="siri" href="/legendary-fresco/es/fresques/hyperion/lignes/siri" style="--couleur:#f58f7a">Siri</a>
+<a class="filtre" data-personnage="enee" href="/legendary-fresco/es/fresques/hyperion/lignes/enee" style="--couleur:#ffd166">Aenea</a>
+<a class="filtre" data-personnage="raul" href="/legendary-fresco/es/fresques/hyperion/lignes/raul" style="--couleur:#7ea6f5">Raul Endymion</a>
+<a class="filtre" data-personnage="bettik" href="/legendary-fresco/es/fresques/hyperion/lignes/bettik" style="--couleur:#4fa3d9">A. Bettik</a>
+<a class="filtre" data-personnage="soya" href="/legendary-fresco/es/fresques/hyperion/lignes/soya" style="--couleur:#e0785a">Federico de Soya</a>
+<a class="filtre" data-personnage="nemes" href="/legendary-fresco/es/fresques/hyperion/lignes/nemes" style="--couleur:#b8c4c0">Rhadamanth Nemes</a>
 </nav>
 <p class="lignes__compte" role="status" data-un="{n} suceso" data-plusieurs="{n} sucesos" data-suivi="{personnage}: {compte}"></p>
 <style>
-.r1{--couleur:#f2a65a;grid-column:1}.reseau[data-filtre="silenus"] .rails .r1{display:block;grid-column:1}
 .r2{--couleur:#c9d6e2;grid-column:2}.reseau[data-filtre="gritche"] .rails .r2{display:block;grid-column:1}
-.r3{--couleur:#6fb1e0;grid-column:3}.reseau[data-filtre="consul"] .rails .r3{display:block;grid-column:1}
-.r4{--couleur:#d9c5f2;grid-column:4}.reseau[data-filtre="hoyt"] .rails .r4{display:block;grid-column:1}
-.r5{--couleur:#a98be0;grid-column:5}.reseau[data-filtre="dure"] .rails .r5{display:block;grid-column:1}
-.r6{--couleur:#e4685d;grid-column:6}.reseau[data-filtre="kassad"] .rails .r6{display:block;grid-column:1}
-.r7{--couleur:#d8b25c;grid-column:7}.reseau[data-filtre="sol"] .rails .r7{display:block;grid-column:1}
-.r8{--couleur:#8fe0c8;grid-column:8}.reseau[data-filtre="rachel"] .rails .r8{display:block;grid-column:1}
-.r9{--couleur:#e58bb0;grid-column:9}.reseau[data-filtre="brawne"] .rails .r9{display:block;grid-column:1}
-.r10{--couleur:#9ccf6a;grid-column:10}.reseau[data-filtre="keats"] .rails .r10{display:block;grid-column:1}
-.r11{--couleur:#5fae7a;grid-column:11}.reseau[data-filtre="masteen"] .rails .r11{display:block;grid-column:1}
-.r12{--couleur:#f0d48a;grid-column:12}.reseau[data-filtre="gladstone"] .rails .r12{display:block;grid-column:1}
-.r13{--couleur:#b0a0d0;grid-column:13}.reseau[data-filtre="billy"] .rails .r13{display:block;grid-column:1}
-.r14{--couleur:#58c0c8;grid-column:14}.reseau[data-filtre="merin"] .rails .r14{display:block;grid-column:1}
-.r15{--couleur:#f58f7a;grid-column:15}.reseau[data-filtre="siri"] .rails .r15{display:block;grid-column:1}
-.r16{--couleur:#ffd166;grid-column:16}.reseau[data-filtre="enee"] .rails .r16{display:block;grid-column:1}
-.r17{--couleur:#7ea6f5;grid-column:17}.reseau[data-filtre="raul"] .rails .r17{display:block;grid-column:1}
-.r18{--couleur:#4fa3d9;grid-column:18}.reseau[data-filtre="bettik"] .rails .r18{display:block;grid-column:1}
-.r19{--couleur:#e0785a;grid-column:19}.reseau[data-filtre="soya"] .rails .r19{display:block;grid-column:1}
-.r20{--couleur:#b8c4c0;grid-column:20}.reseau[data-filtre="nemes"] .rails .r20{display:block;grid-column:1}
 </style>
 <div class="reseau" data-filtre="gritche" style="--colonnes:20">
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">La Tierra perdida <span>Un agujero negro, un exilio y un poeta</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="">
-        <div class="rails" aria-hidden="true">
-          
-        </div>
-        <a class="fait" data-evenement="grande-erreur" href="/legendary-fresco/es/fresques/hyperion/evenements/grande-erreur">
-          <span class="fait__date"><b>−526</b> · Año 2238 de los libros</span>
-          <span class="fait__titre">El Gran Error</span>
-          <span class="fait__resume" data-vecu="" hidden>En Kiev, un experimento sale mal: un agujero negro minúsculo escapa y cae al corazón de la Tierra. Se la comerá por dentro durante cien años.</span>
-                    
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="silenus">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 debut"></i>
-        </div>
-        <a class="fait" data-evenement="depart-silenus" href="/legendary-fresco/es/fresques/hyperion/evenements/depart-silenus">
-          <span class="fait__date"><b>−426</b> · Año 2338 de los libros</span>
-          <span class="fait__titre">El último hijo de la Tierra</span>
-          <span class="fait__resume" data-vecu="" hidden>Martin Silenus tiene veinte años y su familia está arruinada. Su madre lo duerme en una nave lenta, justo antes del fin del mundo.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Dormido antes del final</b> Deja la Tierra durmiendo. Será uno de los últimos hombres vivos que la conocieron.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="silenus">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="terre-qui-meurt" href="/legendary-fresco/es/fresques/hyperion/evenements/terre-qui-meurt">
-          <span class="fait__date"><b>−259 a −255</b></span>
-          <span class="fait__titre">El poeta sin palabras</span>
-          <span class="fait__resume" data-vecu="" hidden>Silenus despierta en un mundo de barro, pobre, con el cerebro dañado. De todo el idioma solo le quedan unas cuantas palabrotas.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Palabrotas, y luego un poema</b> Lo ha perdido todo, hasta el lenguaje. Vuelve la poesía, luego la gloria, luego el asco de escribir continuaciones por dinero.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="billy silenus">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r13 debut"></i>
-        </div>
-        <a class="fait" data-evenement="cite-des-poetes" href="/legendary-fresco/es/fresques/hyperion/evenements/cite-des-poetes">
-          <span class="fait__date"><b>−240</b> · Año 2524 de los libros</span>
-          <span class="fait__titre">La Ciudad de los Poetas</span>
-          <span class="fait__resume" data-vecu="" hidden>El rey Billy el Triste lleva a sus artistas al fin del mundo conocido. Junto a unas tumbas extrañas, levanta una ciudad solo para ellos.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>La página en blanco</b> Ha seguido a su mecenas y amigo. Su musa, en cambio, no hizo el viaje.</span>
-          <span class="fait__resume" data-vecu="billy" hidden><b>El sueño de un rey</b> Es rico, tímido y amante de las artes. Cree ofrecer un paraíso a quienes admira.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#b0a0d0">El rey Billy el Triste</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="silenus billy gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 debut"></i><i class="r13 fin"></i>
-        </div>
-        <a class="fait" data-evenement="muse" href="/legendary-fresco/es/fresques/hyperion/evenements/muse/gritche">
-          <span class="fait__date"><b>−231 a −210</b></span>
-          <span class="fait__titre">Una musa de cuchillas</span>
-          <span class="fait__resume" data-vecu="" hidden>Mueren habitantes, uno a uno. El Alcaudón está ahí, y Silenus vuelve a escribir. Billy quema el poema para ahuyentar al monstruo.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>El precio de un verso</b> Está seguro de que su poema llamó al monstruo. Quema a su amigo y luego vuelve a copiar sus páginas.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>La muerte que inspira</b> Mata de noche, sin una palabra. Con cada muerte, el poeta recupera la pluma.</span>
-          <span class="fait__resume" data-vecu="billy" hidden><b>El rey en las llamas</b> Quiere salvar su ciudad quemando un libro. El Alcaudón se lo lleva.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#b0a0d0">El rey Billy el Triste</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Los relatos de los peregrinos <span>Lo que vivió cada uno antes de partir</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="merin siri">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r14 seul"></i><i class="r15 seul"></i>
-        </div>
-        <a class="fait" data-evenement="siri" href="/legendary-fresco/es/fresques/hyperion/evenements/siri">
-          <span class="fait__date"><b>−100 a −45 (estimación)</b></span>
-          <span class="fait__titre">Merin y Siri</span>
-          <span class="fait__resume" data-vecu="" hidden>Merin viaja entre las estrellas, Siri lo espera en su isla. Él envejece cinco años; ella, toda una vida. Se reencuentran seis veces.</span>
-          <span class="fait__resume" data-vecu="merin" hidden><b>Cinco años para él</b> En cada regreso, ella tiene once años más. Al final, él elige la isla de ella antes que su propio bando.</span>
-          <span class="fait__resume" data-vecu="siri" hidden><b>Una vida para ella</b> Lo ama, lo espera y prepara lo que vendrá. Muere antes de que se abra la puerta.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#58c0c8">Merin Aspic</span><span class="pastille" style="--couleur:#f58f7a">Siri</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="dure gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r5 debut"></i>
-        </div>
-        <a class="fait" data-evenement="cruciforme" href="/legendary-fresco/es/fresques/hyperion/evenements/cruciforme/gritche">
-          <span class="fait__date"><b>−31</b> · Año 2733 de los libros</span>
-          <span class="fait__titre">El pueblo de la cruz</span>
-          <span class="fait__resume" data-vecu="" hidden>Desterrado, el padre Paul Duré vive entre los bikura, que nunca mueren del todo. Le ponen en el pecho un «cruciforme», y ya no puede quitárselo.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>Los ojos en la cueva</b> Examina al sacerdote entre las cruces y se va sin tocarlo.</span>
-          <span class="fait__resume" data-vecu="dure" hidden><b>El milagro envenenado</b> Buscaba una señal de Dios. Encuentra una falsa resurrección y prefiere el sufrimiento a esa vida.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="rachel sol">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r5"></i><i class="r7 debut"></i><i class="r8 debut"></i>
-        </div>
-        <a class="fait" data-evenement="sphinx-rachel" href="/legendary-fresco/es/fresques/hyperion/evenements/sphinx-rachel">
-          <span class="fait__date"><b>−25</b> · Año 2739 de los libros</span>
-          <span class="fait__titre">La noche de la Esfinge</span>
-          <span class="fait__resume" data-vecu="" hidden>Rachel, arqueóloga de veinticinco años, vela sola en la Esfinge. El tiempo se desboca, el Alcaudón está ahí. Desde entonces rejuvenece un día cada día.</span>
-          <span class="fait__resume" data-vecu="sol" hidden><b>El padre de Isaac</b> Se niega a obedecer a un dios que pide un niño. Aun así, lo intentará todo para salvarla.</span>
-          <span class="fait__resume" data-vecu="rachel" hidden><b>Vivir al revés</b> Pierde su tesis, su novio, sus amigos y luego sus palabras. Vuelve a ser la niña de sus padres.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d8b25c">Sol Weintraub</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="hoyt dure">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4 debut"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i>
-        </div>
-        <a class="fait" data-evenement="arbre-tesla" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-tesla">
-          <span class="fait__date"><b>−24</b> · Año 2740 de los libros</span>
-          <span class="fait__titre">Siete años en el árbol</span>
-          <span class="fait__resume" data-vecu="" hidden>Lenar Hoyt encuentra a Paul Duré clavado a su árbol. Desde hace siete años, el rayo lo mata y la cruz lo devuelve.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>Dos cruces para un hombre</b> Venía a buscar a un amigo. Se va con un secreto y un dolor que acalla con morfina.</span>
-          <span class="fait__resume" data-vecu="dure" hidden><b>La muerte verdadera</b> Aguantó siete años sin ceder. Muere en paz, o eso cree.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="kassad rachel gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r6 debut"></i><i class="r7"></i><i class="r8 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="bataille-kassad" href="/legendary-fresco/es/fresques/hyperion/evenements/bataille-kassad/gritche">
-          <span class="fait__date"><b>−16</b></span>
-          <span class="fait__titre">Los amantes de la guerra</span>
-          <span class="fait__resume" data-vecu="" hidden>Una desconocida salva al soldado Kassad en batallas simuladas, y se enamoran. En Hyperion, ella es real. Se llama Moneta.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>El amo del tiempo</b> Detiene los segundos y golpea entre dos de ellos. Kassad ve su árbol de acero, cubierto de víctimas.</span>
-          <span class="fait__resume" data-vecu="kassad" hidden><b>Amar la guerra</b> Comprende que su amor y el monstruo van juntos. Deja el ejército y jura matarlos a los dos.</span>
-          <span class="fait__resume" data-vecu="rachel" hidden><b>Moneta, a contratiempo</b> Vive el tiempo al revés. El primer beso de él es uno de los últimos de ella.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span></span>
-        </a>
-      </li>
-      
-      
-      
-<li class="rangee" data-vignette="pelerins" data-personnages="silenus gritche consul hoyt dure kassad sol rachel brawne keats masteen gladstone">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 seul"></i><i class="r4 milieu"></i><i class="r5 milieu"></i><i class="r6 fin"></i><i class="r7 fin"></i><i class="r8 milieu"></i><i class="r9 seul"></i><i class="r10 seul"></i><i class="r11 seul"></i><i class="r12 seul"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-pelerins">
-    <p class="fait__date"><b data-date="johnny">0 (aprox.)</b></p>
-    <h4 class="fait__titre">La peregrinación y la Caída</h4>
-    <p class="fait__resume" data-vecu="" hidden>Siete desconocidos van a ver al Alcaudón mientras estalla la guerra. Uno de ellos lo desencadenó todo; en unas semanas, las puertas saltan y la Hegemonía cae.</p>
-    <details class="annee" open>
-      <summary data-un="{n} suceso" data-plusieurs="{n} sucesos">4 sucesos</summary>
-      <ol class="annee__liste">
-        <li data-personnages="brawne keats" hidden><a data-evenement="johnny" href="/legendary-fresco/es/fresques/hyperion/evenements/johnny">El cliente que ya está muerto<span data-vecu="brawne" hidden>Enamorarse de un cliente</span><span data-vecu="keats" hidden>Dos veces poeta</span></a></li>
-        <li data-personnages="consul hoyt kassad silenus sol brawne masteen" hidden><a data-evenement="yggdrasill" href="/legendary-fresco/es/fresques/hyperion/evenements/yggdrasill">Siete peregrinos, una nave arbórea<span data-vecu="silenus" hidden>El poeta grosero</span><span data-vecu="consul" hidden>El invitado que miente</span><span data-vecu="hoyt" hidden>El sacerdote que sufre</span><span data-vecu="kassad" hidden>El Carnicero de Bressia</span><span data-vecu="sol" hidden>Un bebé en brazos</span><span data-vecu="brawne" hidden>La hija del senador</span><span data-vecu="masteen" hidden>El capitán del árbol</span></a></li>
-        <li data-personnages="masteen sol consul" hidden><a data-evenement="mer-des-herbes" href="/legendary-fresco/es/fresques/hyperion/evenements/mer-des-herbes">El mar de Hierba<span data-vecu="consul" hidden>La guardia de noche</span><span data-vecu="sol" hidden>Contar a Rachel</span><span data-vecu="masteen" hidden>Falta el séptimo</span></a></li>
-        <li data-personnages="consul hoyt kassad silenus sol brawne" hidden><a data-evenement="vallee" href="/legendary-fresco/es/fresques/hyperion/evenements/vallee">El valle de las Tumbas<span data-vecu="silenus" hidden>De vuelta con su musa</span><span data-vecu="consul" hidden>El espía soy yo</span><span data-vecu="hoyt" hidden>El dolor empeora</span><span data-vecu="kassad" hidden>A la cita</span><span data-vecu="sol" hidden>Unos días más</span><span data-vecu="brawne" hidden>Por dos</span></a></li>
-        <li data-personnages="hoyt dure gritche"><a data-evenement="mort-hoyt" href="/legendary-fresco/es/fresques/hyperion/evenements/mort-hoyt/gritche">Un sacerdote por otro<span data-vecu="gritche">El primero de los seis</span><span data-vecu="hoyt" hidden>Segado en la tormenta</span><span data-vecu="dure" hidden>Despertar en otro</span></a></li>
-        <li data-personnages="silenus gritche"><a data-evenement="arbre-aux-epines" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-aux-epines/gritche">El árbol de espinas<span data-vecu="silenus" hidden>La última palabra</span><span data-vecu="gritche">El Señor del Dolor</span></a></li>
-        <li data-personnages="kassad rachel gritche"><a data-evenement="dernier-combat" href="/legendary-fresco/es/fresques/hyperion/evenements/dernier-combat/gritche">El último combate de Kassad<span data-vecu="gritche">Legión</span><span data-vecu="kassad" hidden>La guerra justa</span><span data-vecu="rachel" hidden>Adiós o buenos días</span></a></li>
-        <li data-personnages="keats" hidden><a data-evenement="rome" href="/legendary-fresco/es/fresques/hyperion/evenements/rome">La segunda muerte de John Keats<span data-vecu="keats" hidden>Escrito en el agua</span></a></li>
-        <li data-personnages="gladstone" hidden><a data-evenement="fin-des-portes" href="/legendary-fresco/es/fresques/hyperion/evenements/fin-des-portes">Gladstone apaga las estrellas<span data-vecu="gladstone" hidden>La orden imposible</span></a></li>
-        <li data-personnages="brawne silenus gritche"><a data-evenement="gritche-de-verre" href="/legendary-fresco/es/fresques/hyperion/evenements/gritche-de-verre/gritche">El Alcaudón de cristal<span data-vecu="silenus" hidden>Descolgado</span><span data-vecu="gritche">Hecho añicos</span><span data-vecu="brawne" hidden>Tener confianza</span></a></li>
-        <li data-personnages="sol rachel keats" hidden><a data-evenement="rachel-revient" href="/legendary-fresco/es/fresques/hyperion/evenements/rachel-revient">La niña y la mujer<span data-vecu="sol" hidden>No sacrifica, confía</span><span data-vecu="rachel" hidden>Dos veces en el mismo lugar</span><span data-vecu="keats" hidden>Una mano en la luz</span></a></li>
-        <li data-personnages="consul brawne silenus" hidden><a data-evenement="adieu-consul" href="/legendary-fresco/es/fresques/hyperion/evenements/adieu-consul">La alfombra del Cónsul<span data-vecu="silenus" hidden>Otra copa</span><span data-vecu="consul" hidden>Partir ligero</span><span data-vecu="brawne" hidden>La que se queda</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
+<section class="tranche">
+<h3 class="tranche__titre">La Tierra perdida <span>Un agujero negro, un exilio y un poeta</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="silenus billy gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1 milieu"></i><i class="r2 debut"></i><i class="r13 fin"></i>
+</div>
+<a class="fait" data-evenement="muse" href="/legendary-fresco/es/fresques/hyperion/evenements/muse/gritche">
+<span class="fait__date"><b>−231 a −210</b></span>
+<span class="fait__titre">Una musa de cuchillas</span>
+<span class="fait__resume" data-vecu="gritche"><b>La muerte que inspira</b> Mata de noche, sin una palabra. Con cada muerte, el poeta recupera la pluma.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#b0a0d0">El rey Billy el Triste</span></span>
+</a>
 </li>
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="brawne keats">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r5"></i><i class="r6"></i><i class="r7"></i><i class="r8"></i><i class="r9 debut"></i><i class="r10 debut"></i>
-        </div>
-        <a class="fait" data-evenement="johnny" href="/legendary-fresco/es/fresques/hyperion/evenements/johnny">
-          <span class="fait__date"><b>0 (aprox.)</b> · Unas semanas antes de la peregrinación</span>
-          <span class="fait__titre">El cliente que ya está muerto</span>
-          <span class="fait__resume" data-vecu="" hidden>Johnny contrata a la detective Brawne Lamia para investigar un asesinato: el suyo. Tiene el cuerpo de un hombre y la mente del poeta John Keats, rehecha por máquinas.</span>
-          <span class="fait__resume" data-vecu="brawne" hidden><b>Enamorarse de un cliente</b> Acepta el caso por dinero. Pierde al hombre que ama y parte para terminar el viaje de él.</span>
-          <span class="fait__resume" data-vecu="keats" hidden><b>Dos veces poeta</b> Elige ser humano de verdad y, por tanto, mortal. Muere a las puertas del templo.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span><span class="pastille" style="--couleur:#9ccf6a">Johnny, el segundo Keats</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">La peregrinación <span>Siete viajeros hacia las Tumbas de Tiempo</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="consul hoyt kassad silenus sol brawne masteen">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 debut"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r6 milieu"></i><i class="r7 milieu"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r10"></i><i class="r11 debut"></i>
-        </div>
-        <a class="fait" data-evenement="yggdrasill" href="/legendary-fresco/es/fresques/hyperion/evenements/yggdrasill">
-          <span class="fait__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-          <span class="fait__titre">Siete peregrinos, una nave arbórea</span>
-          <span class="fait__resume" data-vecu="" hidden>Se acerca la guerra y las Tumbas de Tiempo se abren. Siete desconocidos parten a ver al Alcaudón. Para entender por qué ellos, cada uno contará su historia.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>El poeta grosero</b> Borracho y odioso, quiere acabar sus «Cantos». Para eso necesita al Alcaudón.</span>
-          <span class="fait__resume" data-vecu="consul" hidden><b>El invitado que miente</b> Gobernó Hyperion. Le dicen que entre los siete se esconde un espía, y él sabe que es él.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>El sacerdote que sufre</b> Es el primero en contar, y no lo dice todo. Hay que negarle la morfina para saber el final.</span>
-          <span class="fait__resume" data-vecu="kassad" hidden><b>El Carnicero de Bressia</b> Es famoso por una batalla ganada sin piedad. No viene a rezar, viene a matar.</span>
-          <span class="fait__resume" data-vecu="sol" hidden><b>Un bebé en brazos</b> A Rachel solo le quedan unas semanas. Cuando llegue a su nacimiento, desaparecerá.</span>
-          <span class="fait__resume" data-vecu="brawne" hidden><b>La hija del senador</b> Viene en nombre de Johnny, que tanto quería hacer este viaje.</span>
-          <span class="fait__resume" data-vecu="masteen" hidden><b>El capitán del árbol</b> Templario, pilota la nave. En la mesa se descubre que es el séptimo peregrino.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#6fb1e0">El Cónsul</span><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#d8b25c">Sol Weintraub</span><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span><span class="pastille" style="--couleur:#5fae7a">Het Masteen</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="masteen sol consul">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r6"></i><i class="r7 milieu"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i><i class="r11 fin"></i>
-        </div>
-        <a class="fait" data-evenement="mer-des-herbes" href="/legendary-fresco/es/fresques/hyperion/evenements/mer-des-herbes">
-          <span class="fait__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-          <span class="fait__titre">El mar de Hierba</span>
-          <span class="fait__resume" data-vecu="" hidden>Un carro de vela los lleva por una pradera sin fin. En el cielo, la guerra destruye la «Yggdrasill». Por la mañana, Het Masteen ha desaparecido.</span>
-          <span class="fait__resume" data-vecu="consul" hidden><b>La guardia de noche</b> Vela con un arma prestada por Kassad. No vio nada, no oyó nada.</span>
-          <span class="fait__resume" data-vecu="sol" hidden><b>Contar a Rachel</b> Le toca a él. Cuenta la enfermedad, el sueño, la muerte de su mujer Sarai, y todos callan.</span>
-          <span class="fait__resume" data-vecu="masteen" hidden><b>Falta el séptimo</b> Mira arder su árbol sin decir palabra, baja a su camarote y no vuelve a salir.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#6fb1e0">El Cónsul</span><span class="pastille" style="--couleur:#d8b25c">Sol Weintraub</span><span class="pastille" style="--couleur:#5fae7a">Het Masteen</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="consul hoyt kassad silenus sol brawne">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r6 milieu"></i><i class="r7 milieu"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r10"></i>
-        </div>
-        <a class="fait" data-evenement="vallee" href="/legendary-fresco/es/fresques/hyperion/evenements/vallee">
-          <span class="fait__date"><b>0</b> · Año 2764 según «Hyperion»</span>
-          <span class="fait__titre">El valle de las Tumbas</span>
-          <span class="fait__resume" data-vecu="" hidden>El Cónsul confiesa el último: fue él quien abrió las Tumbas, para derribar la Hegemonía. Los demás lo perdonan, y bajan juntos.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>De vuelta con su musa</b> Su ciudad en ruinas está justo detrás de la colina. Su poema también.</span>
-          <span class="fait__resume" data-vecu="consul" hidden><b>El espía soy yo</b> Espera morir a manos de ellos. Tienen algo mejor que hacer: el Alcaudón los aguarda.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>El dolor empeora</b> Cuanto más se acerca a las Tumbas, más le queman sus dos cruces.</span>
-          <span class="fait__resume" data-vecu="kassad" hidden><b>A la cita</b> Conoce el valle. Busca allí a una mujer, con un arma en la mano.</span>
-          <span class="fait__resume" data-vecu="sol" hidden><b>Unos días más</b> Baja acunando a su hija, sin saber si viene a salvarla o a perderla.</span>
-          <span class="fait__resume" data-vecu="brawne" hidden><b>Por dos</b> Camina con la memoria de Johnny detrás de la oreja y el hijo de ambos en el vientre.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#6fb1e0">El Cónsul</span><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#d8b25c">Sol Weintraub</span><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">La caída de Hyperion <span>El Alcaudón, la guerra y el fin de las puertas</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" data-personnages="hoyt dure gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4 milieu"></i><i class="r5 milieu"></i><i class="r6"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i>
-        </div>
-        <a class="fait" data-evenement="mort-hoyt" href="/legendary-fresco/es/fresques/hyperion/evenements/mort-hoyt/gritche">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">Un sacerdote por otro</span>
-          <span class="fait__resume" data-vecu="" hidden>Hoyt sale solo a la tormenta y el Alcaudón lo mata. Por la mañana, su cruz ha rehecho un cuerpo, pero no el suyo: quien despierta es Paul Duré.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>El primero de los seis</b> Esperaba a los peregrinos. Empieza por el que más sufre.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>Segado en la tormenta</b> Quería enfrentarse a su miedo y a su dolor. El Alcaudón no le deja tiempo ni para una oración.</span>
-          <span class="fait__resume" data-vecu="dure" hidden><b>Despertar en otro</b> Creía haber terminado. Abre los ojos en la piel de un amigo muerto.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" data-personnages="silenus gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r6"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i>
-        </div>
-        <a class="fait" data-evenement="arbre-aux-epines" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-aux-epines/gritche">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">El árbol de espinas</span>
-          <span class="fait__resume" data-vecu="" hidden>En su ciudad en ruinas, Silenus escribe por fin los últimos versos. El Alcaudón se lo lleva y lo empala en un árbol de acero, entre miles de víctimas.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>La última palabra</b> Escribía la caída de los dioses. Lo cortan en mitad de una frase, y grita en verso.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>El Señor del Dolor</b> Recoge al poeta y lo cuelga de su árbol, como el pájaro cuyo nombre lleva.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" data-personnages="kassad rachel gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r6 fin"></i><i class="r7"></i><i class="r8 milieu"></i><i class="r9"></i><i class="r10"></i>
-        </div>
-        <a class="fait" data-evenement="dernier-combat" href="/legendary-fresco/es/fresques/hyperion/evenements/dernier-combat/gritche">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">El último combate de Kassad</span>
-          <span class="fait__resume" data-vecu="" hidden>Moneta lleva a Kassad muy lejos en el futuro. Frente a él, un ejército de Alcaudones. Carga a la cabeza de los hombres libres, y muere.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>Legión</b> Ya no es uno, son miles. Un solo hombre le planta cara, y retrocede.</span>
-          <span class="fait__resume" data-vecu="kassad" hidden><b>La guerra justa</b> Quería matar al Alcaudón y a la mujer. Al final lucha por ella, y por todos.</span>
-          <span class="fait__resume" data-vecu="rachel" hidden><b>Adiós o buenos días</b> Para ella, todo empieza aquí. Vela a un desconocido al que va a amar, al revés.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="keats">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="rome" href="/legendary-fresco/es/fresques/hyperion/evenements/rome">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">La segunda muerte de John Keats</span>
-          <span class="fait__resume" data-vecu="" hidden>Un segundo Keats, con el nombre de Joseph Severn, dibuja para la presidenta y sueña a los peregrinos. Despierta en Roma y muere como el otro, escupiendo sangre.</span>
-          <span class="fait__resume" data-vecu="keats" hidden><b>Escrito en el agua</b> Revive el final del poeta, día tras día. Libre de su cuerpo, va a ayudar a los vivos.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#9ccf6a">Johnny, el segundo Keats</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="gladstone">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i><i class="r12 seul"></i>
-        </div>
-        <a class="fait" data-evenement="fin-des-portes" href="/legendary-fresco/es/fresques/hyperion/evenements/fin-des-portes">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">Gladstone apaga las estrellas</span>
-          <span class="fait__resume" data-vecu="" hidden>La guerra es una mentira de las máquinas. Para golpearlas, Meina Gladstone vuela todos los teleyectores. En un instante, la Hegemonía deja de existir.</span>
-          <span class="fait__resume" data-vecu="gladstone" hidden><b>La orden imposible</b> Salva a la humanidad destruyendo todo lo que dirigía. Lo paga con la vida.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f0d48a">Meina Gladstone</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" data-personnages="brawne silenus gritche">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r10"></i>
-        </div>
-        <a class="fait" data-evenement="gritche-de-verre" href="/legendary-fresco/es/fresques/hyperion/evenements/gritche-de-verre/gritche">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">El Alcaudón de cristal</span>
-          <span class="fait__resume" data-vecu="" hidden>Brawne encuentra a Silenus entre filas de cuerpos dormidos y corta el lazo que lo sujeta. Llega el Alcaudón. Ella camina por el aire y le pone la mano encima.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Descolgado</b> Despierta vivo, furioso y con un poema por acabar.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>Hecho añicos</b> Nada lo había detenido jamás. Basta una mano desnuda.</span>
-          <span class="fait__resume" data-vecu="brawne" hidden><b>Tener confianza</b> Una voz le dice que crea. Avanza en el vacío, y el vacío la sostiene.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="sol rachel keats">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7 fin"></i><i class="r8 milieu"></i><i class="r9"></i><i class="r10 fin"></i>
-        </div>
-        <a class="fait" data-evenement="rachel-revient" href="/legendary-fresco/es/fresques/hyperion/evenements/rachel-revient">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">La niña y la mujer</span>
-          <span class="fait__resume" data-vecu="" hidden>A Rachel solo le quedan unos segundos. Sol se la tiende al Alcaudón. Entonces una mujer sale de la Esfinge con un bebé en brazos: es Rachel, adulta.</span>
-          <span class="fait__resume" data-vecu="sol" hidden><b>No sacrifica, confía</b> Ha entendido el sueño: no era Dios quien debía poner a prueba al hombre. Gana una segunda vida de padre.</span>
-          <span class="fait__resume" data-vecu="rachel" hidden><b>Dos veces en el mismo lugar</b> Bebé y adulta, está allí dos veces. Devuelve una hija a su padre, y esa hija es ella.</span>
-          <span class="fait__resume" data-vecu="keats" hidden><b>Una mano en la luz</b> Ya no tiene cuerpo. El erg de Masteen le presta uno, el tiempo de atrapar a un bebé.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d8b25c">Sol Weintraub</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span><span class="pastille" style="--couleur:#9ccf6a">Johnny, el segundo Keats</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="pelerins" hidden data-personnages="consul brawne silenus">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 fin"></i><i class="r4"></i><i class="r5"></i><i class="r8"></i><i class="r9 fin"></i>
-        </div>
-        <a class="fait" data-evenement="adieu-consul" href="/legendary-fresco/es/fresques/hyperion/evenements/adieu-consul">
-          <span class="fait__date"><b>0</b> · Cinco meses después de la Caída</span>
-          <span class="fait__titre">La alfombra del Cónsul</span>
-          <span class="fait__resume" data-vecu="" hidden>Los supervivientes cenan en la ciudad recuperada. El Cónsul parte a ver qué ha sido de los mundos. Brawne, que pronto será madre, le regala la alfombra voladora de Merin y Siri.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Otra copa</b> Ha sobrevivido a la Tierra, al rey y al árbol. Le queda un canto por escribir.</span>
-          <span class="fait__resume" data-vecu="consul" hidden><b>Partir ligero</b> Traicionó, confesó y lo perdonaron. Se va con su piano a bordo.</span>
-          <span class="fait__resume" data-vecu="brawne" hidden><b>La que se queda</b> Espera una hija. Mira alejarse la nave, y no llora mucho tiempo.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#6fb1e0">El Cónsul</span><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">Pax <span>La Iglesia de la cruz y la niña escondida</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="dure hoyt">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4 milieu"></i><i class="r5 fin"></i><i class="r8"></i>
-        </div>
-        <a class="fait" data-evenement="jules-vi" href="/legendary-fresco/es/fresques/hyperion/evenements/jules-vi">
-          <span class="fait__date"><b>+9</b></span>
-          <span class="fait__titre">El papa envenenado</span>
-          <span class="fait__resume" data-vecu="" hidden>Paul Duré se ha convertido en el papa Teilhard. Lo envenenan, y es Hoyt quien despierta en su lugar. Se convierte en Julio VI y ofrece la cruz a todos.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>El papa eterno</b> Acepta el trato y la cruz. Reinará de muerte en muerte, durante casi tres siglos.</span>
-          <span class="fait__resume" data-vecu="dure" hidden><b>Nueve años de reinado</b> Quería una Iglesia humilde y sin milagros. Cada vez que renazca, volverán a matarlo.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="enee silenus">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16 debut"></i>
-        </div>
-        <a class="fait" data-evenement="enee-disparait" href="/legendary-fresco/es/fresques/hyperion/evenements/enee-disparait">
-          <span class="fait__date"><b>+12 (aprox.)</b></span>
-          <span class="fait__titre">La niña entra en la Esfinge</span>
-          <span class="fait__resume" data-vecu="" hidden>Aenea, hija de Brawne y de Keats, tiene doce años. Su madre ha muerto, la Iglesia la busca. Entra en la Esfinge, y no sale.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Tío Martin</b> Prometió velar por ella. Va a esperar más que ningún otro tío.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Un paso en la oscuridad</b> Ya ha visto trozos de su futuro. Va de todos modos.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#ffd166">Aenea</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Endymion <span>Un guía, una niña y una balsa</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="fuite" data-personnages="silenus gritche enee raul bettik soya nemes">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 debut"></i><i class="r18 debut"></i><i class="r19 debut"></i><i class="r20 debut"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-fuite">
-    <p class="fait__date"><b data-date="raul">+274</b></p>
-    <h4 class="fait__titre">La niña y la balsa</h4>
-    <p class="fait__resume" data-vecu="" hidden>Raul arrebata a Aenea al ejército de la Iglesia. Con Bettik, huyen de mundo en mundo por un río, perseguidos por un sacerdote y por una máquina.</p>
-    <details class="annee" open>
-      <summary data-un="{n} suceso" data-plusieurs="{n} sucesos">2 sucesos</summary>
-      <ol class="annee__liste">
-        <li data-personnages="raul silenus bettik" hidden><a data-evenement="raul" href="/legendary-fresco/es/fresques/hyperion/evenements/raul">Raul, condenado y salvado<span data-vecu="silenus" hidden>El gruñón más viejo del mundo</span><span data-vecu="raul" hidden>Muerto al amanecer</span><span data-vecu="bettik" hidden>El androide de piel azul</span></a></li>
-        <li data-personnages="raul enee gritche soya"><a data-evenement="sortie-du-sphinx" href="/legendary-fresco/es/fresques/hyperion/evenements/sortie-du-sphinx/gritche">La alfombra en la tormenta<span data-vecu="gritche">El guardaespaldas</span><span data-vecu="enee" hidden>Hola, futuro</span><span data-vecu="raul" hidden>Al vuelo</span><span data-vecu="soya" hidden>El rostro humano</span></a></li>
-        <li data-personnages="enee raul bettik" hidden><a data-evenement="tethys" href="/legendary-fresco/es/fresques/hyperion/evenements/tethys">La balsa en el Tetis<span data-vecu="enee" hidden>Las puertas se abren</span><span data-vecu="raul" hidden>Capitán de agua dulce</span><span data-vecu="bettik" hidden>El carpintero</span></a></li>
-        <li data-personnages="enee raul bettik" hidden><a data-evenement="sol-draconi" href="/legendary-fresco/es/fresques/hyperion/evenements/sol-draconi">El sacerdote bajo el hielo<span data-vecu="enee" hidden>Hablar de amor</span><span data-vecu="raul" hidden>El refugio más bello</span><span data-vecu="bettik" hidden>Un hermano entre cinco</span></a></li>
-        <li data-personnages="nemes gritche enee raul bettik soya"><a data-evenement="bosquet-de-dieu" href="/legendary-fresco/es/fresques/hyperion/evenements/bosquet-de-dieu/gritche">Nemes contra el Alcaudón<span data-vecu="gritche">El muro de espinas</span><span data-vecu="enee" hidden>No correr</span><span data-vecu="raul" hidden>Un cuchillo contra un relámpago</span><span data-vecu="bettik" hidden>Un brazo menos</span><span data-vecu="soya" hidden>El lado bueno</span><span data-vecu="nemes" hidden>La cazadora de cabezas</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
+</ol>
+</section>
+<section class="tranche">
+<h3 class="tranche__titre">Los relatos de los peregrinos <span>Lo que vivió cada uno antes de partir</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="dure gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r5 debut"></i>
+</div>
+<a class="fait" data-evenement="cruciforme" href="/legendary-fresco/es/fresques/hyperion/evenements/cruciforme/gritche">
+<span class="fait__date"><b>−31</b> · Año 2733 de los libros</span>
+<span class="fait__titre">El pueblo de la cruz</span>
+<span class="fait__resume" data-vecu="gritche"><b>Los ojos en la cueva</b> Examina al sacerdote entre las cruces y se va sin tocarlo.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
+</a>
 </li>
-      <li class="rangee" data-dans="fuite" hidden data-personnages="raul silenus bettik">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16"></i><i class="r17 debut"></i><i class="r18 debut"></i>
-        </div>
-        <a class="fait" data-evenement="raul" href="/legendary-fresco/es/fresques/hyperion/evenements/raul">
-          <span class="fait__date"><b>+274</b></span>
-          <span class="fait__titre">Raul, condenado y salvado</span>
-          <span class="fait__resume" data-vecu="" hidden>Raul Endymion, guía de caza, mata a un hombre al defenderse. Rechaza la cruz que lo resucitaría: lo ejecutan. Despierta en casa de Martin Silenus.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>El gruñón más viejo del mundo</b> Tiene más de setecientos años, tubos por todas partes y la misma lengua viperina. La ejecución estaba amañada.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Muerto al amanecer</b> Se vio morir. Despierta con una misión demasiado grande para él, y dice que sí.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>El androide de piel azul</b> Ya servía a los peregrinos en su río. Suma a Raul a aquellos a quienes cuida.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fuite" data-personnages="raul enee gritche soya">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19 debut"></i>
-        </div>
-        <a class="fait" data-evenement="sortie-du-sphinx" href="/legendary-fresco/es/fresques/hyperion/evenements/sortie-du-sphinx/gritche">
-          <span class="fait__date"><b>+274</b></span>
-          <span class="fait__titre">La alfombra en la tormenta</span>
-          <span class="fait__resume" data-vecu="" hidden>Todo un ejército espera a la niña ante la Esfinge. Ella sale, y el Alcaudón con ella. Entre la arena y la matanza, Raul la atrapa al vuelo, montado en una alfombra.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>El guardaespaldas</b> Nadie sabe para quién mata. Ese día deja pasar a la pequeña.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Hola, futuro</b> Para ella, su casa estaba ahí hace un minuto. Grita contra el Alcaudón, con los puños ensangrentados.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Al vuelo</b> Vuela mal, no ve nada, tiene miedo. Tiende la mano y ya no la suelta.</span>
-          <span class="fait__resume" data-vecu="soya" hidden><b>El rostro humano</b> Se quitó el casco para no asustar a una niña. La muerte sale detrás de ella.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fuite" hidden data-personnages="enee raul bettik">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19"></i>
-        </div>
-        <a class="fait" data-evenement="tethys" href="/legendary-fresco/es/fresques/hyperion/evenements/tethys">
-          <span class="fait__date"><b>+274</b></span>
-          <span class="fait__titre">La balsa en el Tetis</span>
-          <span class="fait__resume" data-vecu="" hidden>El Tetis fluía antaño de planeta en planeta, a través de puertas. Están muertas, salvo para Aenea. Raul, Bettik y ella bajan el río en balsa.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Las puertas se abren</b> No sabe muy bien cómo lo hace. Sabe que el viaje importa tanto como la llegada.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Capitán de agua dulce</b> Lleva el timón, pelea con unos guardias y pierde la alfombra voladora en el océano.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>El carpintero</b> Tala, ata, cocina y nunca se queja.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fuite" hidden data-personnages="enee raul bettik">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19"></i>
-        </div>
-        <a class="fait" data-evenement="sol-draconi" href="/legendary-fresco/es/fresques/hyperion/evenements/sol-draconi">
-          <span class="fait__date"><b>+274</b></span>
-          <span class="fait__titre">El sacerdote bajo el hielo</span>
-          <span class="fait__resume" data-vecu="" hidden>Un mundo helado, el río preso en el hielo. En una ciudad sepultada, un viejo sacerdote ciego, el padre Glaucus, les abre su puerta y sus libros.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Hablar de amor</b> Junto al fuego, dice que el amor es una fuerza del universo, como la gravedad. El viejo sacerdote sonríe.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>El refugio más bello</b> Tiene frío, teme a las bestias. Nunca olvidará esa habitación cálida.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>Un hermano entre cinco</b> Cuenta que nació al mismo tiempo que otros cuatro, y que ignora qué fue de ellos.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fuite" data-personnages="nemes gritche enee raul bettik soya">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19 milieu"></i><i class="r20 debut"></i>
-        </div>
-        <a class="fait" data-evenement="bosquet-de-dieu" href="/legendary-fresco/es/fresques/hyperion/evenements/bosquet-de-dieu/gritche">
-          <span class="fait__date"><b>+274</b></span>
-          <span class="fait__titre">Nemes contra el Alcaudón</span>
-          <span class="fait__resume" data-vecu="" hidden>Nemes, asesina creada por las máquinas, ha tendido sus trampas en el río. El Alcaudón se interpone entre ella y la niña. Luchan demasiado rápido para el ojo.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>El muro de espinas</b> Pierde terreno, por primera vez en mucho tiempo. Ha aguantado lo suficiente.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>No correr</b> Adivina enseguida qué es esa mujer. Se queda junto a Bettik, herido.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Un cuchillo contra un relámpago</b> Ni siquiera ve los golpes. Aun así, se pone delante de ella.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>Un brazo menos</b> Pierde el antebrazo y casi se disculpa por la molestia.</span>
-          <span class="fait__resume" data-vecu="soya" hidden><b>El lado bueno</b> Elige a la niña contra sus órdenes. Les deja una nave y vuelve para que lo juzguen.</span>
-          <span class="fait__resume" data-vecu="nemes" hidden><b>La cazadora de cabezas</b> Debía llevarse la cabeza de Aenea. Acaba atrapada en la piedra, viva y paciente.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span><span class="pastille" style="--couleur:#b8c4c0">Rhadamanth Nemes</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" hidden data-personnages="enee raul bettik">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="vieille-terre" href="/legendary-fresco/es/fresques/hyperion/evenements/vieille-terre">
-          <span class="fait__date"><b>+274 a +278</b></span>
-          <span class="fait__titre">La casa sobre la cascada</span>
-          <span class="fait__resume" data-vecu="" hidden>Una última puerta, y aparece una casa posada sobre una cascada. Es la Tierra, la verdadera, escondida a lo lejos por seres desconocidos. Se quedan cuatro años.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Aprender a construir</b> Llega siendo niña y se marcha con dieciséis años, arquitecta y ya maestra a su pesar.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Cuatro años de paz</b> Trabaja la piedra y la ve crecer. Sabe que no durará.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>Testigo discreto</b> Es feliz allí. Observa, como siempre, y no dice para quién.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">El ascenso de Endymion <span>La que enseña</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" hidden data-vignette="separes" data-personnages="raul soya">
-  <div class="rails" aria-hidden="true">
-    <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19 milieu"></i><i class="r20"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-separes">
-    <p class="fait__date"><b data-date="planete-de-nuages">+278 (aprox.)</b></p>
-    <h4 class="fait__titre">Cada uno por su lado</h4>
-    <p class="fait__resume" data-vecu="" hidden>Raul parte solo a buscar la nave. Lejos de allí, de Soya se niega a matar niños y se vuelve contra Pax.</p>
-    <details class="annee" open>
-      <summary data-un="{n} suceso" data-plusieurs="{n} sucesos">0 suceso</summary>
-      <ol class="annee__liste">
-        <li data-personnages="raul" hidden><a data-evenement="planete-de-nuages" href="/legendary-fresco/es/fresques/hyperion/evenements/planete-de-nuages">Un kayak en el cielo<span data-vecu="raul" hidden>Muy pequeño, muy alto</span></a></li>
-        <li data-personnages="soya" hidden><a data-evenement="mutinerie" href="/legendary-fresco/es/fresques/hyperion/evenements/mutinerie">El motín del «Rafael»<span data-vecu="soya" hidden>Obedecer o creer</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
+<li class="rangee" data-personnages="kassad rachel gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r6 debut"></i><i class="r7"></i><i class="r8 milieu"></i>
+</div>
+<a class="fait" data-evenement="bataille-kassad" href="/legendary-fresco/es/fresques/hyperion/evenements/bataille-kassad/gritche">
+<span class="fait__date"><b>−16</b></span>
+<span class="fait__titre">Los amantes de la guerra</span>
+<span class="fait__resume" data-vecu="gritche"><b>El amo del tiempo</b> Detiene los segundos y golpea entre dos de ellos. Kassad ve su árbol de acero, cubierto de víctimas.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span></span>
+</a>
 </li>
-      <li class="rangee" data-dans="separes" hidden data-personnages="raul">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="planete-de-nuages" href="/legendary-fresco/es/fresques/hyperion/evenements/planete-de-nuages">
-          <span class="fait__date"><b>+278 (aprox.)</b></span>
-          <span class="fait__titre">Un kayak en el cielo</span>
-          <span class="fait__resume" data-vecu="" hidden>Aenea envía a Raul a buscar su nave, solo, en kayak. Una puerta se abre sobre el vacío: cae en un cielo sin suelo, entre nubes grandes como países.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Muy pequeño, muy alto</b> No sabe cómo volver a bajar, puesto que no hay abajo. Piensa en ella.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="separes" hidden data-personnages="soya">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8"></i><i class="r16"></i><i class="r17"></i><i class="r18"></i><i class="r19 milieu"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="mutinerie" href="/legendary-fresco/es/fresques/hyperion/evenements/mutinerie">
-          <span class="fait__date"><b>+278 (aprox.)</b></span>
-          <span class="fait__titre">El motín del «Rafael»</span>
-          <span class="fait__resume" data-vecu="" hidden>Pax ordena matar a los éxters hasta el último, niños incluidos. El padre capitán de Soya roba su propia nave y dispara contra los suyos.</span>
-          <span class="fait__resume" data-vecu="soya" hidden><b>Obedecer o creer</b> Obedeció demasiado tiempo. Se confiesa, reza y luego gira sus cañones.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
-        </a>
-      </li>
-      
-      
-      
-<li class="rangee" hidden data-vignette="celle-qui-enseigne" data-personnages="hoyt rachel enee raul bettik soya nemes">
-  <div class="rails" aria-hidden="true">
-    <i class="r1"></i><i class="r2"></i><i class="r4 fin"></i><i class="r8 fin"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19 milieu"></i><i class="r20 fin"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-celle-qui-enseigne">
-    <p class="fait__date"><b data-date="tien-shan">+283 (aprox.)</b></p>
-    <h4 class="fait__titre">La que enseña</h4>
-    <p class="fait__resume" data-vecu="" hidden>Raul reencuentra a Aenea adulta y la ama. Ella comparte su don y luego va a morir a Pacem, y miles de millones de personas lo sienten.</p>
-    <details class="annee" open>
-      <summary data-un="{n} suceso" data-plusieurs="{n} sucesos">0 suceso</summary>
-      <ol class="annee__liste">
-        <li data-personnages="enee raul bettik rachel nemes" hidden><a data-evenement="tien-shan" href="/legendary-fresco/es/fresques/hyperion/evenements/tien-shan">El templo suspendido<span data-vecu="rachel" hidden>Una amiga de paso</span><span data-vecu="enee" hidden>La que enseña</span><span data-vecu="raul" hidden>Alcanzado por el tiempo</span><span data-vecu="bettik" hidden>Siempre ahí</span><span data-vecu="nemes" hidden>Liberada de la piedra</span></a></li>
-        <li data-personnages="enee raul soya" hidden><a data-evenement="arbre-etoile" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-etoile">El árbol alrededor del sol<span data-vecu="enee" hidden>Una gota de su sangre</span><span data-vecu="raul" hidden>Volar al sol</span><span data-vecu="soya" hidden>El sacerdote curado</span></a></li>
-        <li data-personnages="enee raul hoyt nemes" hidden><a data-evenement="martyre" href="/legendary-fresco/es/fresques/hyperion/evenements/martyre">El Momento Compartido<span data-vecu="hoyt" hidden>Lenar, míreme</span><span data-vecu="enee" hidden>Ella lo sabía</span><span data-vecu="raul" hidden>Nada que hacer</span><span data-vecu="nemes" hidden>La mano de las máquinas</span></a></li>
-        <li data-personnages="raul" hidden><a data-evenement="boite" href="/legendary-fresco/es/fresques/hyperion/evenements/boite">La caja del gato<span data-vecu="raul" hidden>Escribir para no morir</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
+</ol>
+</section>
+<section class="tranche">
+<h3 class="tranche__titre">La caída de Hyperion <span>El Alcaudón, la guerra y el fin de las puertas</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="hoyt dure gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4 milieu"></i><i class="r5 milieu"></i><i class="r6"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i>
+</div>
+<a class="fait" data-evenement="mort-hoyt" href="/legendary-fresco/es/fresques/hyperion/evenements/mort-hoyt/gritche">
+<span class="fait__date"><b>0</b></span>
+<span class="fait__titre">Un sacerdote por otro</span>
+<span class="fait__resume" data-vecu="gritche"><b>El primero de los seis</b> Esperaba a los peregrinos. Empieza por el que más sufre.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#a98be0">Paul Duré</span></span>
+</a>
 </li>
-      <li class="rangee" data-dans="celle-qui-enseigne" hidden data-personnages="enee raul bettik rachel nemes">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r8 fin"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19"></i><i class="r20 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="tien-shan" href="/legendary-fresco/es/fresques/hyperion/evenements/tien-shan">
-          <span class="fait__date"><b>+283 (aprox.)</b></span>
-          <span class="fait__titre">El templo suspendido</span>
-          <span class="fait__resume" data-vecu="" hidden>Un mundo de montañas sobre nubes mortales. Raul reencuentra allí a Aenea: han pasado cinco años para ella, unos meses para él. Se enamoran.</span>
-          <span class="fait__resume" data-vecu="rachel" hidden><b>Una amiga de paso</b> La hija de Sol está allí, entre los fieles. Aparenta veinte años.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>La que enseña</b> Tiene veintiún años y discípulos. Solo esperaba a un hombre.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Alcanzado por el tiempo</b> Dejó a una adolescente y reencuentra a una mujer. Lucha por ella a mano limpia contra Nemes.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>Siempre ahí</b> Veló por ella durante esos cinco años. Devuelve su sitio a Raul sin decir palabra.</span>
-          <span class="fait__resume" data-vecu="nemes" hidden><b>Liberada de la piedra</b> Salida de su roca, vuelve para acabar el trabajo. Raul la arroja al vacío.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span><span class="pastille" style="--couleur:#b8c4c0">Rhadamanth Nemes</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="celle-qui-enseigne" hidden data-personnages="enee raul soya">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19 milieu"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="arbre-etoile" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-etoile">
-          <span class="fait__date"><b>+283 (aprox.)</b></span>
-          <span class="fait__titre">El árbol alrededor del sol</span>
-          <span class="fait__resume" data-vecu="" hidden>Éxters y templarios cultivan un árbol que envuelve una estrella entera. Allí Aenea comparte una copa de vino y una gota de su sangre: quien la bebe ya no necesita la cruz.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Una gota de su sangre</b> Da lo más valioso que tiene: aprender a oír a los vivos y a los muertos.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Volar al sol</b> Es feliz, y ha comprendido que ella le oculta algo.</span>
-          <span class="fait__resume" data-vecu="soya" hidden><b>El sacerdote curado</b> Llegó moribundo y sana sin la cruz. Dice misa por primera vez como hombre libre.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="celle-qui-enseigne" hidden data-personnages="enee raul hoyt nemes">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r4 fin"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19"></i><i class="r20 fin"></i>
-        </div>
-        <a class="fait" data-evenement="martyre" href="/legendary-fresco/es/fresques/hyperion/evenements/martyre">
-          <span class="fait__date"><b>+283 (aprox.)</b></span>
-          <span class="fait__titre">El Momento Compartido</span>
-          <span class="fait__resume" data-vecu="" hidden>Aenea entra en San Pedro en plena misa y llama al papa por su verdadero nombre. Apresada, torturada, quemada, hace sentir su muerte a miles de millones de personas.</span>
-          <span class="fait__resume" data-vecu="hoyt" hidden><b>Lenar, míreme</b> Ella lo llama por su nombre de hombre y lo acusa ante toda la Iglesia. La apresan al instante.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Ella lo sabía</b> Había visto ese día desde la infancia. Sus últimas palabras son para Raul.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Nada que hacer</b> Se la arrebatan bajo la cúpula. Vivirá su muerte desde dentro, como todos los demás.</span>
-          <span class="fait__resume" data-vecu="nemes" hidden><b>La mano de las máquinas</b> Por fin tiene a su presa. No entiende por qué es una derrota.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d9c5f2">Lenar Hoyt</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#b8c4c0">Rhadamanth Nemes</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="celle-qui-enseigne" hidden data-personnages="raul">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r16"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19"></i>
-        </div>
-        <a class="fait" data-evenement="boite" href="/legendary-fresco/es/fresques/hyperion/evenements/boite">
-          <span class="fait__date"><b>+283 (aprox.)</b></span>
-          <span class="fait__titre">La caja del gato</span>
-          <span class="fait__resume" data-vecu="" hidden>Raul está encerrado en una celda donde un veneno puede caer en cualquier momento, al azar, como con el gato de Schrödinger. Escribe la historia de ambos. Es el libro que leemos.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>Escribir para no morir</b> Lo ha perdido todo y aun así lo cuenta. Con la última palabra, ya sabe desplazarse sin puertas.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="enee raul silenus bettik gritche soya">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 fin"></i><i class="r2 fin"></i><i class="r16 fin"></i><i class="r17 fin"></i><i class="r18 fin"></i><i class="r19 fin"></i>
-        </div>
-        <a class="fait" data-evenement="retour-terre" href="/legendary-fresco/es/fresques/hyperion/evenements/retour-terre/gritche">
-          <span class="fait__date"><b>+284 (aprox.)</b></span>
-          <span class="fait__titre">Nuestro poeta</span>
-          <span class="fait__resume" data-vecu="" hidden>Raul lleva al viejo Silenus de vuelta a la Tierra. Y Aenea está allí, viva: el Alcaudón la trajo del pasado, por dos años. Se casan, y el poeta puede morir.</span>
-          <span class="fait__resume" data-vecu="silenus" hidden><b>Fin de los Cantos</b> Nació aquí, muere aquí, siete siglos después. Raul acabará el poema.</span>
-          <span class="fait__resume" data-vecu="gritche"><b>Inmóvil</b> Ha servido para todo, para lo peor y lo mejor. Se queda junto a la tumba y no se mueve.</span>
-          <span class="fait__resume" data-vecu="enee" hidden><b>Dos años solo para ellos</b> Aún tiene su futuro por vivir, y lo conoce. Hoy se casa.</span>
-          <span class="fait__resume" data-vecu="raul" hidden><b>El marido desconocido</b> Tenía celos de aquel hombre al que ella había amado. Era él.</span>
-          <span class="fait__resume" data-vecu="bettik" hidden><b>El Observador</b> Miraba a los humanos por encargo de los Leones, los Tigres y los Osos. Su opinión es favorable.</span>
-          <span class="fait__resume" data-vecu="soya" hidden><b>La boda y el entierro</b> Oficia los dos el mismo día, y se ofrece como partero.</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche" hidden>
-    <h3 class="tranche__titre">Mucho más tarde <span>Un pueblo que partió en busca de su mundo</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" hidden data-personnages="">
-        <div class="rails" aria-hidden="true">
-          
-        </div>
-        <a class="fait" data-evenement="orphelins" href="/legendary-fresco/es/fresques/hyperion/evenements/orphelins">
-          <span class="fait__date"><b>+783 (aprox.)</b> · Quinientos años después del Momento Compartido</span>
-          <span class="fait__titre">Huérfanos de la hélice</span>
-          <span class="fait__resume" data-vecu="" hidden>Un pueblo dormido busca un planeta muy lejos de los demás. Una llamada de socorro los despierta: una máquina gigante devora, estación tras estación, un árbol estelar habitado.</span>
-                    
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
+<li class="rangee" data-personnages="silenus gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r6"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r10"></i>
+</div>
+<a class="fait" data-evenement="arbre-aux-epines" href="/legendary-fresco/es/fresques/hyperion/evenements/arbre-aux-epines/gritche">
+<span class="fait__date"><b>0</b></span>
+<span class="fait__titre">El árbol de espinas</span>
+<span class="fait__resume" data-vecu="gritche"><b>El Señor del Dolor</b> Recoge al poeta y lo cuelga de su árbol, como el pájaro cuyo nombre lleva.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span></span>
+</a>
+</li>
+<li class="rangee" data-personnages="kassad rachel gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r6 fin"></i><i class="r7"></i><i class="r8 milieu"></i><i class="r9"></i><i class="r10"></i>
+</div>
+<a class="fait" data-evenement="dernier-combat" href="/legendary-fresco/es/fresques/hyperion/evenements/dernier-combat/gritche">
+<span class="fait__date"><b>0</b></span>
+<span class="fait__titre">El último combate de Kassad</span>
+<span class="fait__resume" data-vecu="gritche"><b>Legión</b> Ya no es uno, son miles. Un solo hombre le planta cara, y retrocede.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e4685d">Fedmahn Kassad</span><span class="pastille" style="--couleur:#8fe0c8">Rachel, llamada Moneta</span></span>
+</a>
+</li>
+<li class="rangee" data-personnages="brawne silenus gritche">
+<div class="rails" aria-hidden="true">
+<i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r10"></i>
+</div>
+<a class="fait" data-evenement="gritche-de-verre" href="/legendary-fresco/es/fresques/hyperion/evenements/gritche-de-verre/gritche">
+<span class="fait__date"><b>0</b></span>
+<span class="fait__titre">El Alcaudón de cristal</span>
+<span class="fait__resume" data-vecu="gritche"><b>Hecho añicos</b> Nada lo había detenido jamás. Basta una mano desnuda.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#e58bb0">Brawne Lamia</span></span>
+</a>
+</li>
+</ol>
+</section>
+<section class="tranche">
+<h3 class="tranche__titre">Endymion <span>Un guía, una niña y una balsa</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="raul enee gritche soya">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18"></i><i class="r19 debut"></i>
+</div>
+<a class="fait" data-evenement="sortie-du-sphinx" href="/legendary-fresco/es/fresques/hyperion/evenements/sortie-du-sphinx/gritche">
+<span class="fait__date"><b>+274</b></span>
+<span class="fait__titre">La alfombra en la tormenta</span>
+<span class="fait__resume" data-vecu="gritche"><b>El guardaespaldas</b> Nadie sabe para quién mata. Ese día deja pasar a la pequeña.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
+</a>
+</li>
+<li class="rangee" data-personnages="nemes gritche enee raul bettik soya">
+<div class="rails" aria-hidden="true">
+<i class="r1"></i><i class="r2 milieu"></i><i class="r4"></i><i class="r8"></i><i class="r16 milieu"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19 milieu"></i><i class="r20 debut"></i>
+</div>
+<a class="fait" data-evenement="bosquet-de-dieu" href="/legendary-fresco/es/fresques/hyperion/evenements/bosquet-de-dieu/gritche">
+<span class="fait__date"><b>+274</b></span>
+<span class="fait__titre">Nemes contra el Alcaudón</span>
+<span class="fait__resume" data-vecu="gritche"><b>El muro de espinas</b> Pierde terreno, por primera vez en mucho tiempo. Ha aguantado lo suficiente.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span><span class="pastille" style="--couleur:#b8c4c0">Rhadamanth Nemes</span></span>
+</a>
+</li>
+</ol>
+</section>
+<section class="tranche">
+<h3 class="tranche__titre">El ascenso de Endymion <span>La que enseña</span></h3>
+<ol class="tranche__liste">
+<li class="rangee" data-personnages="enee raul silenus bettik gritche soya">
+<div class="rails" aria-hidden="true">
+<i class="r1 fin"></i><i class="r2 fin"></i><i class="r16 fin"></i><i class="r17 fin"></i><i class="r18 fin"></i><i class="r19 fin"></i>
+</div>
+<a class="fait" data-evenement="retour-terre" href="/legendary-fresco/es/fresques/hyperion/evenements/retour-terre/gritche">
+<span class="fait__date"><b>+284 (aprox.)</b></span>
+<span class="fait__titre">Nuestro poeta</span>
+<span class="fait__resume" data-vecu="gritche"><b>Inmóvil</b> Ha servido para todo, para lo peor y lo mejor. Se queda junto a la tumba y no se mueve.</span>
+<span class="fait__presents"><span class="pastille" style="--couleur:#f2a65a">Martin Silenus</span><span class="pastille" style="--couleur:#c9d6e2">El Alcaudón</span><span class="pastille" style="--couleur:#ffd166">Aenea</span><span class="pastille" style="--couleur:#7ea6f5">Raul Endymion</span><span class="pastille" style="--couleur:#4fa3d9">A. Bettik</span><span class="pastille" style="--couleur:#e0785a">Federico de Soya</span></span>
+</a>
+</li>
+</ol>
+</section>
 </div>
 <p class="lignes__sources">Fuentes: <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;Timeline" rel="noopener">Hyperion Cantos Wiki, Timeline</a>, <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;Hyperion_Plot_Summary" rel="noopener">Hyperion Cantos Wiki, resumen de Hyperion</a>, <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;The_Fall_of_Hyperion_Chapter_Summary_Part_3" rel="noopener">Hyperion Cantos Wiki, La caída de Hyperion por capítulos</a>, <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;Endymion_Chapter_Summary_Part_3" rel="noopener">Hyperion Cantos Wiki, Endymion por capítulos</a>, <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;The_Rise_of_Endymion_Chapter_Summary_Part_3" rel="noopener">Hyperion Cantos Wiki, El ascenso de Endymion por capítulos</a>, <a href="https:&#x2f;&#x2f;hyperioncantos.fandom.com&#x2f;wiki&#x2f;Orphans_of_the_Helix" rel="noopener">Hyperion Cantos Wiki, Orphans of the Helix</a>, <a href="https:&#x2f;&#x2f;fr.wikipedia.org&#x2f;wiki&#x2f;Univers_des_Cantos_d%27Hyp%C3%A9rion" rel="noopener">Wikipedia en francés, universo de los Cantos de Hyperion</a>, <a href="https:&#x2f;&#x2f;fr.wikipedia.org&#x2f;wiki&#x2f;L%27%C3%89veil_d%27Endymion" rel="noopener">Wikipedia en francés, El ascenso de Endymion</a>. Dibujos originales, sin relación con los titulares de los derechos.</p>
 </section>
-<dialog class="detail" aria-labelledby="detail-titre" data-fermer="Cerrar" data-lieu="Lugar" data-reference="Dónde leerlo" data-avant="Antes: {titre}" data-apres="Después: {titre}" data-vecu-titre="{personnage}: {titre}" data-annee="Todo el año: {titre}"></dialog>
 </main>
 </body>
 </html>

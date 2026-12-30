@@ -1,1611 +1,229 @@
 <!doctype html>
 <html data-statique="/legendary-fresco" lang="ja">
 <head>
-  <meta charset="utf-8">
+<meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'self'; object-src 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>エクスパンス（フェーベから最後のゲートまで）の絵巻</title>
-  <meta name="description" content="ジェイムズ・S・A・コーリイの長編九作と中短編を、物語の順にたどります。地球と火星と小惑星帯の冷戦、プロト分子、ゲート、ラコニア帝国、そして小さな船「ロシナンテ」の物語です。">
-  <link rel="icon" href="/legendary-fresco/static/icone.svg?v=ca3d634b8e693f8a" type="image/svg+xml">
-  <link rel="stylesheet" href="/legendary-fresco/static/site.css?v=ca3d634b8e693f8a">
-  <link rel="stylesheet" href="/legendary-fresco/static/ja.css?v=ca3d634b8e693f8a">
-  <script src="/legendary-fresco/static/site.js?v=ca3d634b8e693f8a" type="module"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エクスパンス（フェーベから最後のゲートまで）の絵巻</title>
+<meta name="description" content="ジェイムズ・S・A・コーリイの長編九作と中短編を、物語の順にたどります。地球と火星と小惑星帯の冷戦、プロト分子、ゲート、ラコニア帝国、そして小さな船「ロシナンテ」の物語です。">
+<link rel="icon" href="/legendary-fresco/static/icone.svg?v=fdf683573f64d3f0" type="image/svg+xml">
+<link rel="stylesheet" href="/legendary-fresco/static/site.css?v=fdf683573f64d3f0">
+<link rel="stylesheet" href="/legendary-fresco/static/ja.css?v=fdf683573f64d3f0">
+<script src="/legendary-fresco/static/site.js?v=fdf683573f64d3f0" type="module"></script>
 </head>
 <body class="page-fresque style-orbite">
-  <a class="evitement" href="#contenu">本文へ移動</a>
-  
+<a class="evitement" href="#contenu">本文へ移動</a>
 <header class="barre">
-  <a class="barre__marque" href="/legendary-fresco/ja">legendaryFresco</a>
-  <span class="barre__oeuvre">エクスパンス</span>
-    <nav class="modes" aria-label="表示">
-    <a class="modes__choix" data-mode="dessin" href="/legendary-fresco/ja/fresques/the-expanse/annees" aria-current="true">絵巻</a>
-    <a class="modes__choix" data-mode="lignes" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes">年表<span class="modes__suite"></span></a>
-    <a class="modes__choix" data-ordre="" href="/legendary-fresco/ja/fresques/the-expanse/ordre">本</a>
-  </nav>
-  <details class="langues">
-  <summary class="langues__choix" aria-label="言語：日本語">JA</summary>
-  <ul class="langues__liste">
-    <li><a href="/legendary-fresco/fresques/the-expanse/annees" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/the-expanse/annees" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/the-expanse/annees" lang="es" hreflang="es">Español</a></li><li><a href="/legendary-fresco/ja/fresques/the-expanse/annees" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
-  </ul>
+<a class="barre__marque" href="/legendary-fresco/ja">legendaryFresco</a>
+<span class="barre__oeuvre">エクスパンス</span>
+<nav class="modes" aria-label="表示">
+<a class="modes__choix" data-mode="dessin" href="/legendary-fresco/ja/fresques/the-expanse/annees" aria-current="true">絵巻</a>
+<a class="modes__choix" data-mode="lignes" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes">年表<span class="modes__suite"></span></a>
+<a class="modes__choix" data-ordre="" href="/legendary-fresco/ja/fresques/the-expanse/ordre">本</a>
+</nav>
+<details class="langues">
+<summary class="langues__choix" aria-label="言語：日本語">JA</summary>
+<ul class="langues__liste">
+<li><a href="/legendary-fresco/fresques/the-expanse/annees" lang="fr" hreflang="fr">Français</a></li><li><a href="/legendary-fresco/en/fresques/the-expanse/annees" lang="en" hreflang="en">English</a></li><li><a href="/legendary-fresco/es/fresques/the-expanse/annees" lang="es" hreflang="es">Español</a></li><li><a href="/legendary-fresco/ja/fresques/the-expanse/annees" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+</ul>
 </details>
 </header>
-
-  <main id="contenu">
+<main id="contenu">
 <form class="repere" method="get" action="/legendary-fresco/ja/fresques/the-expanse">
-  <input type="hidden" name="mode" value="dessin">
-  
-  <input type="hidden" name="vue" value="annees">
-  <label class="repere__choix"><span>年の数え方</span>
-    <select name="repere">
-      <optgroup label="暦">
-        <option value="recit" selected>「カンタベリー」から数える</option><option value="jc">西暦</option>
-      </optgroup>
-      <optgroup label="物語の出来事">
-        <option value="depuis-epstein">エプスタイン・ドライブ</option><option value="depuis-baltimore">ティミーがエイモスになる</option><option value="depuis-anderson">アンダーソン・ステーションの虐殺者</option><option value="depuis-gamarra">「ガマラ」の夜</option><option value="depuis-julie-mao">ロッカーの中の八日間</option><option value="depuis-canterbury">「カンタベリー」の最期</option><option value="depuis-miller">刑事と行方不明の娘</option><option value="depuis-rocinante">「ロシナンテ」の誕生</option><option value="depuis-eros">実験台にされたエロス</option><option value="depuis-thoth">トート・ステーション</option><option value="depuis-venus">エロス、金星に落ちる</option><option value="depuis-ganymede">ガニメデの怪物</option><option value="depuis-avasarala">老婦人と兵士</option><option value="depuis-io">イオの戦い</option><option value="depuis-eveil-venus">金星がめざめる</option><option value="depuis-y-que">リングをくぐろうとした少年</option><option value="depuis-melba">メルバの復讐</option><option value="depuis-station">スローゾーンの中心へ</option><option value="depuis-portes">千の太陽が開く</option><option value="depuis-ilus">イルスに流れた最初の血</option><option value="depuis-deluge">大洪水</option><option value="depuis-oeil">ミラー最後の事件</option><option value="depuis-bombardement">地球に降る岩</option><option value="depuis-peaches">エイモスとピーチズ</option><option value="depuis-saut">ナオミの跳躍</option><option value="depuis-marco">のみこまれた艦隊</option><option value="depuis-chiens">直す犬たち</option><option value="depuis-tempete">リングから来た嵐</option><option value="depuis-medina">メディナからの脱出</option><option value="depuis-funerailles">皇帝の見世物の熊</option><option value="depuis-tecoma">応える星</option><option value="depuis-bobbie">ボビー最後の突撃</option><option value="depuis-siege">ラコニア包囲戦</option><option value="depuis-diamant">ダイヤモンドの記憶</option><option value="depuis-chasse">タナカの追跡</option><option value="depuis-reve-duarte">ただ一つの心</option><option value="depuis-adieux">「ロシナンテ」との別れ</option><option value="depuis-fermeture">ホールデン、星々を消す</option><option value="depuis-mille-ans">千年後</option>
-      </optgroup>
-    </select>
-  </label>
-  <button class="repere__valider" type="submit">変更</button>
-  <p class="repere__zero">0年：第一作の「カンタベリー」の破壊。この数え方は当サイトのものです。</p>
-  <nav class="modes regroupement" aria-label="場面のまとめ方">
-    <a class="modes__choix" data-regroupement="" href="/legendary-fresco/ja/fresques/the-expanse">すべて</a>
-    <a class="modes__choix" data-regroupement="annees" href="/legendary-fresco/ja/fresques/the-expanse/annees" aria-current="true">年ごと</a>
-  </nav>
+<input type="hidden" name="mode" value="dessin">
+<input type="hidden" name="vue" value="annees">
+<p class="repere__zero">0年：第一作の「カンタベリー」の破壊。この数え方は当サイトのものです。</p>
+<nav class="modes regroupement" aria-label="場面のまとめ方">
+<a class="modes__choix" data-regroupement="" href="/legendary-fresco/ja/fresques/the-expanse">すべて</a>
+<a class="modes__choix" data-regroupement="annees" href="/legendary-fresco/ja/fresques/the-expanse/annees" aria-current="true">年ごと</a>
+</nav>
 </form>
 <h1 class="lecteur-seul">エクスパンス：フェーベから最後のゲートまで</h1>
 <section class="dessin par-annee" data-vue="dessin" data-slug="the-expanse" aria-label="絵で見る絵巻">
-  <div class="defileur" tabindex="0" role="region" aria-label="左から右へ進む絵巻">
-    <div class="toile">
-      <img class="toile__fond" data-dans="" src="/legendary-fresco/static/fresques/the-expanse/fond.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      <img class="toile__fond" data-vignette="" src="/legendary-fresco/static/fresques/the-expanse/fond-annees.svg?v=ca3d634b8e693f8a" alt="" loading="lazy" draggable="false">
-      <div class="panneau panneau--titre">
-        <p class="panneau__grand">エクスパンス</p>
-        <p class="panneau__sous">フェーベから最後のゲートまで</p>
-        <p class="panneau__texte">ジェイムズ・S・A・コーリイの長編九作と中短編を、物語の順にたどります。地球と火星と小惑星帯の冷戦、プロト分子、ゲート、ラコニア帝国、そして小さな船「ロシナンテ」の物語です。</p>
-        <p class="panneau__alerte">この絵巻はドラマではなく原作の小説に沿い、最後のページまで描いています。人物の死も結末もわかってしまいます。</p>
-      </div>
-      
-      <div class="panneau" id="epoque-origines">
-        <h2 class="panneau__titre">旅立ちの前</h2>
-        <p class="panneau__sous">宇宙の代償</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-phoebe" data-evenement="phoebe" href="/legendary-fresco/ja/fresques/the-expanse/evenements/phoebe" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/phoebe.svg?v=ca3d634b8e693f8a" alt="青い筋の入った小さな灰色の月が、土星の環の近くを回っている" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">地球へ投げられた罠</span>
-          <span class="cartouche__date"><b>−20億（推測）</b> · 二十億年以上前</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-epstein" data-evenement="epstein" href="/legendary-fresco/ja/fresques/the-expanse/evenements/epstein" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/epstein.svg?v=ca3d634b8e693f8a" alt="小さなヨットが、とても長い白い炎の先で火星から遠ざかっていく" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">エプスタイン・ドライブ</span>
-          <span class="cartouche__date"><b>−137（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-baltimore" data-evenement="baltimore" href="/legendary-fresco/ja/fresques/the-expanse/evenements/baltimore" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/baltimore.svg?v=ca3d634b8e693f8a" alt="水辺の街、岸壁に立つ人影が飛び立つシャトルを見送っている" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">ティミーがエイモスになる</span>
-          <span class="cartouche__date"><b>−25（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-anderson" data-evenement="anderson" href="/legendary-fresco/ja/fresques/the-expanse/evenements/anderson" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/anderson.svg?v=ca3d634b8e693f8a" alt="裂けた環状のステーションと漂う破片、手前に一つの勲章" width="600" height="700" draggable="false">
-        <span class="cartouche">
-          <span class="cartouche__titre">アンダーソン・ステーションの虐殺者</span>
-          <span class="cartouche__date"><b>−14</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-gamarra" data-evenement="gamarra" href="/legendary-fresco/ja/fresques/the-expanse/evenements/gamarra" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/gamarra.svg?v=ca3d634b8e693f8a" alt="貨物船が光の球となって爆発し、窓辺に女性の影が浮かぶ" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">「ガマラ」の夜</span>
-          <span class="cartouche__date"><b>−8（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-leviathan">
-        <h2 class="panneau__titre">巨獣めざめる</h2>
-        <p class="panneau__sous">プロトジェンの火遊び</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="eveil-protomolecule" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-eveil-protomolecule" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/eros.svg?v=ca3d634b8e693f8a" alt="暗い壁の上で、青い糸の花に変わった女性の形" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">プロト分子の目覚め</span>
-          <span class="cartouche__date"><b data-date="julie-mao">0</b> · 7件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-julie-mao" data-evenement="julie-mao" href="/legendary-fresco/ja/fresques/the-expanse/evenements/julie-mao" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/julie-mao.svg?v=ca3d634b8e693f8a" alt="暗い船内通路の奥で、原子炉が青い糸に覆われて光っている" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ロッカーの中の八日間</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-canterbury" data-evenement="canterbury" href="/legendary-fresco/ja/fresques/the-expanse/evenements/canterbury" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/canterbury.svg?v=ca3d634b8e693f8a" alt="巨大な氷運搬船が爆発でまっ二つになり、手前に小さなシャトルがいる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">「カンタベリー」の最期</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-miller" data-evenement="miller" href="/legendary-fresco/ja/fresques/the-expanse/evenements/miller" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/miller.svg?v=ca3d634b8e693f8a" alt="岩を掘ったネオンの通路に立つ、小さな帽子の男のうしろ姿" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">刑事と行方不明の娘</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-rocinante" data-evenement="rocinante" href="/legendary-fresco/ja/fresques/the-expanse/evenements/rocinante" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/rocinante.svg?v=ca3d634b8e693f8a" alt="角ばったフリゲートが、燃える戦艦から飛びだす" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">「ロシナンテ」の誕生</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-eros" data-evenement="eros" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eros" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/eros.svg?v=ca3d634b8e693f8a" alt="暗い壁の上で、青い糸の花に変わった女性の形" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">実験台にされたエロス</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-thoth" data-evenement="thoth" href="/legendary-fresco/ja/fresques/the-expanse/evenements/thoth" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/thoth.svg?v=ca3d634b8e693f8a" alt="円い制御室と青い画面、白衣の男と向かい合う三人の影" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">トート・ステーション</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="eveil-protomolecule" id="scene-venus" data-evenement="venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/venus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/venus.svg?v=ca3d634b8e693f8a" alt="青い光を散らした小惑星が、黄色い金星へ落ちていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">エロス、金星に落ちる</span>
-          <span class="cartouche__date"><b>0</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-caliban">
-        <h2 class="panneau__titre">Caliban’s War</h2>
-        <p class="panneau__sous">ガニメデの怪物</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-ganymede" data-evenement="ganymede" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ganymede" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/ganymede.svg?v=ca3d634b8e693f8a" alt="青い目の生き物が氷の上を進み、赤いアーマーの兵士が倒れ、上には木星が見える" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ガニメデの怪物</span>
-          <span class="cartouche__date"><b>+1（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-avasarala" data-evenement="avasarala" href="/legendary-fresco/ja/fresques/the-expanse/evenements/avasarala" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/avasarala.svg?v=ca3d634b8e693f8a" alt="大きな窓の前にオレンジ色のサリーの女性、そのそばに立つ赤いアーマー" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">老婦人と兵士</span>
-          <span class="cartouche__date"><b>+1〜+2（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="io-et-venus" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-io-et-venus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/io.svg?v=ca3d634b8e693f8a" alt="イオの火山が硫黄を噴き、赤いアーマーが青白い生き物と向き合う" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">イオから金星へ</span>
-          <span class="cartouche__date"><b data-date="io">+2（推定）</b> · 2件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="io-et-venus" id="scene-io" data-evenement="io" href="/legendary-fresco/ja/fresques/the-expanse/evenements/io" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/io.svg?v=ca3d634b8e693f8a" alt="イオの火山が硫黄を噴き、赤いアーマーが青白い生き物と向き合う" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">イオの戦い</span>
-          <span class="cartouche__date"><b>+2（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="io-et-venus" id="scene-eveil-venus" data-evenement="eveil-venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eveil-venus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/eveil-venus.svg?v=ca3d634b8e693f8a" alt="糸でできた巨大なクラゲが、金星から離れていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">金星がめざめる</span>
-          <span class="cartouche__date"><b>+2（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-anneau">
-        <h2 class="panneau__titre">Abaddon’s Gate</h2>
-        <p class="panneau__sous">リングの向こう側</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="ouverture-anneau" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-ouverture-anneau" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/portes.svg?v=ca3d634b8e693f8a" alt="環の輪が開き、色とりどりの太陽が見える" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">リングが開く</span>
-          <span class="cartouche__date"><b data-date="y-que">+3（推定）</b> · 4件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="ouverture-anneau" id="scene-y-que" data-evenement="y-que" href="/legendary-fresco/ja/fresques/the-expanse/evenements/y-que" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/y-que.svg?v=ca3d634b8e693f8a" alt="ごく小さな船が、見知らぬ星々に満ちた巨大な黒い環へ飛んでいく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">リングをくぐろうとした少年</span>
-          <span class="cartouche__date"><b>+3（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="ouverture-anneau" id="scene-melba" data-evenement="melba" href="/legendary-fresco/ja/fresques/the-expanse/evenements/melba" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/melba.svg?v=ca3d634b8e693f8a" alt="長い鉤爪の作業アーマーが扉を切り、火花が散る" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">メルバの復讐</span>
-          <span class="cartouche__date"><b>+3（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="ouverture-anneau" id="scene-station" data-evenement="station" href="/legendary-fresco/ja/fresques/the-expanse/evenements/station" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/station.svg?v=ca3d634b8e693f8a" alt="小さな環の輪の中心に浮かぶ、青みがかった金属の球" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">スローゾーンの中心へ</span>
-          <span class="cartouche__date"><b>+3（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="ouverture-anneau" id="scene-portes" data-evenement="portes" href="/legendary-fresco/ja/fresques/the-expanse/evenements/portes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/portes.svg?v=ca3d634b8e693f8a" alt="環の輪が開き、色とりどりの太陽が見える" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">千の太陽が開く</span>
-          <span class="cartouche__date"><b>+3（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-cibola">
-        <h2 class="panneau__titre">Cibola Burn</h2>
-        <p class="panneau__sous">最初の世界</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="annee-ilus" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-ilus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/deluge.svg?v=ca3d634b8e693f8a" alt="小さな明かりのともる遺跡に、巨大な波が覆いかぶさる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">争われる星、イルス</span>
-          <span class="cartouche__date"><b data-date="ilus">+5（推定）</b> · 3件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="annee-ilus" id="scene-ilus" data-evenement="ilus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ilus" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/ilus.svg?v=ca3d634b8e693f8a" alt="燃えるシャトルが小屋の村へ落ち、地平線に巨大な遺跡が見える" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">イルスに流れた最初の血</span>
-          <span class="cartouche__date"><b>+5（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-ilus" id="scene-deluge" data-evenement="deluge" href="/legendary-fresco/ja/fresques/the-expanse/evenements/deluge" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/deluge.svg?v=ca3d634b8e693f8a" alt="小さな明かりのともる遺跡に、巨大な波が覆いかぶさる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">大洪水</span>
-          <span class="cartouche__date"><b>+5（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-ilus" id="scene-oeil" data-evenement="oeil" href="/legendary-fresco/ja/fresques/the-expanse/evenements/oeil" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/oeil.svg?v=ca3d634b8e693f8a" alt="光の帽子をかぶった昆虫のようなロボットが、まっ黒な円と向き合う" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ミラー最後の事件</span>
-          <span class="cartouche__date"><b>+5（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-marine">
-        <h2 class="panneau__titre">自由海軍</h2>
-        <p class="panneau__sous">小惑星帯の復讐</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="annee-marco" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-marco" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/bombardement.svg?v=ca3d634b8e693f8a" alt="宇宙から見た地球に三本の炎の筋が落ち、衝撃波が広がる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">マルコ・イナロス、地球を襲う</span>
-          <span class="cartouche__date"><b data-date="bombardement">+7（推定）</b> · 3件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="annee-marco" id="scene-bombardement" data-evenement="bombardement" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bombardement" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/bombardement.svg?v=ca3d634b8e693f8a" alt="宇宙から見た地球に三本の炎の筋が落ち、衝撃波が広がる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">地球に降る岩</span>
-          <span class="cartouche__date"><b>+7（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-marco" id="scene-peaches" data-evenement="peaches" href="/legendary-fresco/ja/fresques/the-expanse/evenements/peaches" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/peaches.svg?v=ca3d634b8e693f8a" alt="月のように青白い太陽の下、灰に覆われた道を自転車で行く二つの影" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">エイモスとピーチズ</span>
-          <span class="cartouche__date"><b>+7（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-marco" id="scene-saut" data-evenement="saut" href="/legendary-fresco/ja/fresques/the-expanse/evenements/saut" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/saut.svg?v=ca3d634b8e693f8a" alt="ヘルメットのない女性が、腕を広げて二隻の船のあいだの虚空に浮かぶ" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ナオミの跳躍</span>
-          <span class="cartouche__date"><b>+7（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-marco" data-evenement="marco" href="/legendary-fresco/ja/fresques/the-expanse/evenements/marco" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/marco.svg?v=ca3d634b8e693f8a" alt="黒い触手の伸びる環をくぐりながら、船が溶けて消えていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">のみこまれた艦隊</span>
-          <span class="cartouche__date"><b>+8（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-laconia">
-        <h2 class="panneau__titre">ラコニア帝国</h2>
-        <p class="panneau__sous">三十年後</p>
-      </div>
-      
-      
-      
-      <a class="scene" id="scene-chiens" data-evenement="chiens" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chiens" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/chiens.svg?v=ca3d634b8e693f8a" alt="池のほとりで灰色の丸い目の獣と向き合う少女、空には造船所が光る" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">直す犬たち</span>
-          <span class="cartouche__date"><b>+11（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="retour-laconia" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-retour-laconia" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/tempete.svg?v=ca3d634b8e693f8a" alt="骨の形をした巨大な青白い船の前で、小さな光の艦隊が消えていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ラコニアの支配</span>
-          <span class="cartouche__date"><b data-date="tempete">+37（推定）</b> · 2件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="retour-laconia" id="scene-tempete" data-evenement="tempete" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tempete" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/tempete.svg?v=ca3d634b8e693f8a" alt="骨の形をした巨大な青白い船の前で、小さな光の艦隊が消えていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">リングから来た嵐</span>
-          <span class="cartouche__date"><b>+37（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="retour-laconia" id="scene-medina" data-evenement="medina" href="/legendary-fresco/ja/fresques/the-expanse/evenements/medina" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/medina.svg?v=ca3d634b8e693f8a" alt="ステーションの円筒から船が逃げだし、赤い光の中で一つの影が倒れる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">メディナからの脱出</span>
-          <span class="cartouche__date"><b>+37（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="annee-revolte" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-revolte" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/siege.svg?v=ca3d634b8e693f8a" alt="弾の筋が走る空の下、ロシナンテが白い宮殿の前に降りる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">帝国への反乱</span>
-          <span class="cartouche__date"><b data-date="funerailles">+41（推定）</b> · 4件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="annee-revolte" id="scene-funerailles" data-evenement="funerailles" href="/legendary-fresco/ja/fresques/the-expanse/evenements/funerailles" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/funerailles.svg?v=ca3d634b8e693f8a" alt="円柱の並ぶ白い宮殿、オレンジ色の棺、広場の中央にひとり立つ影" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">皇帝の見世物の熊</span>
-          <span class="cartouche__date"><b>+41（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-revolte" id="scene-tecoma" data-evenement="tecoma" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tecoma" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/tecoma.svg?v=ca3d634b8e693f8a" alt="小さな星が二本の光線を放ち、一本が環を貫く" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">応える星</span>
-          <span class="cartouche__date"><b>+41（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-revolte" id="scene-bobbie" data-evenement="bobbie" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bobbie" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/bobbie.svg?v=ca3d634b8e693f8a" alt="赤いアーマーの小さな人影が、巨大な青白い船体へ爆弾を運ぶ" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ボビー最後の突撃</span>
-          <span class="cartouche__date"><b>+41（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="annee-revolte" id="scene-siege" data-evenement="siege" href="/legendary-fresco/ja/fresques/the-expanse/evenements/siege" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/siege.svg?v=ca3d634b8e693f8a" alt="弾の筋が走る空の下、ロシナンテが白い宮殿の前に降りる" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ラコニア包囲戦</span>
-          <span class="cartouche__date"><b>+41（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <div class="panneau" id="epoque-chute">
-        <h2 class="panneau__titre">Leviathan Falls</h2>
-        <p class="panneau__sous">ゲートの代償</p>
-      </div>
-      
-      
-      
-      <a class="scene scene--annee" data-vignette="fin-des-portes" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-fin-des-portes" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/fermeture.svg?v=ca3d634b8e693f8a" alt="光にひび割れる球の前に座る二つの影と、消えていく環" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ゲートの終わり</span>
-          <span class="cartouche__date"><b data-date="diamant">+41〜+42（推定）</b> · 5件の出来事</span>
-        </span>
-      </a>
-      
-      <a class="scene" data-dans="fin-des-portes" id="scene-diamant" data-evenement="diamant" href="/legendary-fresco/ja/fresques/the-expanse/evenements/diamant" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/diamant.svg?v=ca3d634b8e693f8a" alt="緑のダイヤのように刻まれた惑星の前に、少女が浮かぶ" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ダイヤモンドの記憶</span>
-          <span class="cartouche__date"><b>+41〜+42（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fin-des-portes" id="scene-chasse" data-evenement="chasse" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chasse" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/chasse.svg?v=ca3d634b8e693f8a" alt="金色の高い草の中に暗いアーマーの追跡者、頭上に一隻の船" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">タナカの追跡</span>
-          <span class="cartouche__date"><b>+41〜+42（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fin-des-portes" id="scene-reve-duarte" data-evenement="reve-duarte" href="/legendary-fresco/ja/fresques/the-expanse/evenements/reve-duarte" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/reve-duarte.svg?v=ca3d634b8e693f8a" alt="青い光の網の中心に吊られた男と、足もとの若い娘" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ただ一つの心</span>
-          <span class="cartouche__date"><b>+41〜+42（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fin-des-portes" id="scene-adieux" data-evenement="adieux" href="/legendary-fresco/ja/fresques/the-expanse/evenements/adieux" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/adieux.svg?v=ca3d634b8e693f8a" alt="古い船が一隻、金色の光の環へ遠ざかっていく" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">「ロシナンテ」との別れ</span>
-          <span class="cartouche__date"><b>+41〜+42（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" data-dans="fin-des-portes" id="scene-fermeture" data-evenement="fermeture" href="/legendary-fresco/ja/fresques/the-expanse/evenements/fermeture" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/fermeture.svg?v=ca3d634b8e693f8a" alt="光にひび割れる球の前に座る二つの影と、消えていく環" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">ホールデン、星々を消す</span>
-          <span class="cartouche__date"><b>+41〜+42（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-jannah" data-evenement="jannah" href="/legendary-fresco/ja/fresques/the-expanse/evenements/jannah" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/jannah.svg?v=ca3d634b8e693f8a" alt="柵に囲まれた村の前に立つ老人と、地平線の巨大な獣の影" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">父たちの罪</span>
-          <span class="cartouche__date"><b>+42〜+44（推測）</b> · ゲートが閉じたあと</span>
-        </span>
-      </a>
-      
-      
-      
-      <a class="scene" id="scene-mille-ans" data-evenement="mille-ans" href="/legendary-fresco/ja/fresques/the-expanse/evenements/mille-ans" draggable="false">
-        <img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/mille-ans.svg?v=ca3d634b8e693f8a" alt="丘にひとり立つ男が、古い街のそばで光の船を迎える" width="600" height="700" draggable="false" loading="lazy">
-        <span class="cartouche">
-          <span class="cartouche__titre">千年後</span>
-          <span class="cartouche__date"><b>+1041（推定）</b></span>
-        </span>
-      </a>
-      
-      
-      <img class="toile__avant" data-dans="" src="/legendary-fresco/static/fresques/the-expanse/avant.svg?v=ca3d634b8e693f8a" alt="" draggable="false">
-      <img class="toile__avant" data-vignette="" src="/legendary-fresco/static/fresques/the-expanse/avant-annees.svg?v=ca3d634b8e693f8a" alt="" loading="lazy" draggable="false">
-    </div>
-  </div>
-  <img class="navire" src="/legendary-fresco/static/fresques/the-expanse/navire.svg?v=ca3d634b8e693f8a" alt="" width="150" height="150">
-  <nav class="reperes" aria-label="時代">
-    <a class="reperes__lien" href="#epoque-origines">旅立ちの前</a><a class="reperes__lien" href="#epoque-leviathan">巨獣めざめる</a><a class="reperes__lien" href="#epoque-caliban">Caliban’s War</a><a class="reperes__lien" href="#epoque-anneau">Abaddon’s Gate</a><a class="reperes__lien" href="#epoque-cibola">Cibola Burn</a><a class="reperes__lien" href="#epoque-marine">自由海軍</a><a class="reperes__lien" href="#epoque-laconia">ラコニア帝国</a><a class="reperes__lien" href="#epoque-chute">Leviathan Falls</a>
-  </nav>
-</section>
-<section class="lignes par-annee" data-vue="lignes" aria-label="出来事の年表" hidden>
-  <div class="lignes__tete">
-  <h2><span class="lignes__sujet" data-tous="エクスパンス">エクスパンス</span>：出来事を順に読む</h2>
-  <p>色ごとに一人の登場人物を追っています。人物を選ぶと、その人から見た物語が読めます。</p>
-  <p class="lignes__note">小説に年が書かれることはほとんどありません。年の間隔は読者が作った年表によるもので、「推定」のついた年代は数年ずれることがあります。「推測」は小説が年を示していない出来事で、物語の順序をもとに当サイトが年を置いています。</p>
+<div class="defileur" tabindex="0" role="region" aria-label="左から右へ進む絵巻">
+<div class="toile">
+<img class="toile__fond" data-vignette="" src="/legendary-fresco/static/fresques/the-expanse/fond-annees.svg?v=fdf683573f64d3f0" alt="" loading="lazy" draggable="false">
+<div class="panneau panneau--titre">
+<p class="panneau__grand">エクスパンス</p>
+<p class="panneau__sous">フェーベから最後のゲートまで</p>
+<p class="panneau__texte">ジェイムズ・S・A・コーリイの長編九作と中短編を、物語の順にたどります。地球と火星と小惑星帯の冷戦、プロト分子、ゲート、ラコニア帝国、そして小さな船「ロシナンテ」の物語です。</p>
+<p class="panneau__alerte">この絵巻はドラマではなく原作の小説に沿い、最後のページまで描いています。人物の死も結末もわかってしまいます。</p>
 </div>
-<nav class="filtres" aria-label="登場人物で絞り込む">
-  <a class="filtre" data-personnage="" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes" aria-current="true">全員</a>
-  
-  <a class="filtre" data-personnage="holden" href="/legendary-fresco/ja/fresques/the-expanse/lignes/holden" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</a>
-  
-  <a class="filtre" data-personnage="naomi" href="/legendary-fresco/ja/fresques/the-expanse/lignes/naomi" style="--couleur:#f0a94a">ナオミ・ナガタ</a>
-  
-  <a class="filtre" data-personnage="amos" href="/legendary-fresco/ja/fresques/the-expanse/lignes/amos" style="--couleur:#e2745a">エイモス・バートン</a>
-  
-  <a class="filtre" data-personnage="alex" href="/legendary-fresco/ja/fresques/the-expanse/lignes/alex" style="--couleur:#7fcf8f">アレックス・カマル</a>
-  
-  <a class="filtre" data-personnage="miller" href="/legendary-fresco/ja/fresques/the-expanse/lignes/miller" style="--couleur:#c4ae92">ジョー・ミラー</a>
-  
-  <a class="filtre" data-personnage="julie" href="/legendary-fresco/ja/fresques/the-expanse/lignes/julie" style="--couleur:#63dcf5">ジュリー・マオ</a>
-  
-  <a class="filtre" data-personnage="fred" href="/legendary-fresco/ja/fresques/the-expanse/lignes/fred" style="--couleur:#d2be5e">フレッド・ジョンソン</a>
-  
-  <a class="filtre" data-personnage="avasarala" href="/legendary-fresco/ja/fresques/the-expanse/lignes/avasarala" style="--couleur:#ec86bb">クリスジェン・アヴァサララ</a>
-  
-  <a class="filtre" data-personnage="bobbie" href="/legendary-fresco/ja/fresques/the-expanse/lignes/bobbie" style="--couleur:#f0604a">ボビー・ドレイパー</a>
-  
-  <a class="filtre" data-personnage="prax" href="/legendary-fresco/ja/fresques/the-expanse/lignes/prax" style="--couleur:#a5d463">プラクシディケ・メン</a>
-  
-  <a class="filtre" data-personnage="clarissa" href="/legendary-fresco/ja/fresques/the-expanse/lignes/clarissa" style="--couleur:#cda2f2">クラリッサ・マオ</a>
-  
-  <a class="filtre" data-personnage="anna" href="/legendary-fresco/ja/fresques/the-expanse/lignes/anna" style="--couleur:#f2dcae">アンナ・ヴォロヴォドフ</a>
-  
-  <a class="filtre" data-personnage="elvi" href="/legendary-fresco/ja/fresques/the-expanse/lignes/elvi" style="--couleur:#52d3ab">エルヴィ・オコイエ</a>
-  
-  <a class="filtre" data-personnage="marco" href="/legendary-fresco/ja/fresques/the-expanse/lignes/marco" style="--couleur:#ff9148">マルコ・イナロス</a>
-  
-  <a class="filtre" data-personnage="filip" href="/legendary-fresco/ja/fresques/the-expanse/lignes/filip" style="--couleur:#d3a9a4">フィリップ・イナロス</a>
-  
-  <a class="filtre" data-personnage="drummer" href="/legendary-fresco/ja/fresques/the-expanse/lignes/drummer" style="--couleur:#a5b9de">カミーナ・ドラマー</a>
-  
-  <a class="filtre" data-personnage="duarte" href="/legendary-fresco/ja/fresques/the-expanse/lignes/duarte" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</a>
-  
-  <a class="filtre" data-personnage="teresa" href="/legendary-fresco/ja/fresques/the-expanse/lignes/teresa" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</a>
-  
-  <a class="filtre" data-personnage="cara" href="/legendary-fresco/ja/fresques/the-expanse/lignes/cara" style="--couleur:#90e3d8">カーラ・ビセット</a>
-  
-  <a class="filtre" data-personnage="cortazar" href="/legendary-fresco/ja/fresques/the-expanse/lignes/cortazar" style="--couleur:#b3bac2">パオロ・コルタサル</a>
-  
-  <a class="filtre" data-personnage="epstein" href="/legendary-fresco/ja/fresques/the-expanse/lignes/epstein" style="--couleur:#f3c650">ソロモン・エプスタイン</a>
-  
-  <a class="filtre" data-personnage="tanaka" href="/legendary-fresco/ja/fresques/the-expanse/lignes/tanaka" style="--couleur:#dc7a78">アリアナ・タナカ</a>
-  
+<div class="panneau" id="epoque-origines">
+<h2 class="panneau__titre">旅立ちの前</h2>
+<p class="panneau__sous">宇宙の代償</p>
+</div>
+<a class="scene" id="scene-phoebe" data-evenement="phoebe" href="/legendary-fresco/ja/fresques/the-expanse/evenements/phoebe" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/phoebe.svg?v=fdf683573f64d3f0" alt="青い筋の入った小さな灰色の月が、土星の環の近くを回っている" width="600" height="700" draggable="false">
+<span class="cartouche">
+<span class="cartouche__titre">地球へ投げられた罠</span>
+<span class="cartouche__date"><b>−20億（推測）</b> · 二十億年以上前</span>
+</span>
+</a>
+<a class="scene" id="scene-epstein" data-evenement="epstein" href="/legendary-fresco/ja/fresques/the-expanse/evenements/epstein" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/epstein.svg?v=fdf683573f64d3f0" alt="小さなヨットが、とても長い白い炎の先で火星から遠ざかっていく" width="600" height="700" draggable="false">
+<span class="cartouche">
+<span class="cartouche__titre">エプスタイン・ドライブ</span>
+<span class="cartouche__date"><b>−137（推定）</b></span>
+</span>
+</a>
+<a class="scene" id="scene-baltimore" data-evenement="baltimore" href="/legendary-fresco/ja/fresques/the-expanse/evenements/baltimore" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/baltimore.svg?v=fdf683573f64d3f0" alt="水辺の街、岸壁に立つ人影が飛び立つシャトルを見送っている" width="600" height="700" draggable="false">
+<span class="cartouche">
+<span class="cartouche__titre">ティミーがエイモスになる</span>
+<span class="cartouche__date"><b>−25（推定）</b></span>
+</span>
+</a>
+<a class="scene" id="scene-anderson" data-evenement="anderson" href="/legendary-fresco/ja/fresques/the-expanse/evenements/anderson" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/anderson.svg?v=fdf683573f64d3f0" alt="裂けた環状のステーションと漂う破片、手前に一つの勲章" width="600" height="700" draggable="false">
+<span class="cartouche">
+<span class="cartouche__titre">アンダーソン・ステーションの虐殺者</span>
+<span class="cartouche__date"><b>−14</b></span>
+</span>
+</a>
+<a class="scene" id="scene-gamarra" data-evenement="gamarra" href="/legendary-fresco/ja/fresques/the-expanse/evenements/gamarra" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/gamarra.svg?v=fdf683573f64d3f0" alt="貨物船が光の球となって爆発し、窓辺に女性の影が浮かぶ" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">「ガマラ」の夜</span>
+<span class="cartouche__date"><b>−8（推定）</b></span>
+</span>
+</a>
+<div class="panneau" id="epoque-leviathan">
+<h2 class="panneau__titre">巨獣めざめる</h2>
+<p class="panneau__sous">プロトジェンの火遊び</p>
+</div>
+<a class="scene scene--annee" data-vignette="eveil-protomolecule" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-eveil-protomolecule" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/eros.svg?v=fdf683573f64d3f0" alt="暗い壁の上で、青い糸の花に変わった女性の形" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">プロト分子の目覚め</span>
+<span class="cartouche__date"><b data-date="julie-mao">0</b> · 7件の出来事</span>
+</span>
+</a>
+<div class="panneau" id="epoque-caliban">
+<h2 class="panneau__titre">Caliban’s War</h2>
+<p class="panneau__sous">ガニメデの怪物</p>
+</div>
+<a class="scene" id="scene-ganymede" data-evenement="ganymede" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ganymede" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/ganymede.svg?v=fdf683573f64d3f0" alt="青い目の生き物が氷の上を進み、赤いアーマーの兵士が倒れ、上には木星が見える" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">ガニメデの怪物</span>
+<span class="cartouche__date"><b>+1（推定）</b></span>
+</span>
+</a>
+<a class="scene" id="scene-avasarala" data-evenement="avasarala" href="/legendary-fresco/ja/fresques/the-expanse/evenements/avasarala" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/avasarala.svg?v=fdf683573f64d3f0" alt="大きな窓の前にオレンジ色のサリーの女性、そのそばに立つ赤いアーマー" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">老婦人と兵士</span>
+<span class="cartouche__date"><b>+1〜+2（推定）</b></span>
+</span>
+</a>
+<a class="scene scene--annee" data-vignette="io-et-venus" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-io-et-venus" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/io.svg?v=fdf683573f64d3f0" alt="イオの火山が硫黄を噴き、赤いアーマーが青白い生き物と向き合う" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">イオから金星へ</span>
+<span class="cartouche__date"><b data-date="io">+2（推定）</b> · 2件の出来事</span>
+</span>
+</a>
+<div class="panneau" id="epoque-anneau">
+<h2 class="panneau__titre">Abaddon’s Gate</h2>
+<p class="panneau__sous">リングの向こう側</p>
+</div>
+<a class="scene scene--annee" data-vignette="ouverture-anneau" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-ouverture-anneau" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/portes.svg?v=fdf683573f64d3f0" alt="環の輪が開き、色とりどりの太陽が見える" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">リングが開く</span>
+<span class="cartouche__date"><b data-date="y-que">+3（推定）</b> · 4件の出来事</span>
+</span>
+</a>
+<div class="panneau" id="epoque-cibola">
+<h2 class="panneau__titre">Cibola Burn</h2>
+<p class="panneau__sous">最初の世界</p>
+</div>
+<a class="scene scene--annee" data-vignette="annee-ilus" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-ilus" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/deluge.svg?v=fdf683573f64d3f0" alt="小さな明かりのともる遺跡に、巨大な波が覆いかぶさる" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">争われる星、イルス</span>
+<span class="cartouche__date"><b data-date="ilus">+5（推定）</b> · 3件の出来事</span>
+</span>
+</a>
+<div class="panneau" id="epoque-marine">
+<h2 class="panneau__titre">自由海軍</h2>
+<p class="panneau__sous">小惑星帯の復讐</p>
+</div>
+<a class="scene scene--annee" data-vignette="annee-marco" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-marco" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/bombardement.svg?v=fdf683573f64d3f0" alt="宇宙から見た地球に三本の炎の筋が落ち、衝撃波が広がる" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">マルコ・イナロス、地球を襲う</span>
+<span class="cartouche__date"><b data-date="bombardement">+7（推定）</b> · 3件の出来事</span>
+</span>
+</a>
+<a class="scene" id="scene-marco" data-evenement="marco" href="/legendary-fresco/ja/fresques/the-expanse/evenements/marco" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/marco.svg?v=fdf683573f64d3f0" alt="黒い触手の伸びる環をくぐりながら、船が溶けて消えていく" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">のみこまれた艦隊</span>
+<span class="cartouche__date"><b>+8（推定）</b></span>
+</span>
+</a>
+<div class="panneau" id="epoque-laconia">
+<h2 class="panneau__titre">ラコニア帝国</h2>
+<p class="panneau__sous">三十年後</p>
+</div>
+<a class="scene" id="scene-chiens" data-evenement="chiens" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chiens" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/chiens.svg?v=fdf683573f64d3f0" alt="池のほとりで灰色の丸い目の獣と向き合う少女、空には造船所が光る" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">直す犬たち</span>
+<span class="cartouche__date"><b>+11（推定）</b></span>
+</span>
+</a>
+<a class="scene scene--annee" data-vignette="retour-laconia" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-retour-laconia" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/tempete.svg?v=fdf683573f64d3f0" alt="骨の形をした巨大な青白い船の前で、小さな光の艦隊が消えていく" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">ラコニアの支配</span>
+<span class="cartouche__date"><b data-date="tempete">+37（推定）</b> · 2件の出来事</span>
+</span>
+</a>
+<a class="scene scene--annee" data-vignette="annee-revolte" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-annee-revolte" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/siege.svg?v=fdf683573f64d3f0" alt="弾の筋が走る空の下、ロシナンテが白い宮殿の前に降りる" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">帝国への反乱</span>
+<span class="cartouche__date"><b data-date="funerailles">+41（推定）</b> · 4件の出来事</span>
+</span>
+</a>
+<div class="panneau" id="epoque-chute">
+<h2 class="panneau__titre">Leviathan Falls</h2>
+<p class="panneau__sous">ゲートの代償</p>
+</div>
+<a class="scene scene--annee" data-vignette="fin-des-portes" href="/legendary-fresco/ja/fresques/the-expanse/annees/lignes#annee-fin-des-portes" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/fermeture.svg?v=fdf683573f64d3f0" alt="光にひび割れる球の前に座る二つの影と、消えていく環" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">ゲートの終わり</span>
+<span class="cartouche__date"><b data-date="diamant">+41〜+42（推定）</b> · 5件の出来事</span>
+</span>
+</a>
+<a class="scene" id="scene-jannah" data-evenement="jannah" href="/legendary-fresco/ja/fresques/the-expanse/evenements/jannah" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/jannah.svg?v=fdf683573f64d3f0" alt="柵に囲まれた村の前に立つ老人と、地平線の巨大な獣の影" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">父たちの罪</span>
+<span class="cartouche__date"><b>+42〜+44（推測）</b> · ゲートが閉じたあと</span>
+</span>
+</a>
+<a class="scene" id="scene-mille-ans" data-evenement="mille-ans" href="/legendary-fresco/ja/fresques/the-expanse/evenements/mille-ans" draggable="false">
+<img class="scene__image" src="/legendary-fresco/static/fresques/the-expanse/scenes/mille-ans.svg?v=fdf683573f64d3f0" alt="丘にひとり立つ男が、古い街のそばで光の船を迎える" width="600" height="700" draggable="false" loading="lazy">
+<span class="cartouche">
+<span class="cartouche__titre">千年後</span>
+<span class="cartouche__date"><b>+1041（推定）</b></span>
+</span>
+</a>
+<img class="toile__avant" data-vignette="" src="/legendary-fresco/static/fresques/the-expanse/avant-annees.svg?v=fdf683573f64d3f0" alt="" loading="lazy" draggable="false">
+</div>
+</div>
+<img class="navire" src="/legendary-fresco/static/fresques/the-expanse/navire.svg?v=fdf683573f64d3f0" alt="" width="150" height="150">
+<nav class="reperes" aria-label="時代">
+<a class="reperes__lien" href="#epoque-origines">旅立ちの前</a><a class="reperes__lien" href="#epoque-leviathan">巨獣めざめる</a><a class="reperes__lien" href="#epoque-caliban">Caliban’s War</a><a class="reperes__lien" href="#epoque-anneau">Abaddon’s Gate</a><a class="reperes__lien" href="#epoque-cibola">Cibola Burn</a><a class="reperes__lien" href="#epoque-marine">自由海軍</a><a class="reperes__lien" href="#epoque-laconia">ラコニア帝国</a><a class="reperes__lien" href="#epoque-chute">Leviathan Falls</a>
 </nav>
-<p class="lignes__compte" role="status" data-un="{n}件の出来事" data-plusieurs="{n}件の出来事" data-suivi="{personnage}：{compte}"></p>
-<style>
-.r1{--couleur:#4fb0e8;grid-column:1}.reseau[data-filtre="holden"] .rails .r1{display:block;grid-column:1}
-.r2{--couleur:#f0a94a;grid-column:2}.reseau[data-filtre="naomi"] .rails .r2{display:block;grid-column:1}
-.r3{--couleur:#e2745a;grid-column:3}.reseau[data-filtre="amos"] .rails .r3{display:block;grid-column:1}
-.r4{--couleur:#7fcf8f;grid-column:4}.reseau[data-filtre="alex"] .rails .r4{display:block;grid-column:1}
-.r5{--couleur:#c4ae92;grid-column:5}.reseau[data-filtre="miller"] .rails .r5{display:block;grid-column:1}
-.r6{--couleur:#63dcf5;grid-column:6}.reseau[data-filtre="julie"] .rails .r6{display:block;grid-column:1}
-.r7{--couleur:#d2be5e;grid-column:7}.reseau[data-filtre="fred"] .rails .r7{display:block;grid-column:1}
-.r8{--couleur:#ec86bb;grid-column:8}.reseau[data-filtre="avasarala"] .rails .r8{display:block;grid-column:1}
-.r9{--couleur:#f0604a;grid-column:9}.reseau[data-filtre="bobbie"] .rails .r9{display:block;grid-column:1}
-.r10{--couleur:#a5d463;grid-column:10}.reseau[data-filtre="prax"] .rails .r10{display:block;grid-column:1}
-.r11{--couleur:#cda2f2;grid-column:11}.reseau[data-filtre="clarissa"] .rails .r11{display:block;grid-column:1}
-.r12{--couleur:#f2dcae;grid-column:12}.reseau[data-filtre="anna"] .rails .r12{display:block;grid-column:1}
-.r13{--couleur:#52d3ab;grid-column:13}.reseau[data-filtre="elvi"] .rails .r13{display:block;grid-column:1}
-.r14{--couleur:#ff9148;grid-column:14}.reseau[data-filtre="marco"] .rails .r14{display:block;grid-column:1}
-.r15{--couleur:#d3a9a4;grid-column:15}.reseau[data-filtre="filip"] .rails .r15{display:block;grid-column:1}
-.r16{--couleur:#a5b9de;grid-column:16}.reseau[data-filtre="drummer"] .rails .r16{display:block;grid-column:1}
-.r17{--couleur:#9aa5ff;grid-column:17}.reseau[data-filtre="duarte"] .rails .r17{display:block;grid-column:1}
-.r18{--couleur:#f5bdd4;grid-column:18}.reseau[data-filtre="teresa"] .rails .r18{display:block;grid-column:1}
-.r19{--couleur:#90e3d8;grid-column:19}.reseau[data-filtre="cara"] .rails .r19{display:block;grid-column:1}
-.r20{--couleur:#b3bac2;grid-column:20}.reseau[data-filtre="cortazar"] .rails .r20{display:block;grid-column:1}
-.r21{--couleur:#f3c650;grid-column:21}.reseau[data-filtre="epstein"] .rails .r21{display:block;grid-column:1}
-.r22{--couleur:#dc7a78;grid-column:22}.reseau[data-filtre="tanaka"] .rails .r22{display:block;grid-column:1}
-</style>
-<div class="reseau" style="--colonnes:22">
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">旅立ちの前 <span>宇宙の代償</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-personnages="">
-        <div class="rails" aria-hidden="true">
-          
-        </div>
-        <a class="fait" data-evenement="phoebe" href="/legendary-fresco/ja/fresques/the-expanse/evenements/phoebe">
-          <span class="fait__date"><b>−20億（推測）</b> · 二十億年以上前</span>
-          <span class="fait__titre">地球へ投げられた罠</span>
-          <span class="fait__resume" data-vecu="">滅びた文明が、兵器を積んだ岩を若い地球へ送る。途中で土星がそれを捕まえる。</span>
-                    
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="epstein">
-        <div class="rails" aria-hidden="true">
-          <i class="r21 seul"></i>
-        </div>
-        <a class="fait" data-evenement="epstein" href="/legendary-fresco/ja/fresques/the-expanse/evenements/epstein">
-          <span class="fait__date"><b>−137（推定）</b></span>
-          <span class="fait__titre">エプスタイン・ドライブ</span>
-          <span class="fait__resume" data-vecu="">ソロモン・エプスタインは手作りのエンジンをヨットで試す。あまりに調子がよく、座席に押しつぶされた発明家はもう止めることができない。</span>
-          <span class="fait__resume" data-vecu="epstein" hidden><b>うまくいきすぎた実験</b> もう操作盤に手が届かない。設計図を受けつぐ妻ケイトリンと、自分のいないところでエンジンが変えていくすべてのことを思う。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f3c650">ソロモン・エプスタイン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r3 debut"></i>
-        </div>
-        <a class="fait" data-evenement="baltimore" href="/legendary-fresco/ja/fresques/the-expanse/evenements/baltimore">
-          <span class="fait__date"><b>−25（推定）</b></span>
-          <span class="fait__titre">ティミーがエイモスになる</span>
-          <span class="fait__resume" data-vecu="">ボルティモアの裏社会で、若い用心棒が親友を殺せと命じられる。彼が殺したのは、ボスのほうだった。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>盗んだ名前</b> 何も持たずに生まれ、リディアに育てられた。ボスより友人を選び、死んだ男の名で地球を去る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="fred">
-        <div class="rails" aria-hidden="true">
-          <i class="r3"></i><i class="r7 debut"></i>
-        </div>
-        <a class="fait" data-evenement="anderson" href="/legendary-fresco/ja/fresques/the-expanse/evenements/anderson">
-          <span class="fait__date"><b>−14</b></span>
-          <span class="fait__titre">アンダーソン・ステーションの虐殺者</span>
-          <span class="fait__resume" data-vecu="">水と空気の税がまた上がり、鉱夫たちがステーションを占拠する。フレッド・ジョンソン大佐が突入し、千人を超える民間人が死ぬ。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>受けとれない勲章</b> 虐殺に対して最高の勲章を渡される。耐えられず、謝罪して、反対の側につく。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="naomi marco filip">
-        <div class="rails" aria-hidden="true">
-          <i class="r2 debut"></i><i class="r3"></i><i class="r7"></i><i class="r14 debut"></i><i class="r15 debut"></i>
-        </div>
-        <a class="fait" data-evenement="gamarra" href="/legendary-fresco/ja/fresques/the-expanse/evenements/gamarra">
-          <span class="fait__date"><b>−8（推定）</b></span>
-          <span class="fait__titre">「ガマラ」の夜</span>
-          <span class="fait__resume" data-vecu="">若いナオミは、愛するマルコ・イナロスのためにプログラムを書く。彼はそれを使い、乗っていた人もろとも貨物船を爆破する。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>自分のプログラム、人々の死</b> 原子炉の安全を試しているつもりだった。自分が何に手を貸したかを知り、息子を失い、逃げだす。</span>
-          <span class="fait__resume" data-vecu="marco" hidden><b>魅力的な男が牙をむく</b> 地球と火星に償わせたかった。攻撃を成功させ、子どもを手もとに置き、罪の意識でナオミを縛る。</span>
-          <span class="fait__resume" data-vecu="filip" hidden><b>隠された子ども</b> まだ幼いうちに母から引き離される。母は弱く、おまえを裏切ったのだと聞かされて育つ。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#ff9148">マルコ・イナロス</span><span class="pastille" style="--couleur:#d3a9a4">フィリップ・イナロス</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">巨獣めざめる <span>プロトジェンの火遊び</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="eveil-protomolecule" data-personnages="holden naomi amos alex miller julie fred cortazar">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 debut"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 debut"></i><i class="r5 debut"></i><i class="r6 seul"></i><i class="r7 milieu"></i><i class="r14"></i><i class="r15"></i><i class="r20 debut"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-eveil-protomolecule">
-    <p class="fait__date"><b data-date="julie-mao">0</b></p>
-    <h4 class="fait__titre">プロト分子の目覚め</h4>
-    <p class="fait__resume" data-vecu="">破壊された船と、消えた娘。ホールデンとミラーは同じ手がかりを追う。行き着く先はエロス。汚染され、やがて金星に落ちる。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">7件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="julie"><a data-evenement="julie-mao" href="/legendary-fresco/ja/fresques/the-expanse/evenements/julie-mao">ロッカーの中の八日間<span data-vecu="julie" hidden>船にひとり</span></a></li>
-        <li data-personnages="holden naomi amos alex"><a data-evenement="canterbury" href="/legendary-fresco/ja/fresques/the-expanse/evenements/canterbury">「カンタベリー」の最期<span data-vecu="holden" hidden>みんなに、すべてを話す</span><span data-vecu="naomi" hidden>冷静でいる</span><span data-vecu="amos" hidden>命令があればいい</span><span data-vecu="alex" hidden>敵の正体</span></a></li>
-        <li data-personnages="miller julie"><a data-evenement="miller" href="/legendary-fresco/ja/fresques/the-expanse/evenements/miller">刑事と行方不明の娘<span data-vecu="miller" hidden>落ちこぼれの事件</span><span data-vecu="julie" hidden>ここにいない人</span></a></li>
-        <li data-personnages="holden naomi amos alex fred"><a data-evenement="rocinante" href="/legendary-fresco/ja/fresques/the-expanse/evenements/rocinante">「ロシナンテ」の誕生<span data-vecu="holden" hidden>なりゆきの船長</span><span data-vecu="naomi" hidden>副長になる</span><span data-vecu="amos" hidden>折れた脚</span><span data-vecu="alex" hidden>ついに操縦席へ</span><span data-vecu="fred" hidden>差しのべた手</span></a></li>
-        <li data-personnages="holden miller julie naomi"><a data-evenement="eros" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eros">実験台にされたエロス<span data-vecu="holden" hidden>戻るまで三時間</span><span data-vecu="naomi" hidden>それでも待つ</span><span data-vecu="miller" hidden>遅すぎた</span><span data-vecu="julie" hidden>ホテルの部屋</span></a></li>
-        <li data-personnages="miller holden fred cortazar"><a data-evenement="thoth" href="/legendary-fresco/ja/fresques/the-expanse/evenements/thoth">トート・ステーション<span data-vecu="holden" hidden>こんなやり方は違う</span><span data-vecu="miller" hidden>銃声</span><span data-vecu="fred" hidden>ふたたび突入へ</span><span data-vecu="cortazar" hidden>手を加えた脳</span></a></li>
-        <li data-personnages="miller julie holden fred"><a data-evenement="venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/venus">エロス、金星に落ちる<span data-vecu="holden" hidden>時間をかせぐ</span><span data-vecu="miller" hidden>やっと見つけた</span><span data-vecu="julie" hidden>家へ帰る</span><span data-vecu="fred" hidden>夢を犠牲にして</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="julie">
-        <div class="rails" aria-hidden="true">
-          <i class="r2"></i><i class="r3"></i><i class="r6 debut"></i><i class="r7"></i><i class="r14"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="julie-mao" href="/legendary-fresco/ja/fresques/the-expanse/evenements/julie-mao">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">ロッカーの中の八日間</span>
-          <span class="fait__resume" data-vecu="">海賊に八日間閉じこめられたジュリー・マオは、ついに扉を打ち破る。船は空っぽで、原子炉の上に何かが育っていた。</span>
-          <span class="fait__resume" data-vecu="julie" hidden><b>船にひとり</b> 渇きと恐怖に耐え、扉を破り、仲間の変わりはてた姿を見る。逃げだすが、すでに感染していた。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#63dcf5">ジュリー・マオ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="holden naomi amos alex">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 debut"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 debut"></i><i class="r6"></i><i class="r7"></i><i class="r14"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="canterbury" href="/legendary-fresco/ja/fresques/the-expanse/evenements/canterbury">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">「カンタベリー」の最期</span>
-          <span class="fait__resume" data-vecu="">氷運搬船が救難信号を受けて止まる。それは囮だった。魚雷が船を、乗組員のほとんどとともに破壊する。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>みんなに、すべてを話す</b> 真実は人を守ると信じている。そのつもりはなくても火星を責める形になり、暴動が始まる。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>冷静でいる</b> ホールデンはシャトルで敵を追おうとする。彼女は止める。まず、残った五人が助かること。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>命令があればいい</b> ホールデンと残骸を調べ、発信器を見つける。それは囮で、彼らは引っかかったのだ。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>敵の正体</b> 元火星海軍。ステルス艦だと見当をつける。シャトルを無事に連れ帰る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="miller julie">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5 debut"></i><i class="r6 milieu"></i><i class="r7"></i><i class="r14"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="miller" href="/legendary-fresco/ja/fresques/the-expanse/evenements/miller">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">刑事と行方不明の娘</span>
-          <span class="fait__resume" data-vecu="">ケレスのミラー刑事は、富豪の娘を見つけて親もとへ帰すよう命じられる。会ったこともない彼女に、しだいに心を寄せていく。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>落ちこぼれの事件</b> 勤続三十年、離婚、そして酒。バッジを失っても、ジュリーだけが起きあがる理由になる。</span>
-          <span class="fait__resume" data-vecu="julie" hidden><b>ここにいない人</b> 彼女は一つの書類と空の部屋でしかない。残された持ち物を通して、見知らぬ男が彼女を愛しはじめる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#63dcf5">ジュリー・マオ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="holden naomi amos alex fred">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r6"></i><i class="r7 milieu"></i><i class="r14"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="rocinante" href="/legendary-fresco/ja/fresques/the-expanse/evenements/rocinante">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">「ロシナンテ」の誕生</span>
-          <span class="fait__resume" data-vecu="">火星最大の戦艦が襲われ、自爆する。生き残った四人は、積まれていた小さなフリゲートで脱出する。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>なりゆきの船長</b> 火星に尋問され、火星に救われ、気づけば軍艦と、自分を頼る三人を抱えていた。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>副長になる</b> 船の偽の身元を用意し、副長になる。ホールデンが差しだした銃は受けとらない。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>折れた脚</b> 格納庫で戦い、すねを折る。真新しい機関室を受けつぐ。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>ついに操縦席へ</b> 元火星海軍のパイロット。爆発寸前の戦艦からフリゲートを飛びたたせる。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>差しのべた手</b> 戦争を止めるには証人が必要だった。乗組員をかくまい、船の書類を書き換える。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="holden miller julie naomi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r6 milieu"></i><i class="r7"></i><i class="r14"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="eros" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eros">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">実験台にされたエロス</span>
-          <span class="fait__resume" data-vecu="">ホールデンとミラーは、ようやくジュリーを見つける。彼女は糸に覆われて死んでいた。まわりでは、感染させるためにステーション全体が封鎖されていく。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>戻るまで三時間</b> 仲間を船へ帰し、残って様子を見る。ミラーとともに被曝し、血を流すほど弱って出てくる。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>それでも待つ</b> 三時間たったら出発する決まりだった。もう少しだけ待ち、二人の命を救う。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>遅すぎた</b> 彼女のために小惑星帯を渡ってきた。何もかも知っているのに、会うのはこれが初めてだった。</span>
-          <span class="fait__resume" data-vecu="julie" hidden><b>ホテルの部屋</b> 偽名で隠れ、病の進みを最後まで書き残した。襲ってきた船のありかも。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#63dcf5">ジュリー・マオ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="miller holden fred cortazar">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r6"></i><i class="r7 milieu"></i><i class="r14"></i><i class="r15"></i><i class="r20 debut"></i>
-        </div>
-        <a class="fait" data-evenement="thoth" href="/legendary-fresco/ja/fresques/the-expanse/evenements/thoth">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">トート・ステーション</span>
-          <span class="fait__resume" data-vecu="">フレッド、ホールデン、ミラーはプロトジェンの秘密研究所に突入する。責任者は、自分が正しかった理由を落ちついて説明する。ミラーは彼を撃ち殺す。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>こんなやり方は違う</b> 裁判にかけたかった。武器を持たない男が殺されるのを見て、ミラーを船から降ろす。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>銃声</b> やっと仲間ができたところだった。ドレスデンが皆を説き伏せる前に放った一発で、それを失う。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>ふたたび突入へ</b> かつての「虐殺者」がまたステーションを攻める。今度は虐殺を止めるために。</span>
-          <span class="fait__resume" data-vecu="cortazar" hidden><b>手を加えた脳</b> 同僚と同じように、共感する力を取り除いてもらった。捕らえられ、その知識も一緒に牢に入る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span><span class="pastille" style="--couleur:#b3bac2">パオロ・コルタサル</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="eveil-protomolecule" data-personnages="miller julie holden fred">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r6 fin"></i><i class="r7 milieu"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/venus">
-          <span class="fait__date"><b>0</b></span>
-          <span class="fait__titre">エロス、金星に落ちる</span>
-          <span class="fait__resume" data-vecu="">感染した小惑星が、ひとりでに地球へ向かって飛びはじめる。中に残ったミラーは、それを操る人を見つける。ジュリーだった。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>時間をかせぐ</b> 船が耐えられるかぎりエロスを追い、ミラーの言葉を伝えて、地球にミサイルを遅らせてもらう。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>やっと見つけた</b> 爆弾を台車で押し、帰るつもりはなかった。ジュリーを見つけ、語りかけ、一緒に残る。</span>
-          <span class="fait__resume" data-vecu="julie" hidden><b>家へ帰る</b> プロト分子は彼女を操縦士にしていた。ミラーに起こされ、舵をとりもどして地球を救う。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>夢を犠牲にして</b> モルモン教徒が星々へ送ろうとしていた船を戦いに投じる。船は的を外す。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#63dcf5">ジュリー・マオ</span><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Caliban’s War <span>ガニメデの怪物</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-personnages="bobbie prax holden amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r9 debut"></i><i class="r10 debut"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="ganymede" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ganymede">
-          <span class="fait__date"><b>+1（推定）</b></span>
-          <span class="fait__titre">ガニメデの怪物</span>
-          <span class="fait__resume" data-vecu="">ガニメデの温室のそばで、一体の生き物が地球と火星の兵士を皆殺しにする。生き残ったのはボビー・ドレイパーだけ。病気の子どもが一人、姿を消した。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>見覚えのある顔</b> 人混みのなかでプラックスに気づかれる。子どもの足どりを追ううち、またプロト分子に行きあたる。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>子どものことだから</b> プラックスは払う金がないと心配する。エイモスは驚く。どのみち娘さんを探しに行くつもりだった。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>小隊の最後の一人</b> 弾はまったく効かない。目の前でそれは爆発した。上官が信じたのは、アーマーの映像を見てからだった。</span>
-          <span class="fait__resume" data-vecu="prax" hidden><b>メイはどこに</b> 襲撃の直前、主治医が娘を学校から連れだしていた。飢えながら、食べ物を監視映像と交換する。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span><span class="pastille" style="--couleur:#a5d463">プラクシディケ・メン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="avasarala bobbie">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8 debut"></i><i class="r9 milieu"></i><i class="r10"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="avasarala" href="/legendary-fresco/ja/fresques/the-expanse/evenements/avasarala">
-          <span class="fait__date"><b>+1〜+2（推定）</b></span>
-          <span class="fait__titre">老婦人と兵士</span>
-          <span class="fait__resume" data-vecu="">国連の手ごわいおばあさん、クリスジェン・アヴァサララは、誰が戦争を望んでいるのかを知るため、火星の兵士を雇う。</span>
-          <span class="fait__resume" data-vecu="avasarala" hidden><b>葬られはしない</b> 黙らせるために船旅をすすめられる。彼女はすべてを見抜いていて、護衛の人選も正しかった。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>敵に仕える</b> 上官は彼女に黙っていてほしい。真実を求めるただ一人の人のために、自分の側を離れる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#ec86bb">クリスジェン・アヴァサララ</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span></span>
-        </a>
-      </li>
-      
-      
-      
-<li class="rangee" data-vignette="io-et-venus" data-personnages="holden amos miller avasarala bobbie prax">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8 milieu"></i><i class="r9 milieu"></i><i class="r10 fin"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-io-et-venus">
-    <p class="fait__date"><b data-date="io">+2（推定）</b></p>
-    <h4 class="fait__titre">イオから金星へ</h4>
-    <p class="fait__resume" data-vecu="">イオの上空で戦いが起き、ボビーは怪物に立ち向かう。そして、金星に眠っていたものが飛びたつ。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">2件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="bobbie prax amos holden avasarala"><a data-evenement="io" href="/legendary-fresco/ja/fresques/the-expanse/evenements/io">イオの戦い<span data-vecu="holden" hidden>死んだ船の中で</span><span data-vecu="amos" hidden>善人ではない</span><span data-vecu="avasarala" hidden>政治は戦争</span><span data-vecu="bobbie" hidden>雪辱</span><span data-vecu="prax" hidden>メイ</span></a></li>
-        <li data-personnages="holden miller"><a data-evenement="eveil-venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eveil-venus">金星がめざめる<span data-vecu="holden" hidden>ありえない訪問者</span><span data-vecu="miller" hidden>捜査官</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="io-et-venus" data-personnages="bobbie prax amos holden avasarala">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8 milieu"></i><i class="r9 milieu"></i><i class="r10 fin"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="io" href="/legendary-fresco/ja/fresques/the-expanse/evenements/io">
-          <span class="fait__date"><b>+2（推定）</b></span>
-          <span class="fait__titre">イオの戦い</span>
-          <span class="fait__resume" data-vecu="">イオの上空で艦隊が撃ち合う。地上では、エイモスとプラックスが子どもたちを探すあいだ、ボビーがひとりで怪物に立ち向かう。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>死んだ船の中で</b> 感染者だらけの「アガサ・キング」を抜け、生き物たちの発信器を入れ直す。一人の乗組員が残り、すべてを爆破する。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>善人ではない</b> 医師は、子どもたちを生かしておいたのだと説明する。エイモスは聞き、そして撃つ。</span>
-          <span class="fait__resume" data-vecu="avasarala" hidden><b>政治は戦争</b> 「ロシナンテ」から提督たちを味方につける。その後、自分を裏切った男の地位につく。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>雪辱</b> 敵の動きをひとコマずつ調べてきた。硫黄の氷の上でかわし、狙い、頭を吹き飛ばす。</span>
-          <span class="fait__resume" data-vecu="prax" hidden><b>メイ</b> 使い慣れない銃を手に研究所へ降りる。出てきたとき、腕には娘を抱いていた。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#ec86bb">クリスジェン・アヴァサララ</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span><span class="pastille" style="--couleur:#a5d463">プラクシディケ・メン</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="io-et-venus" data-personnages="holden miller">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="eveil-venus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/eveil-venus">
-          <span class="fait__date"><b>+2（推定）</b></span>
-          <span class="fait__titre">金星がめざめる</span>
-          <span class="fait__resume" data-vecu="">巨大な黒い糸の束が金星から飛びだし、太陽系の端へ向かう。そして、死んだはずのミラーがホールデンの前に現れる。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>ありえない訪問者</b> 戦争は終わり、ナオミも帰ってきた。そして、エロスに置いてきた男が目の前に立っている。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>捜査官</b> 彼であって、彼ではない。プロト分子が何かを探すために、彼の記憶を使っている。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Abaddon’s Gate <span>リングの向こう側</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="ouverture-anneau" data-personnages="holden naomi miller clarissa anna">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11 debut"></i><i class="r12 seul"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-ouverture-anneau">
-    <p class="fait__date"><b data-date="y-que">+3（推定）</b></p>
-    <h4 class="fait__titre">リングが開く</h4>
-    <p class="fait__resume" data-vecu="">リングをくぐろうとした少年が命を落とす。続いてホールデンが中へ入り、千を超える世界への道が開ける。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">4件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages=""><a data-evenement="y-que" href="/legendary-fresco/ja/fresques/the-expanse/evenements/y-que">リングをくぐろうとした少年</a></li>
-        <li data-personnages="clarissa naomi anna holden"><a data-evenement="melba" href="/legendary-fresco/ja/fresques/the-expanse/evenements/melba">メルバの復讐<span data-vecu="holden" hidden>世界の前で着せられた罪</span><span data-vecu="naomi" hidden>守るすべもなく</span><span data-vecu="clarissa" hidden>お父さんのために</span><span data-vecu="anna" hidden>牧師とスタンガン</span></a></li>
-        <li data-personnages="holden miller"><a data-evenement="station" href="/legendary-fresco/ja/fresques/the-expanse/evenements/station">スローゾーンの中心へ<span data-vecu="holden" hidden>すべてを見る</span><span data-vecu="miller" hidden>扉と物陰</span></a></li>
-        <li data-personnages="clarissa anna naomi holden miller"><a data-evenement="portes" href="/legendary-fresco/ja/fresques/the-expanse/evenements/portes">千の太陽が開く<span data-vecu="holden" hidden>撃つかわりに説く</span><span data-vecu="naomi" hidden>明かりを消す</span><span data-vecu="miller" hidden>乗せてくれる人が必要</span><span data-vecu="clarissa" hidden>扉を開ける</span><span data-vecu="anna" hidden>無線で届ける信仰</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="ouverture-anneau" data-personnages="">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="y-que" href="/legendary-fresco/ja/fresques/the-expanse/evenements/y-que">
-          <span class="fait__date"><b>+3（推定）</b></span>
-          <span class="fait__titre">リングをくぐろうとした少年</span>
-          <span class="fait__resume" data-vecu="">十八歳のマネオは、好きな人によいところを見せようとリングへ突っこむ。船は急に止まり、彼は生中継のさなかに死ぬ。</span>
-                    
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="ouverture-anneau" data-personnages="clarissa naomi anna holden">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11 debut"></i><i class="r12 debut"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="melba" href="/legendary-fresco/ja/fresques/the-expanse/evenements/melba">
-          <span class="fait__date"><b>+3（推定）</b></span>
-          <span class="fait__titre">メルバの復讐</span>
-          <span class="fait__resume" data-vecu="">クラリッサ・マオは偽名で船を爆破し、その罪をホールデンに着せる。彼に残された逃げ道は一つ、リングの中だった。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>世界の前で着せられた罪</b> 偽造された自分の顔が、犯行を認めている。皆が撃ってくる。彼はリングへ飛びこむ。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>守るすべもなく</b> エイモスとアレックスは負傷し、彼女はひとり。肩を砕かれ、扉が一枚ずつはがされるなかで気を失う。</span>
-          <span class="fait__resume" data-vecu="clarissa" hidden><b>お父さんのために</b> 人工の腺、偽りの暮らし、箱に隠した遺体。もう少しで勝つのに、すでに自分を憎んでいる。</span>
-          <span class="fait__resume" data-vecu="anna" hidden><b>牧師とスタンガン</b> 苦しんでいる若い女性に気づき、やがて事情を悟る。真空の中を追い、ナオミを救う。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#cda2f2">クラリッサ・マオ</span><span class="pastille" style="--couleur:#f2dcae">アンナ・ヴォロヴォドフ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="ouverture-anneau" data-personnages="holden miller">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r12"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="station" href="/legendary-fresco/ja/fresques/the-expanse/evenements/station">
-          <span class="fait__date"><b>+3（推定）</b></span>
-          <span class="fait__titre">スローゾーンの中心へ</span>
-          <span class="fait__resume" data-vecu="">リングの向こうに星はない。金属の球を囲む1373のゲートは、私たちのもの以外すべて閉じている。ミラーに導かれ、ホールデンは球の中へ入る。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>すべてを見る</b> 一秒のあいだ何千もの星を感じ、それが死んでいくのを見る。誰にもわかってもらえない恐怖を抱いて戻る。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>扉と物陰</b> 扉と物陰に気をつけろと、ホールデンに何度も言う。最後の扉を開けるには、生きた人間の手が必要だった。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="ouverture-anneau" data-personnages="clarissa anna naomi holden miller">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11 milieu"></i><i class="r12 fin"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="portes" href="/legendary-fresco/ja/fresques/the-expanse/evenements/portes">
-          <span class="fait__date"><b>+3（推定）</b></span>
-          <span class="fait__titre">千の太陽が開く</span>
-          <span class="fait__resume" data-vecu="">取り乱した船長がリングを破壊し、皆を道連れにしようとする。クラリッサは、彼を止めようとする人々に扉を開ける。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>撃つかわりに説く</b> 攻撃すればステーションは太陽系を滅ぼすと訴える。今度ばかりは、手遅れになる前に聞いてもらえる。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>明かりを消す</b> 砕けた肩のまま「ベヒーモス」の配管を進み、船の電力を落とそうと戦う。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>乗せてくれる人が必要</b> ホールデンに見知らぬ世界を見せ、ほかの危険がまだひそんでいるかもしれないと告げる。</span>
-          <span class="fait__resume" data-vecu="clarissa" hidden><b>扉を開ける</b> 役に立つ死を持ちかけられる。アンナは赦しを語る。彼女は扉を開け、発射を防ぐ。</span>
-          <span class="fait__resume" data-vecu="anna" hidden><b>無線で届ける信仰</b> 暗闇のなか、敵どうしに機械を止めてほしいと頼む。その後、クラリッサが裁判を受けられるようにする。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#cda2f2">クラリッサ・マオ</span><span class="pastille" style="--couleur:#f2dcae">アンナ・ヴォロヴォドフ</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Cibola Burn <span>最初の世界</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="annee-ilus" data-personnages="holden naomi amos alex miller elvi">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13 debut"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-annee-ilus">
-    <p class="fait__date"><b data-date="ilus">+5（推定）</b></p>
-    <h4 class="fait__titre">争われる星、イルス</h4>
-    <p class="fait__resume" data-vecu="">難民とある企業が、ひとつの惑星をめぐって争う。地中の機械が目を覚まし、ミラーがそれを止める。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">3件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="elvi holden amos"><a data-evenement="ilus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ilus">イルスに流れた最初の血<span data-vecu="holden" hidden>誰にも望まれない調停役</span><span data-vecu="amos" hidden>人殺しは見ればわかる</span><span data-vecu="elvi" hidden>空から落ちて</span></a></li>
-        <li data-personnages="elvi holden naomi alex"><a data-evenement="deluge" href="/legendary-fresco/ja/fresques/the-expanse/evenements/deluge">大洪水<span data-vecu="holden" hidden>ただ一人見える男</span><span data-vecu="naomi" hidden>軌道上の囚人</span><span data-vecu="alex" hidden>エンジンがわりの砲</span><span data-vecu="elvi" hidden>暗闇の科学</span></a></li>
-        <li data-personnages="miller elvi holden amos"><a data-evenement="oeil" href="/legendary-fresco/ja/fresques/the-expanse/evenements/oeil">ミラー最後の事件<span data-vecu="holden" hidden>規則のない決闘</span><span data-vecu="amos" hidden>指を何本か失って</span><span data-vecu="miller" hidden>事件解決</span><span data-vecu="elvi" hidden>怒れる神の目</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="annee-ilus" data-personnages="elvi holden amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13 debut"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="ilus" href="/legendary-fresco/ja/fresques/the-expanse/evenements/ilus">
-          <span class="fait__date"><b>+5（推定）</b></span>
-          <span class="fait__titre">イルスに流れた最初の血</span>
-          <span class="fait__resume" data-vecu="">最初にイルスに住みついたのは、ガニメデの難民だった。許可を持つ会社がやって来ると、着陸するシャトルが爆発する。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>誰にも望まれない調停役</b> アヴァサララとフレッドに、和平のために送られる。歓迎されず、マートリーが路上で人を撃ち殺すのを見る。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>人殺しは見ればわかる</b> マートリーを見て、それを楽しむ人間だと気づく。たぶん殺すしかないと、ホールデンに警告する。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>空から落ちて</b> 生きた世界を研究しに来た。シャトルが墜落し、友人が死に、手当てをしてくれる人々が犯人かもしれない。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-ilus" data-personnages="elvi holden naomi alex">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13 milieu"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="deluge" href="/legendary-fresco/ja/fresques/the-expanse/evenements/deluge">
-          <span class="fait__date"><b>+5（推定）</b></span>
-          <span class="fait__titre">大洪水</span>
-          <span class="fait__resume" data-vecu="">惑星の反対側で、何十億年も前の機械が爆発する。巨大な波が世界の半分をのみこむ。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>ただ一人見える男</b> 何日も人を導き、掘り、運ぶ。皆が助かったら手を貸すと、ミラーに約束する。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>軌道上の囚人</b> 罠のしかけられたシャトルを止めようとして捕まり、見張りの男に助けられる。落ちずにいるには、技術者が必要だった。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>エンジンがわりの砲</b> 原子炉が使えず、砲の反動で隣の船が落ちるのを防ぐ。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>暗闇の科学</b> ほとんど見えない目で、なぜホールデンだけ見えるのかを探る。答えは彼の薬にあった。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-ilus" data-personnages="miller elvi holden amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13 milieu"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="oeil" href="/legendary-fresco/ja/fresques/the-expanse/evenements/oeil">
-          <span class="fait__date"><b>+5（推定）</b></span>
-          <span class="fait__titre">ミラー最後の事件</span>
-          <span class="fait__resume" data-vecu="">ミラーは作り手たちを殺したものの跡を見つける。彼自身には見えない、虚無のしみだ。そこへ身を投げると決める。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>規則のない決闘</b> マートリーが演説を始める。ホールデンはその途中で撃つ。それから手当てをする。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>指を何本か失って</b> エルヴィを走らせるために割って入る。マートリーに撃たれ、指を何本か失う。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>事件解決</b> 機械に使われる記憶でしかない。それでも最初のときと同じように、自分の終わりを自分で選ぶ。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>怒れる神の目</b> 黒いしみが見えるのは彼女だけ。中へ入り、ばらばらになって組み直される感覚を味わい、反対側へ出る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">自由海軍 <span>小惑星帯の復讐</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="annee-marco" data-personnages="holden naomi amos alex fred avasarala bobbie clarissa marco filip">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r7 milieu"></i><i class="r8 milieu"></i><i class="r9 milieu"></i><i class="r11 milieu"></i><i class="r13"></i><i class="r14 milieu"></i><i class="r15 milieu"></i><i class="r20"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-annee-marco">
-    <p class="fait__date"><b data-date="bombardement">+7（推定）</b></p>
-    <h4 class="fait__titre">マルコ・イナロス、地球を襲う</h4>
-    <p class="fait__resume" data-vecu="">小惑星が地球に落ちる。エイモスは廃墟を進み、ナオミはマルコの船から逃げだす。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">3件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="marco filip naomi avasarala fred"><a data-evenement="bombardement" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bombardement">地球に降る岩<span data-vecu="naomi" hidden>見せつけられて</span><span data-vecu="fred" hidden>執務室で襲われて</span><span data-vecu="avasarala" hidden>廃墟に立つ</span><span data-vecu="marco" hidden>自分の時代</span><span data-vecu="filip" hidden>十五歳の英雄</span></a></li>
-        <li data-personnages="amos clarissa"><a data-evenement="peaches" href="/legendary-fresco/ja/fresques/the-expanse/evenements/peaches">エイモスとピーチズ<span data-vecu="amos" hidden>ティミーの帰郷</span><span data-vecu="clarissa" hidden>新しい名前</span></a></li>
-        <li data-personnages="naomi bobbie alex holden filip"><a data-evenement="saut" href="/legendary-fresco/ja/fresques/the-expanse/evenements/saut">ナオミの跳躍<span data-vecu="holden" hidden>通信の先の罠</span><span data-vecu="naomi" hidden>空気もなく、息子もなく</span><span data-vecu="alex" hidden>合図を読む</span><span data-vecu="bobbie" hidden>ミサイルにまたがって</span><span data-vecu="filip" hidden>死んだと信じて</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="annee-marco" data-personnages="marco filip naomi avasarala fred">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7 milieu"></i><i class="r8 milieu"></i><i class="r9"></i><i class="r11"></i><i class="r13"></i><i class="r14 milieu"></i><i class="r15 milieu"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="bombardement" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bombardement">
-          <span class="fait__date"><b>+7（推定）</b></span>
-          <span class="fait__titre">地球に降る岩</span>
-          <span class="fait__resume" data-vecu="">マルコ・イナロスは、見えなくした小惑星を地球に落とす。最初の一つは北アフリカに、続いてほかの岩も落ちる。何億もの人が死ぬ。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>見せつけられて</b> 息子を助けに来て、さらわれる。マルコは岩が落ちるのを見せるため、彼女を画面の前に立たせる。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>執務室で襲われて</b> 自分の部下に裏切られる。負傷しながらタイコ・ステーションを守るが、プロト分子の試料を失う。</span>
-          <span class="fait__resume" data-vecu="avasarala" hidden><b>廃墟に立つ</b> 大災害のさなか、地球の指導者に任じられる。行方のわからない夫に、メッセージを録音しつづける。</span>
-          <span class="fait__resume" data-vecu="marco" hidden><b>自分の時代</b> すべてのカメラの前で、何世代ものベルターの恨みを晴らす。船を誰からもらったかは言わない。</span>
-          <span class="fait__resume" data-vecu="filip" hidden><b>十五歳の英雄</b> カリスト襲撃を率い、仲間を失った。その日、父は彼を誇りに思う。それは長くは続かない。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span><span class="pastille" style="--couleur:#ec86bb">クリスジェン・アヴァサララ</span><span class="pastille" style="--couleur:#ff9148">マルコ・イナロス</span><span class="pastille" style="--couleur:#d3a9a4">フィリップ・イナロス</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-marco" data-personnages="amos clarissa">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9"></i><i class="r11 milieu"></i><i class="r13"></i><i class="r14"></i><i class="r15"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="peaches" href="/legendary-fresco/ja/fresques/the-expanse/evenements/peaches">
-          <span class="fait__date"><b>+7（推定）</b></span>
-          <span class="fait__titre">エイモスとピーチズ</span>
-          <span class="fait__resume" data-vecu="">空が落ちてきたとき、エイモスは刑務所のクラリッサを訪ねていた。二人はコンクリートの深い穴から、太陽のない世界へ登っていく。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>ティミーの帰郷</b> リディアが死んだので戻ってきた。エリックと再会し、シャトルを手に入れる。望みは一つ、船に帰ること。</span>
-          <span class="fait__resume" data-vecu="clarissa" hidden><b>新しい名前</b> 彼は彼女をピーチズと呼び、連れだす。独房の底まで会いに来てくれたのは、彼だけだった。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#cda2f2">クラリッサ・マオ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-marco" data-personnages="naomi bobbie alex holden filip">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r7"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r11"></i><i class="r13"></i><i class="r14"></i><i class="r15 milieu"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="saut" href="/legendary-fresco/ja/fresques/the-expanse/evenements/saut">
-          <span class="fait__date"><b>+7（推定）</b></span>
-          <span class="fait__titre">ナオミの跳躍</span>
-          <span class="fait__resume" data-vecu="">マルコに捕らわれたナオミは、宇宙服なしで真空へ飛びだし、ホールデンをおびき寄せる罠の船へ向かう。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>通信の先の罠</b> ナオミの声へ急ぐが、それは偽物だった。先に届いた本物の伝言は、すでに船を破壊工作から救っていた。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>空気もなく、息子もなく</b> フィリップは来ないと悟る。それでも、自分のせいでホールデンを死なせないために跳ぶ。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>合図を読む</b> 人影がベルターの手ぶりをしている。危険、近づくな。間に合ううちに気づく。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>ミサイルにまたがって</b> ブーツの磁石でミサイルの外殻に立つ。空気がほとんど残っていないナオミのもとへ、それを導く。</span>
-          <span class="fait__resume" data-vecu="filip" hidden><b>死んだと信じて</b> 裏切り者だと思っていた。母が消えたとき、自分が悲しんでいることに気づく。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span><span class="pastille" style="--couleur:#d3a9a4">フィリップ・イナロス</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="naomi marco filip bobbie fred holden">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r7 fin"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r11"></i><i class="r13"></i><i class="r14 fin"></i><i class="r15 milieu"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="marco" href="/legendary-fresco/ja/fresques/the-expanse/evenements/marco">
-          <span class="fait__date"><b>+8（推定）</b></span>
-          <span class="fait__titre">のみこまれた艦隊</span>
-          <span class="fait__resume" data-vecu="">マルコは十五隻でリングへ突き進む。ナオミは、通り方を誤った船がゲートで消えるしくみを突きとめていた。そして彼らを通す。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>別の人の席</b> 新しい組合を率いてほしいと頼まれる。断り、本物のベルターであるミチオ・パを推す。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>勝利の代償</b> ステーションの記録から規則を見つける。質量が大きすぎ、速すぎると消える。それを使えば、かつて愛した男を死なせることになる。</span>
-          <span class="fait__resume" data-vecu="fred" hidden><b>最後の旅</b> 計画を語る前に「ロシナンテ」で死ぬ。ホールデンは、それを知っているふりをする。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>砲台への突撃</b> エイモスとともに、飛ぶ箱のような船で異星のステーションに降り、砲台を黙らせる。</span>
-          <span class="fait__resume" data-vecu="marco" hidden><b>闇の中の何か</b> もう勝ったつもりでいた。影が自分のほうへ来るのを、わずかに感じるだけだった。</span>
-          <span class="fait__resume" data-vecu="filip" hidden><b>ナガタ</b> 出発の前に、誰にも告げず父のもとを去った。母の姓を名乗り、姿を消す。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#d2be5e">フレッド・ジョンソン</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span><span class="pastille" style="--couleur:#ff9148">マルコ・イナロス</span><span class="pastille" style="--couleur:#d3a9a4">フィリップ・イナロス</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">ラコニア帝国 <span>三十年後</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-      <li class="rangee" data-personnages="cara duarte">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13"></i><i class="r15"></i><i class="r17 debut"></i><i class="r19 debut"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="chiens" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chiens">
-          <span class="fait__date"><b>+11（推定）</b></span>
-          <span class="fait__titre">直す犬たち</span>
-          <span class="fait__resume" data-vecu="">ラコニアで、カーラは死んだ鳥を不思議な犬たちに渡す。すると鳥は生き返って戻ってきた。だから弟が死んだとき、彼女は弟も犬たちのもとへ運ぶ。</span>
-          <span class="fait__resume" data-vecu="duarte" hidden><b>指導者の裁き</b> みずから訪れ、犯人の処刑を約束する。ラコニアでは、彼が法律だ。</span>
-          <span class="fait__resume" data-vecu="cara" hidden><b>弟を置いていかない</b> 鳥が生き返り、ドローンが直るのを見た。夜道を弟を抱いて歩き、両親よりザンを選ぶ。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</span><span class="pastille" style="--couleur:#90e3d8">カーラ・ビセット</span></span>
-        </a>
-      </li>
-      
-      
-      
-<li class="rangee" data-vignette="retour-laconia" data-personnages="holden naomi amos alex bobbie clarissa drummer duarte cortazar">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r11 fin"></i><i class="r13"></i><i class="r15"></i><i class="r16 debut"></i><i class="r17 milieu"></i><i class="r19"></i><i class="r20 milieu"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-retour-laconia">
-    <p class="fait__date"><b data-date="tempete">+37（推定）</b></p>
-    <h4 class="fait__titre">ラコニアの支配</h4>
-    <p class="fait__resume" data-vecu="">二隻の船だけで、人類は屈する。占領されたメディナから抵抗組織は逃げ、ホールデンは捕まる。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">2件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="drummer duarte cortazar"><a data-evenement="tempete" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tempete">リングから来た嵐<span data-vecu="drummer" hidden>敗北に署名する</span><span data-vecu="duarte" hidden>礼儀正しい皇帝</span><span data-vecu="cortazar" hidden>不死の人間を作る</span></a></li>
-        <li data-personnages="clarissa naomi holden bobbie amos alex"><a data-evenement="medina" href="/legendary-fresco/ja/fresques/the-expanse/evenements/medina">メディナからの脱出<span data-vecu="holden" hidden>騒ぎで隠す</span><span data-vecu="naomi" hidden>脱出を率いる</span><span data-vecu="amos" hidden>ピーチズがいない</span><span data-vecu="alex" hidden>囮になる</span><span data-vecu="bobbie" hidden>奪った船の船長</span><span data-vecu="clarissa" hidden>最後の戦い</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="retour-laconia" data-personnages="drummer duarte cortazar">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r8"></i><i class="r9"></i><i class="r11"></i><i class="r13"></i><i class="r15"></i><i class="r16 debut"></i><i class="r17 milieu"></i><i class="r19"></i><i class="r20 milieu"></i>
-        </div>
-        <a class="fait" data-evenement="tempete" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tempete">
-          <span class="fait__date"><b>+37（推定）</b></span>
-          <span class="fait__titre">リングから来た嵐</span>
-          <span class="fait__resume" data-vecu="">三十年の沈黙のあと、ラコニアが二隻の船で戻ってくる。それだけで、人類のすべての艦隊を打ち破る。</span>
-          <span class="fait__resume" data-vecu="drummer" hidden><b>敗北に署名する</b> 組合の議長として、たった一隻の船に持てる力をすべてぶつける。何も通じず、降伏する。</span>
-          <span class="fait__resume" data-vecu="duarte" hidden><b>礼儀正しい皇帝</b> もう眠らず、人の考えを読む。人類のために人類を一つにするのだと、信じて疑わない。</span>
-          <span class="fait__resume" data-vecu="cortazar" hidden><b>不死の人間を作る</b> ドゥアルテに牢から出され、プロト分子の注射を重ねて、主人を変えていく。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#a5b9de">カミーナ・ドラマー</span><span class="pastille" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</span><span class="pastille" style="--couleur:#b3bac2">パオロ・コルタサル</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="retour-laconia" data-personnages="clarissa naomi holden bobbie amos alex">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r8"></i><i class="r9 milieu"></i><i class="r11 fin"></i><i class="r13"></i><i class="r15"></i><i class="r16"></i><i class="r17"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="medina" href="/legendary-fresco/ja/fresques/the-expanse/evenements/medina">
-          <span class="fait__date"><b>+37（推定）</b></span>
-          <span class="fait__titre">メディナからの脱出</span>
-          <span class="fait__resume" data-vecu="">占領されたステーションで、昔からの仲間が抵抗組織の脱出を準備する。ホールデンはわざと捕まる。クラリッサは帰らない。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>騒ぎで隠す</b> 見つけた警報を片端から鳴らし、仲間を助ける。ドゥアルテの前へ連れていかれる。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>脱出を率いる</b> 同じ日にホールデンを、そしてクラリッサを失う。それでも二十隻をゲートの向こうへ導く。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>ピーチズがいない</b> 生きた船殻をバーナーで切り開く。戻ると、一人足りなかった。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>囮になる</b> 敵の目の前で港を出る。駆逐艦が、わずかな人数のまま追ってくるように。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>奪った船の船長</b> ホールデンは彼女に「ロシナンテ」を託していた。誰にもしくみのわからない敵の駆逐艦で去っていく。</span>
-          <span class="fait__resume" data-vecu="clarissa" hidden><b>最後の戦い</b> 死が近いことを知っている。ナオミを捕らえた者たちを倒し、その腕の中で息を引きとる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span><span class="pastille" style="--couleur:#cda2f2">クラリッサ・マオ</span></span>
-        </a>
-      </li>
-      
-      
-      
-<li class="rangee" data-vignette="annee-revolte" data-personnages="holden naomi amos alex avasarala bobbie elvi drummer duarte teresa cortazar">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r8 fin"></i><i class="r9 fin"></i><i class="r13 milieu"></i><i class="r15"></i><i class="r16 fin"></i><i class="r17 milieu"></i><i class="r18 debut"></i><i class="r19"></i><i class="r20 fin"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-annee-revolte">
-    <p class="fait__date"><b data-date="funerailles">+41（推定）</b></p>
-    <h4 class="fait__titre">帝国への反乱</h4>
-    <p class="fait__resume" data-vecu="">ドゥアルテは、正体のわからない敵を怒らせる。ボビーは身をささげ、ナオミはラコニアを攻め、ホールデンは脱出する。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">4件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="holden avasarala teresa duarte drummer amos"><a data-evenement="funerailles" href="/legendary-fresco/ja/fresques/the-expanse/evenements/funerailles">皇帝の見世物の熊<span data-vecu="holden" hidden>駒のないチェス</span><span data-vecu="amos" hidden>洞穴の男</span><span data-vecu="avasarala" hidden>最後の侮辱</span><span data-vecu="drummer" hidden>勝者の宮廷で</span><span data-vecu="duarte" hidden>念のための後継者</span><span data-vecu="teresa" hidden>ひとりぼっちの姫</span></a></li>
-        <li data-personnages="elvi duarte teresa naomi"><a data-evenement="tecoma" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tecoma">応える星<span data-vecu="naomi" hidden>今度は自分が率いる</span><span data-vecu="elvi" hidden>警告はした</span><span data-vecu="duarte" hidden>心のいない皇帝</span><span data-vecu="teresa" hidden>秘密を守る</span></a></li>
-        <li data-personnages="bobbie alex"><a data-evenement="bobbie" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bobbie">ボビー最後の突撃<span data-vecu="alex" hidden>動かずに見る</span><span data-vecu="bobbie" hidden>巨艦と向き合う</span></a></li>
-        <li data-personnages="naomi teresa holden amos alex cortazar elvi"><a data-evenement="siege" href="/legendary-fresco/ja/fresques/the-expanse/evenements/siege">ラコニア包囲戦<span data-vecu="holden" hidden>外へ</span><span data-vecu="naomi" hidden>彼女の計画、彼女の艦隊</span><span data-vecu="amos" hidden>直された男</span><span data-vecu="alex" hidden>銃火の中の着陸</span><span data-vecu="elvi" hidden>檻の子どもたち</span><span data-vecu="teresa" hidden>どちらにつくか</span><span data-vecu="cortazar" hidden>皇帝の手</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="annee-revolte" data-personnages="holden avasarala teresa duarte drummer amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r8 fin"></i><i class="r9"></i><i class="r13"></i><i class="r15"></i><i class="r16 fin"></i><i class="r17 milieu"></i><i class="r18 debut"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="funerailles" href="/legendary-fresco/ja/fresques/the-expanse/evenements/funerailles">
-          <span class="fait__date"><b>+41（推定）</b></span>
-          <span class="fait__titre">皇帝の見世物の熊</span>
-          <span class="fait__resume" data-vecu="">アヴァサララが眠ったまま亡くなった。ドゥアルテは国葬を行い、特別扱いの囚人ホールデンは笑顔で参列する。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>駒のないチェス</b> 船も仲間もない。残ったのは言葉だけ。ドゥアルテとコルタサルのあいだに疑いの種をまく。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>洞穴の男</b> ホールデンを救うか、街を吹き飛ばすために来た。少女とその犬のせいで、任務はややこしくなる。</span>
-          <span class="fait__resume" data-vecu="avasarala" hidden><b>最後の侮辱</b> 生涯をかけて帝国と戦った。新しい皇帝は、その墓を戦利品のように飾る。</span>
-          <span class="fait__resume" data-vecu="drummer" hidden><b>勝者の宮廷で</b> 元議長は帝国の前で平静を装う。ホールデンと小声で言葉を交わす。</span>
-          <span class="fait__resume" data-vecu="duarte" hidden><b>念のための後継者</b> やがて不死になると信じながら、娘を教育する。科学者が娘をどう見ているかには気づかない。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>ひとりぼっちの姫</b> もう治め方を教えられている。嘘をつかない見知らぬ人と話すため、こっそり抜けだす。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#ec86bb">クリスジェン・アヴァサララ</span><span class="pastille" style="--couleur:#a5b9de">カミーナ・ドラマー</span><span class="pastille" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-revolte" data-personnages="elvi duarte teresa naomi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5"></i><i class="r9"></i><i class="r13 milieu"></i><i class="r15"></i><i class="r17 milieu"></i><i class="r18 milieu"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="tecoma" href="/legendary-fresco/ja/fresques/the-expanse/evenements/tecoma">
-          <span class="fait__date"><b>+41（推定）</b></span>
-          <span class="fait__titre">応える星</span>
-          <span class="fait__resume" data-vecu="">ドゥアルテは、ゲートで船を殺すものを罰しようと爆弾を送りこむ。その返事は星を一つ、続いてメディナ・ステーションを滅ぼす。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>今度は自分が率いる</b> 抵抗組織の指導者はメディナで死んだ。貨物コンテナの中から、彼女があとを継ぐ。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>警告はした</b> 実験に反対したが、聞いてもらえなかった。黒い形が人の体を通り抜けるのを見る。船に残ったものを救う。</span>
-          <span class="fait__resume" data-vecu="duarte" hidden><b>心のいない皇帝</b> 体を変えたために、攻撃をまともに受けてしまった。まだ生きているが、目はうつろで、手は空をかいている。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>秘密を守る</b> 父はもう自分がわからない。帝国全体に嘘をつくよう求められる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span><span class="pastille" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-revolte" data-personnages="bobbie alex">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r9 fin"></i><i class="r13"></i><i class="r15"></i><i class="r17"></i><i class="r18"></i><i class="r19"></i><i class="r20"></i>
-        </div>
-        <a class="fait" data-evenement="bobbie" href="/legendary-fresco/ja/fresques/the-expanse/evenements/bobbie">
-          <span class="fait__date"><b>+41（推定）</b></span>
-          <span class="fait__titre">ボビー最後の突撃</span>
-          <span class="fait__resume" data-vecu="">無敵の船を倒すのに、ボビーが持つのは反物質爆弾一つと敵の死角だけ。接近に失敗し、最後は身一つで真空へ出る。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>動かずに見る</b> 待機する船を指揮している。彼女が何をしているのか、そしてそれが自分のためでもあることを知る。</span>
-          <span class="fait__resume" data-vecu="bobbie" hidden><b>巨艦と向き合う</b> ナオミは殺さずに抵抗したかったが、彼女は違った。自分の選んだ道を最後まで進み、勝つ。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#f0604a">ボビー・ドレイパー</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="annee-revolte" data-personnages="naomi teresa holden amos alex cortazar elvi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r13 milieu"></i><i class="r15"></i><i class="r17"></i><i class="r18 milieu"></i><i class="r19"></i><i class="r20 fin"></i>
-        </div>
-        <a class="fait" data-evenement="siege" href="/legendary-fresco/ja/fresques/the-expanse/evenements/siege">
-          <span class="fait__date"><b>+41（推定）</b></span>
-          <span class="fait__titre">ラコニア包囲戦</span>
-          <span class="fait__resume" data-vecu="">ナオミは四百隻を超える船を帝国の心臓部へ送りこむ。戦いのさなか、テレサがホールデンの牢を開ける。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>外へ</b> 彼の策略がコルタサルの命を奪った。自分の船へ走りながら、まだ信じられない。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>彼女の計画、彼女の艦隊</b> 貨物船から貨物船へ、コンテナに隠れてすべてを準備した。造船所を破壊し、ホールデンを迎えに行く。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>直された男</b> 洞穴で死んだ。黒い目で起きあがり、テレサとホールデンをおびやかす者を倒す。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>銃火の中の着陸</b> 帝国の中心に古い船を降ろし、逃げてきた者を乗せてふたたび飛びたつ。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>檻の子どもたち</b> 研究所を引き継ぎ、何十年も閉じこめられていたカーラとザンを見つける。二人を解放する。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>どちらにつくか</b> コルタサルは彼女を実験動物のように切り開こうとし、友人は殺された。犬とホールデンを連れて去る。</span>
-          <span class="fait__resume" data-vecu="cortazar" hidden><b>皇帝の手</b> テレサが不死になることをねたんでいた。つかのま正気に戻ったドゥアルテが、手ぶり一つで彼を殺す。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span><span class="pastille" style="--couleur:#b3bac2">パオロ・コルタサル</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-  <section class="tranche">
-    <h3 class="tranche__titre">Leviathan Falls <span>ゲートの代償</span></h3>
-    <ol class="tranche__liste">
-      
-      
-      
-<li class="rangee" data-vignette="fin-des-portes" data-personnages="holden naomi amos alex miller elvi duarte teresa cara tanaka">
-  <div class="rails" aria-hidden="true">
-    <i class="r1 fin"></i><i class="r2 fin"></i><i class="r3 milieu"></i><i class="r4 fin"></i><i class="r5 fin"></i><i class="r13 fin"></i><i class="r15"></i><i class="r17 fin"></i><i class="r18 fin"></i><i class="r19 fin"></i><i class="r22 seul"></i>
-  </div>
-  <div class="fait fait--annee" id="annee-fin-des-portes">
-    <p class="fait__date"><b data-date="diamant">+41〜+42（推定）</b></p>
-    <h4 class="fait__titre">ゲートの終わり</h4>
-    <p class="fait__resume" data-vecu="">ドゥアルテは人類を救うため、すべての心をひとつに溶かそうとする。ホールデンがその代わりをつとめ、ゲートを永遠に閉じる。</p>
-    <details class="annee">
-      <summary data-un="{n}件の出来事" data-plusieurs="{n}件の出来事">5件の出来事</summary>
-      <ol class="annee__liste">
-        <li data-personnages="cara elvi amos"><a data-evenement="diamant" href="/legendary-fresco/ja/fresques/the-expanse/evenements/diamant">ダイヤモンドの記憶<span data-vecu="amos" hidden>同じ夢の中で</span><span data-vecu="elvi" hidden>科学者で、看守</span><span data-vecu="cara" hidden>とらえて離さない夢</span></a></li>
-        <li data-personnages="tanaka teresa holden amos alex"><a data-evenement="chasse" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chasse">タナカの追跡<span data-vecu="holden" hidden>先に撃つ</span><span data-vecu="amos" hidden>まだ立っている</span><span data-vecu="alex" hidden>屋根すれすれの砲撃</span><span data-vecu="teresa" hidden>彼女に学校はない</span><span data-vecu="tanaka" hidden>失った顔</span></a></li>
-        <li data-personnages="duarte teresa tanaka holden miller naomi"><a data-evenement="reve-duarte" href="/legendary-fresco/ja/fresques/the-expanse/evenements/reve-duarte">ただ一つの心<span data-vecu="holden" hidden>毒を鍵にして</span><span data-vecu="naomi" hidden>持ちこたえる</span><span data-vecu="miller" hidden>帽子の男、ふたたび</span><span data-vecu="duarte" hidden>みんなの父</span><span data-vecu="teresa" hidden>父に話しかける</span><span data-vecu="tanaka" hidden>自分だけの頭</span></a></li>
-        <li data-personnages="alex naomi amos teresa elvi"><a data-evenement="adieux" href="/legendary-fresco/ja/fresques/the-expanse/evenements/adieux">「ロシナンテ」との別れ<span data-vecu="naomi" hidden>手放す</span><span data-vecu="amos" hidden>あの子を待つ</span><span data-vecu="alex" hidden>船にひとり</span><span data-vecu="elvi" hidden>地球へ</span><span data-vecu="teresa" hidden>走る</span></a></li>
-        <li data-personnages="holden miller naomi"><a data-evenement="fermeture" href="/legendary-fresco/ja/fresques/the-expanse/evenements/fermeture">ホールデン、星々を消す<span data-vecu="holden" hidden>神になることを拒む</span><span data-vecu="naomi" hidden>星はまだそこにある</span><span data-vecu="miller" hidden>闇の中の二人の友</span></a></li>
-        
-      </ol>
-    </details>
-  </div>
-</li>
-      <li class="rangee" data-dans="fin-des-portes" data-personnages="cara elvi amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4"></i><i class="r5"></i><i class="r13 milieu"></i><i class="r15"></i><i class="r17"></i><i class="r18"></i><i class="r19 fin"></i>
-        </div>
-        <a class="fait" data-evenement="diamant" href="/legendary-fresco/ja/fresques/the-expanse/evenements/diamant">
-          <span class="fait__date"><b>+41〜+42（推定）</b></span>
-          <span class="fait__titre">ダイヤモンドの記憶</span>
-          <span class="fait__resume" data-vecu="">木星ほどもあるダイヤモンドが、作り手たちの記憶を宿している。カーラは夢の中でそこへ潜り、彼らの姿を語る。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>同じ夢の中で</b> 同じ機械に直されたので、離れていてもカーラと夢を見る。彼女をそっとしておいてほしいと頼みに来る。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>科学者で、看守</b> 答えが急いで必要だ。自分はコルタサルとどこが違うのかと、自問する。</span>
-          <span class="fait__resume" data-vecu="cara" hidden><b>とらえて離さない夢</b> 潜るたびに、前よりも甘い。もうやめたくないと思う彼女を、エルヴィは案じる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span><span class="pastille" style="--couleur:#90e3d8">カーラ・ビセット</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fin-des-portes" data-personnages="tanaka teresa holden amos alex">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2"></i><i class="r3 milieu"></i><i class="r4 milieu"></i><i class="r5"></i><i class="r13"></i><i class="r15"></i><i class="r17"></i><i class="r18 milieu"></i><i class="r22 debut"></i>
-        </div>
-        <a class="fait" data-evenement="chasse" href="/legendary-fresco/ja/fresques/the-expanse/evenements/chasse">
-          <span class="fait__date"><b>+41〜+42（推定）</b></span>
-          <span class="fait__titre">タナカの追跡</span>
-          <span class="fait__resume" data-vecu="">目覚めたドゥアルテが姿を消した。帝国は彼を見つけるため、タナカ大佐に娘のあとを追わせる。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>先に撃つ</b> タナカがテレサを捕らえ、彼を殺そうとしている。胸を、続いて顔を撃ち、エイモスの残った体を抱えて走る。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>まだ立っている</b> 胸に穴があいても、もう止まらない。本人は、まわりほど驚いていない。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>屋根すれすれの砲撃</b> 学校の上に「ロシナンテ」を浮かびあがらせ、仲間のすぐそばを撃つ。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>彼女に学校はない</b> 安全な寄宿学校に入れられるはずだった。自分は囮にされ、居場所は船の上だと悟る。</span>
-          <span class="fait__resume" data-vecu="tanaka" hidden><b>失った顔</b> この追跡のため、ほとんどすべての権限を与えられた。ホールデンに顔を撃たれ、個人的な戦いになる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span><span class="pastille" style="--couleur:#dc7a78">アリアナ・タナカ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fin-des-portes" data-personnages="duarte teresa tanaka holden miller naomi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 milieu"></i><i class="r2 milieu"></i><i class="r3"></i><i class="r4"></i><i class="r5 milieu"></i><i class="r13"></i><i class="r15"></i><i class="r17 fin"></i><i class="r18 milieu"></i><i class="r22 fin"></i>
-        </div>
-        <a class="fait" data-evenement="reve-duarte" href="/legendary-fresco/ja/fresques/the-expanse/evenements/reve-duarte">
-          <span class="fait__date"><b>+41〜+42（推定）</b></span>
-          <span class="fait__titre">ただ一つの心</span>
-          <span class="fait__resume" data-vecu="">ステーションの中心につながったドゥアルテが、敵を食い止めている。そのために、すべての人間を少しずつ一つの心に溶かしていく。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>毒を鍵にして</b> エロス以来恐れてきたものを自分に注射した。自分のままでいられる時間は、もうわずかしかない。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>持ちこたえる</b> 外では、意思を失った人々の軍勢に自分の船を並べ、何分かの時間をかせぐ。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>帽子の男、ふたたび</b> ホールデンにまた声が聞こえる。ミラーは機械を鎮め、何が代償になるかを率直に話す。</span>
-          <span class="fait__resume" data-vecu="duarte" hidden><b>みんなの父</b> 娘を守りたい。やがてすべての人を守ろうとし、ついには自分以外に誰も残らなくなる。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>父に話しかける</b> 呼びかけ、すがる。父はまだそこにいて、すでに娘より世界を選んでいた。</span>
-          <span class="fait__resume" data-vecu="tanaka" hidden><b>自分だけの頭</b> 頭の中の声ほどおぞましいものはない。素手でドゥアルテを引き裂き、それで命を落とす。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span><span class="pastille" style="--couleur:#9aa5ff">ウィンストン・ドゥアルテ</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span><span class="pastille" style="--couleur:#dc7a78">アリアナ・タナカ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fin-des-portes" data-personnages="alex naomi amos teresa elvi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1"></i><i class="r2 milieu"></i><i class="r3 milieu"></i><i class="r4 fin"></i><i class="r5"></i><i class="r13 fin"></i><i class="r15"></i><i class="r18 fin"></i>
-        </div>
-        <a class="fait" data-evenement="adieux" href="/legendary-fresco/ja/fresques/the-expanse/evenements/adieux">
-          <span class="fait__date"><b>+41〜+42（推定）</b></span>
-          <span class="fait__titre">「ロシナンテ」との別れ</span>
-          <span class="fait__resume" data-vecu="">それぞれがわずかな時間で、永遠に暮らす星を選ばなければならない。アレックスは「ロシナンテ」で息子のもとへ。ほかの者は地球へ帰る。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>手放す</b> 「ロシナンテ」をアレックスに譲り、「ファルコン」に移る。ホールデンが帰らないことはわかっている。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>あの子を待つ</b> ホールデンの頼みは一つ、テレサを置いて行くな。待っていると、彼女がやって来る。</span>
-          <span class="fait__resume" data-vecu="alex" hidden><b>船にひとり</b> 会いに行きたい息子と孫がいる。かつてないほど静かな船とともに旅立つ。</span>
-          <span class="fait__resume" data-vecu="elvi" hidden><b>地球へ</b> ラコニアに戻れば反逆者として裁かれる。船と乗客を太陽系へ導く。</span>
-          <span class="fait__resume" data-vecu="teresa" hidden><b>走る</b> うしろで父は死んだ。ホールデンが開いた道を、ふり返らずに走る。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span><span class="pastille" style="--couleur:#7fcf8f">アレックス・カマル</span><span class="pastille" style="--couleur:#52d3ab">エルヴィ・オコイエ</span><span class="pastille" style="--couleur:#f5bdd4">テレサ・ドゥアルテ</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-dans="fin-des-portes" data-personnages="holden miller naomi">
-        <div class="rails" aria-hidden="true">
-          <i class="r1 fin"></i><i class="r2 fin"></i><i class="r3"></i><i class="r5 fin"></i><i class="r15"></i>
-        </div>
-        <a class="fait" data-evenement="fermeture" href="/legendary-fresco/ja/fresques/the-expanse/evenements/fermeture">
-          <span class="fait__date"><b>+41〜+42（推定）</b></span>
-          <span class="fait__titre">ホールデン、星々を消す</span>
-          <span class="fait__resume" data-vecu="">皆が逃げるあいだ、ホールデンがドゥアルテの代わりをつとめる。そして誰も支配せず、敵も入れないように、ゲートを破壊する。</span>
-          <span class="fait__resume" data-vecu="holden" hidden><b>神になることを拒む</b> 神になることもできた。だが、いつもどおりのことをする。決めるのは人々に任せ、その代償を自分が払う。</span>
-          <span class="fait__resume" data-vecu="naomi" hidden><b>星はまだそこにある</b> リングが消えるのを見つめる。人類は自分の力で、また星々への道を見つけるだろうと思う。</span>
-          <span class="fait__resume" data-vecu="miller" hidden><b>闇の中の二人の友</b> その選択の代償を告げるが、止めはしない。最後までそばにいる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#4fb0e8">ジェイムズ・ホールデン</span><span class="pastille" style="--couleur:#f0a94a">ナオミ・ナガタ</span><span class="pastille" style="--couleur:#c4ae92">ジョー・ミラー</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="filip">
-        <div class="rails" aria-hidden="true">
-          <i class="r3"></i><i class="r15 fin"></i>
-        </div>
-        <a class="fait" data-evenement="jannah" href="/legendary-fresco/ja/fresques/the-expanse/evenements/jannah">
-          <span class="fait__date"><b>+42〜+44（推測）</b> · ゲートが閉じたあと</span>
-          <span class="fait__titre">父たちの罪</span>
-          <span class="fait__resume" data-vecu="">すべてから切り離された惑星で、436人の入植者が巨大な獣と戦っている。その一人、もの静かな老人は、自分で選んだ姓を名乗る。ナガタ、と。</span>
-          <span class="fait__resume" data-vecu="filip" hidden><b>二度はくり返さない</b> 借り物の名前で、小さな仕事を転々としてきた。今度は逃げない。誰よりも先に危険に気づき、行動する。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#d3a9a4">フィリップ・イナロス</span></span>
-        </a>
-      </li>
-      
-      
-      
-      <li class="rangee" data-personnages="amos">
-        <div class="rails" aria-hidden="true">
-          <i class="r3 fin"></i>
-        </div>
-        <a class="fait" data-evenement="mille-ans" href="/legendary-fresco/ja/fresques/the-expanse/evenements/mille-ans">
-          <span class="fait__date"><b>+1041（推定）</b></span>
-          <span class="fait__titre">千年後</span>
-          <span class="fait__resume" data-vecu="">別の星から来た船が、どのゲートも通らずに地球に降りる。灰色の肌と黒い目の男が待っていた。</span>
-          <span class="fait__resume" data-vecu="amos" hidden><b>最後に立っている男</b> 何世紀もかけて、地球が立ち直るのを助けた。平和のために来たと言う訪問者に、一杯すすめる。</span>
-                    <span class="fait__presents"><span class="pastille" style="--couleur:#e2745a">エイモス・バートン</span></span>
-        </a>
-      </li>
-      
-    </ol>
-  </section>
-  
-</div>
-<p class="lignes__sources">出典：<a href="https:&#x2f;&#x2f;expanse.fandom.com&#x2f;wiki&#x2f;Timeline_and_chronology" rel="noopener">The Expanse Wiki「Timeline and chronology」</a>、<a href="https:&#x2f;&#x2f;expanse.fandom.com&#x2f;wiki&#x2f;Leviathan_Wakes" rel="noopener">The Expanse Wiki、長編と中短編のあらすじ</a>、<a href="https:&#x2f;&#x2f;expanse.fandom.com&#x2f;wiki&#x2f;James_Holden_(Books)" rel="noopener">The Expanse Wiki、登場人物のページ</a>、<a href="https:&#x2f;&#x2f;en.wikipedia.org&#x2f;wiki&#x2f;The_Expanse_(novel_series)" rel="noopener">ウィキペディア英語版「The Expanse (novel series)」</a>、<a href="https:&#x2f;&#x2f;bdfi.net&#x2f;recueils&#x2f;pages&#x2f;the_expanse.php" rel="noopener">BDFI（フランス語）、『Memory’s Legion』の目次</a>。絵はすべてオリジナルで、権利者とは関係ありません。</p>
 </section>
-<dialog class="detail" aria-labelledby="detail-titre" data-fermer="閉じる" data-lieu="場所" data-reference="原作の箇所" data-avant="前：{titre}" data-apres="次：{titre}" data-vecu-titre="{personnage}：{titre}" data-annee="この年のまとめ：{titre}"></dialog>
+<section class="lignes par-annee" data-vue="lignes" aria-label="出来事の年表" data-source="/legendary-fresco/ja/fresques/the-expanse/lignes" hidden>
+</section>
 </main>
 </body>
 </html>
